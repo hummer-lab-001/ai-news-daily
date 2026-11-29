@@ -1,0 +1,201 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "Gemini 4 Neon、動画・3D・ゲーム制作をテスト──制作速度と日本語能力の実力",
+      "summary_ja": "GoogleのGemini 4 Neonで動画生成、小説執筆、3DゲームやBlender作品の制作を検証。制作速度や日本語能力、トークン効率を評価。細部の作り込みやアニメーションに課題が残り、継続利用への懸念も指摘されている。",
+      "consultant_insight": "Gemini 4の実用性を見極める第一次レポート。クリエイティブ系AI活用提案の参考に",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/455/4455991/?rss"
+    },
+    {
+      "rank": 2,
+      "title_ja": "パナソニック、AIが作業者に業務優先順を指南──QCD改善と意思決定時間半減を実現",
+      "summary_ja": "パナソニックインダストリー山口拠点で、工場の作業者に業務の優先順をガイドするAIシステムが稼働。品質・コスト・納期が全て改善し、意思決定の時間は半減。現場のAI活用で具体的な効果が出ている事例。",
+      "consultant_insight": "製造業の現場AIで定量成果が出た好例。意思決定スピード改善は他業種にも応用可能",
+      "importance": 5,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00204/00007/"
+    },
+    {
+      "rank": 3,
+      "title_ja": "デンソー、ベテランのPLCプログラム検図をAIで自動化──若手が知見を引き出す",
+      "summary_ja": "デンソー工機部が、工場の生産設備を制御するPLCプログラムの検図をAIで自動化するシステムの運用を開始。ベテランのチェック作業をAIが代行し、若手でもエラーを発見できる仕組みを構築。",
+      "consultant_insight": "技能伝承の壁をAIで突破。ベテラン不足に悩む製造業の実践モデル",
+      "importance": 5,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00204/00006/"
+    },
+    {
+      "rank": 4,
+      "title_ja": "日本ペイント、50年分29万件の実験報告書を生成AIで活用──若手でも熟練技術者並みに",
+      "summary_ja": "日本ペイントHDが、AIによる技術情報の活用システム「Ai-Tech」を2024年から稼働。50年間に蓄積された29万件の実験報告書を生成AIで検索・活用し、若手でも熟練技術者並みに塗料を開発できる環境を目指す。",
+      "consultant_insight": "長年の技術文書がAIで覚醒。知財としての価値を再発掘する好例",
+      "importance": 5,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00204/00005/"
+    },
+    {
+      "rank": 5,
+      "title_ja": "ヤンマー建機、AI図面検索で「品番・品名しばり」を解消──グループ全体で情報利用拡大へ",
+      "summary_ja": "ヤンマー建機がAIによる類似図面検索ツールを導入し、複数部署で運用開始。原価企画担当者が過去の類似品実績を調べたいニーズから生まれた。ヤンマーグループ全体でAIを活用し、現場の暗黙知を形式知化する取り組み。",
+      "consultant_insight": "図面検索の制約を突破。製造業のナレッジ活用で即効性あり",
+      "importance": 5,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00204/00002/"
+    },
+    {
+      "rank": 6,
+      "title_ja": "日新技研、過去文書の全文検索システムをLLMで構築──費用を抑えつつお蔵入り資料が財産に",
+      "summary_ja": "送風機メーカーの日新技研が、大規模言語モデル（LLM）を利用した全文検索システムを構築中。過去の文書からテキストデータを抽出し、生成AIで知見や教訓を引き出す。費用を抑えつつ埋もれた資料を活用する取り組み。",
+      "consultant_insight": "中堅企業のLLM活用例。コスト抑制と資産化の両立が参考になる",
+      "importance": 5,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00204/00003/"
+    },
+    {
+      "rank": 7,
+      "title_ja": "イトーキ、各部門が自らAIエージェントを作る体制へ──初代CAIOが描くAIカンパニー",
+      "summary_ja": "オフィス家具大手イトーキで初代CAIO（最高AI責任者）の竹内尚志氏が、AIカンパニー化を推進。営業や生産などの事業部門が自らAIエージェントを開発し、DX本部が安全な利用基盤を提供する体制を目指す。",
+      "consultant_insight": "現場主導のAIエージェント開発を組織設計で支える事例。全社展開のヒントに",
+      "importance": 5,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03076/112600033/"
+    },
+    {
+      "rank": 8,
+      "title_ja": "「Excel依存」から抜け出せない企業、抜け出した企業──AI時代に問われる業務の在り方",
+      "summary_ja": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなる。企業がExcelへの依存から抜け出せない理由と、業務改革を進めた企業の事例を紹介。",
+      "consultant_insight": "AI活用の前提となる業務改革の壁を整理。顧客のExcel依存度を見極める材料に",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html"
+    },
+    {
+      "rank": 9,
+      "title_ja": "川崎重工のフィジカルAIロボ戦略──2軸で分析、ファナック・トヨタとの違い",
+      "summary_ja": "川崎重工業が、造船所や介護の現場で鍛えたフィジカルAIロボットを外部に売り出す。溶接用の4脚ロボットと高齢者を見守る犬型ロボットは、いずれも開発開始から約半年で試作機を完成。ファナックやトヨタとの違いを2軸で分析。",
+      "consultant_insight": "フィジカルAI市場参入の日本勢の動き。ロボット提案の差別化要素を整理",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00011/00378/"
+    },
+    {
+      "rank": 10,
+      "title_ja": "UniConvo、生成AIでの自社の扱われ方を継続調査・分析する「VeReach GEO」提供開始",
+      "summary_ja": "UniConvo株式会社が、生成AIの中で自社や商品がどのように扱われているかを継続的に調べ、分析するサービス「VeReach GEO」の一般提供を開始。従来の検索順位のような指標がない生成AIの回答傾向を数値化する「GEO（生成エンジン最適化）」の仕組み。",
+      "consultant_insight": "生成AI時代のブランド管理手法。SEOからGEOへのシフトを提案する材料",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/455/4455740/?rss"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "SaaS終焉論に結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+      "one_liner": "AIエージェント台頭でSaaSは終わるのか、ITRの2029年度までの市場予測",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html"
+    },
+    {
+      "title_ja": "パナソニック・ソニーがいない「CES」──AI時代、日本に漂う所在なさ",
+      "one_liner": "テクノロジーの祭典CESから大手2社が撤退、日本の技術はどこへ向かうのか",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03671/111600011/"
+    },
+    {
+      "title_ja": "建設現場のデジタルツイン普及へ、「データの一元管理が欠かせない」",
+      "one_liner": "3つの壁を乗り越えるにはデータ一元管理が重要、AI融合で失敗できる現場へ",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03831/111600005/"
+    },
+    {
+      "title_ja": "トヨタのロボット事業を成功させるには",
+      "one_liner": "2030年以降に売上拡大を目指すトヨタロボティクス、FA領域から開始",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00019/00106/"
+    },
+    {
+      "title_ja": "FAに再編の波、三菱電機がABBと合弁　シュナイダーはPTC買収でソフト強化",
+      "one_liner": "三菱電機が配電制御機器事業をABBと合弁、AI活用サービスに注力",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00012/00409/"
+    },
+    {
+      "title_ja": "なぜいまフィジカルAIなのか",
+      "one_liner": "ヒューマノイドの技術進化とともに産業を変える技術として期待されるフィジカルAI",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00014/00099/"
+    },
+    {
+      "title_ja": "世界各地で建設進む「AIデータセンター」、消費電力や発熱量の大きさが課題",
+      "one_liner": "GPUを中心に構成されるAI特化型データセンター、専用設備設計が求められる",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/01679/110400310/"
+    },
+    {
+      "title_ja": "英自転車レンタル会社が示すフィジカルAIの勝ち筋、配送で実世界データ収集",
+      "one_liner": "英PORT社、電動自転車レンタルで実世界データを収集しフィジカルAIを強化",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/112300027/"
+    },
+    {
+      "title_ja": "新顔ランサムウエアの「n0n」が激増、攻撃ツールをAIで作る悪用も",
+      "one_liner": "2026年10月のランサムウエア被害が直近1年間で最悪水準、AI悪用も確認",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03053/112700025/"
+    },
+    {
+      "title_ja": "AIエージェントがDXを「吸い取る」、解雇できない日本企業を待つ悲惨な未来",
+      "one_liner": "個人の業務効率化は進むが企業全体の生産性向上に貢献しない「茶番劇」の再来",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00148/111300464/"
+    },
+    {
+      "title_ja": "AIトークノミクスの趣旨は「切り詰め」にあらず、ビジネス成果で考える",
+      "one_liner": "トークンコスト管理はビジネス成果を基準にAIの費用対効果を考える",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03837/112600002/"
+    },
+    {
+      "title_ja": "データセンター業界の新潮流「スケールアクロス」、土地・電力不足解決の切り札に",
+      "one_liner": "AIデータセンター同士を長距離・低遅延で結び1つのシステムのように扱う手法",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00138/112602155/"
+    },
+    {
+      "title_ja": "フィジカルAIも「カイゼン」、トヨタの勝ち筋　人が嫌がる作業をロボットに",
+      "one_liner": "製造現場にロボット導入し運用データからフィジカルAIをカイゼンする日本の勝ち筋",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03793/112400001/"
+    },
+    {
+      "title_ja": "スマートコンタクトレンズからスマート包帯まで、人体に近づくウェアラブル技術",
+      "one_liner": "2つのスタートアップが人間の目と皮膚に直接装着する電子機器を探求",
+      "category": "研究",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+    },
+    {
+      "title_ja": "Rocket、インドのLovable・Replit対抗サービスが資金難で閉鎖",
+      "one_liner": "Accel・Salesforce Ventures出資も投資家が資金調達を中止し数カ月分の資金に",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    }
+  ],
+  "date": "20261130",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
