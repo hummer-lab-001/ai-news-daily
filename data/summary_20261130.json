@@ -2,39 +2,39 @@
   "must_read": [
     {
       "rank": 1,
-      "title_ja": "Gemini 4 Neon、動画・3D・ゲーム制作をテスト──制作速度と日本語能力の実力",
-      "summary_ja": "GoogleのGemini 4 Neonで動画生成、小説執筆、3DゲームやBlender作品の制作を検証。制作速度や日本語能力、トークン効率を評価。細部の作り込みやアニメーションに課題が残り、継続利用への懸念も指摘されている。",
-      "consultant_insight": "Gemini 4の実用性を見極める第一次レポート。クリエイティブ系AI活用提案の参考に",
-      "importance": 4,
-      "category": "ツール",
-      "source_name": "ASCII.jp AI",
-      "url": "https://ascii.jp/elem/000/004/455/4455991/?rss"
+      "title_ja": "Claude Codeで変わるエンジニアの役割と生き残り方――プログラミングの楽しみは失われたのか",
+      "summary_ja": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もある中、米国のソフトウェア開発の求人数はClaude Code公開時点と比べて15%以上増加している。\n\nエンジニアの仕事がなくなるのではという不安がある一方で、AI時代のエンジニアは「何を作るべきか」を見極める能力、AIが生成したコードの検証能力、複雑なシステム全体の設計力が求められるようになった。\n\nコーディング作業そのものは減少するが、ビジネス課題とテクノロジーを結びつけるエンジニアの価値は逆に高まっており、スキルの転換期を迎えている。",
+      "consultant_insight": "顧客企業にはAI活用による「生産性向上」だけでなく「人材育成の再定義」が必要と提案すべき時期",
+      "importance": 5,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/"
     },
     {
       "rank": 2,
-      "title_ja": "パナソニック、AIが作業者に業務優先順を指南──QCD改善と意思決定時間半減を実現",
-      "summary_ja": "パナソニックインダストリー山口拠点で、工場の作業者に業務の優先順をガイドするAIシステムが稼働。品質・コスト・納期が全て改善し、意思決定の時間は半減。現場のAI活用で具体的な効果が出ている事例。",
-      "consultant_insight": "製造業の現場AIで定量成果が出た好例。意思決定スピード改善は他業種にも応用可能",
+      "title_ja": "参天製薬、Copilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+      "summary_ja": "眼科領域の医薬品で知られる参天製薬は、Microsoft Copilotを導入して現場主導の活用を進めている。約1年で約4000個のAIエージェントを生み出し、導入後の約1年でプラスのROIを達成した。\n\nMRの面談練習を担う医師役AIの運用や、1人当たりの業務時間削減を実現。現場の各部門が自らエージェントを開発する体制を構築し、全社的なAI活用の土壌を育てている。\n\n現場主導のアプローチにより、実際の業務課題に即したAIエージェントが次々と生まれ、実用性の高い成果を上げている。",
+      "consultant_insight": "「IT部門主導」ではなく「現場主導+IT支援」の体制設計が、AIエージェント活用の成否を分ける",
       "importance": 5,
       "category": "実務",
-      "source_name": "日経クロステック AI",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00204/00007/"
+      "source_name": "ITmedia AI+",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html"
     },
     {
       "rank": 3,
-      "title_ja": "デンソー、ベテランのPLCプログラム検図をAIで自動化──若手が知見を引き出す",
-      "summary_ja": "デンソー工機部が、工場の生産設備を制御するPLCプログラムの検図をAIで自動化するシステムの運用を開始。ベテランのチェック作業をAIが代行し、若手でもエラーを発見できる仕組みを構築。",
-      "consultant_insight": "技能伝承の壁をAIで突破。ベテラン不足に悩む製造業の実践モデル",
-      "importance": 5,
+      "title_ja": "AI時代の「緊急パッチ」対応、企業が事前に決めておくべき3つのこと",
+      "summary_ja": "AI時代に相次ぐ「緊急パッチ」にどのように対応すべきか。直近の事例を踏まえ、企業が決めておくべきことを解説する記事。AIシステムの脆弱性や不具合への迅速な対応が求められる中、事前の準備が重要になっている。\n\n企業は①緊急パッチ適用の判断基準、②適用手順とテスト方法、③ロールバック計画の3つを明確にしておく必要がある。特にAIシステムは従来のITシステムと異なる特性を持つため、専用の対応プロセスが必要。\n\nAI活用が進むほど、システムの安定運用とセキュリティ対策の重要性が高まっており、緊急時の対応体制構築が急務となっている。",
+      "consultant_insight": "AIシステムの運用ガバナンス設計において、緊急パッチ対応プロセスは必須項目として提案すべき",
+      "importance": 4,
       "category": "実務",
-      "source_name": "日経クロステック AI",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00204/00006/"
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003499/"
     },
     {
       "rank": 4,
-      "title_ja": "日本ペイント、50年分29万件の実験報告書を生成AIで活用──若手でも熟練技術者並みに",
-      "summary_ja": "日本ペイントHDが、AIによる技術情報の活用システム「Ai-Tech」を2024年から稼働。50年間に蓄積された29万件の実験報告書を生成AIで検索・活用し、若手でも熟練技術者並みに塗料を開発できる環境を目指す。",
-      "consultant_insight": "長年の技術文書がAIで覚醒。知財としての価値を再発掘する好例",
+      "title_ja": "日本ペイント、生成AIで50年間・29万件の実験報告書をよみがえらせる「Ai-Tech」",
+      "summary_ja": "日本ペイントホールディングスは、AIによる技術情報の活用システム「Ai-Tech」を2024年から稼働開始。50年間に蓄積された約29万件の実験報告書をAIで活用可能にした。\n\n若手でも熟練技術者並みに塗料を開発できるようにすることを目指し、過去の膨大な技術文書から必要な知見を引き出せる仕組みを構築。長年事業を継続してきた日本のメーカーが持つ技術文書という知的財産を、AIで覚醒させる取り組み。\n\n「たまったものを全部見るのは、人間には無理」という課題を、生成AIの全文検索とLLM活用で解決し、暗黙知の形式知化を実現している。",
+      "consultant_insight": "レガシー資産のAI活用は、製造業の差別化戦略として顧客に提案できる即効性の高いテーマ",
       "importance": 5,
       "category": "実務",
       "source_name": "日経クロステック AI",
@@ -42,75 +42,117 @@
     },
     {
       "rank": 5,
-      "title_ja": "ヤンマー建機、AI図面検索で「品番・品名しばり」を解消──グループ全体で情報利用拡大へ",
-      "summary_ja": "ヤンマー建機がAIによる類似図面検索ツールを導入し、複数部署で運用開始。原価企画担当者が過去の類似品実績を調べたいニーズから生まれた。ヤンマーグループ全体でAIを活用し、現場の暗黙知を形式知化する取り組み。",
-      "consultant_insight": "図面検索の制約を突破。製造業のナレッジ活用で即効性あり",
+      "title_ja": "パナソニック、AIが次の作業を指南――QCD改善・意思決定時間を半減",
+      "summary_ja": "パナソニックインダストリーのデバイスソリューション事業部の山口拠点は、工場の作業者に業務の優先順などをガイドするAIシステムを稼働させた。データ活用により意思決定時間を半減させることに成功。\n\n「QCD（品質・コスト・納期）が全て改善した」という効果が得られており、AIが現場の作業指示を最適化することで、生産性向上と品質改善を両立している。\n\n製造現場における実践的なAI活用事例として、作業者の経験や勘に頼っていた意思決定プロセスをデータドリブンに転換した成果が注目される。",
+      "consultant_insight": "製造業の現場DXにおいて、AIによる作業ガイダンスは即効性とROIの両面で提案しやすい",
       "importance": 5,
       "category": "実務",
       "source_name": "日経クロステック AI",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00204/00002/"
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00204/00007/"
     },
     {
       "rank": 6,
-      "title_ja": "日新技研、過去文書の全文検索システムをLLMで構築──費用を抑えつつお蔵入り資料が財産に",
-      "summary_ja": "送風機メーカーの日新技研が、大規模言語モデル（LLM）を利用した全文検索システムを構築中。過去の文書からテキストデータを抽出し、生成AIで知見や教訓を引き出す。費用を抑えつつ埋もれた資料を活用する取り組み。",
-      "consultant_insight": "中堅企業のLLM活用例。コスト抑制と資産化の両立が参考になる",
-      "importance": 5,
+      "title_ja": "デンソー工機、ベテランのPLC検図をAIで自動化――若手が知見を引き出す",
+      "summary_ja": "デンソー工機部は、工場の生産設備を制御するPLCプログラムのエラーチェック（検図）をAIで自動化するシステムの運用を開始。ベテランが長年培ってきたプログラムチェックの知見をAI化した。\n\n他のメンバーが書いたプログラムのエラーをベテランはよく分かるが、その知見を若手が引き出せる仕組みを構築。技能伝承の課題をAIで解決する実践例として注目される。\n\nPLCプログラムの品質向上と、ベテラン技術者の負担軽減を同時に実現し、製造現場の技術継承問題に対するAI活用の可能性を示している。",
+      "consultant_insight": "技能伝承問題を抱える製造業に、AIによる「暗黙知の形式知化」を具体的に提案できる事例",
+      "importance": 4,
       "category": "実務",
       "source_name": "日経クロステック AI",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00204/00003/"
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00204/00006/"
     },
     {
       "rank": 7,
-      "title_ja": "イトーキ、各部門が自らAIエージェントを作る体制へ──初代CAIOが描くAIカンパニー",
-      "summary_ja": "オフィス家具大手イトーキで初代CAIO（最高AI責任者）の竹内尚志氏が、AIカンパニー化を推進。営業や生産などの事業部門が自らAIエージェントを開発し、DX本部が安全な利用基盤を提供する体制を目指す。",
-      "consultant_insight": "現場主導のAIエージェント開発を組織設計で支える事例。全社展開のヒントに",
-      "importance": 5,
-      "category": "実務",
+      "title_ja": "イトーキ初代CAIO、「各部門がエージェントを自ら作る」AIカンパニー像を描く",
+      "summary_ja": "「AIカンパニー化」を掲げるオフィス家具大手のイトーキで、AI戦略の策定や推進を統括する初代CAIO（最高AI責任者）の竹内尚志氏が、営業や生産などの事業部門が自らAIエージェントを開発する体制を目指している。\n\nDX本部が安全な利用基盤を提供しつつ、現場部門が主体的にAIエージェントを開発・運用する「分散型AI活用」の体制を構築。IT部門主導ではなく、現場主導のAI活用を推進する組織設計が特徴。\n\nAIカンパニー化には、技術的な基盤整備だけでなく、組織文化や人材育成の変革が不可欠であることを示している。",
+      "consultant_insight": "CAIO設置と現場主導の体制設計は、AI活用のガバナンスと推進力を両立させる組織改革の要",
+      "importance": 4,
+      "category": "業界",
       "source_name": "日経クロステック AI",
       "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03076/112600033/"
     },
     {
       "rank": 8,
-      "title_ja": "「Excel依存」から抜け出せない企業、抜け出した企業──AI時代に問われる業務の在り方",
-      "summary_ja": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなる。企業がExcelへの依存から抜け出せない理由と、業務改革を進めた企業の事例を紹介。",
-      "consultant_insight": "AI活用の前提となる業務改革の壁を整理。顧客のExcel依存度を見極める材料に",
+      "title_ja": "グーグルの逆襲が始まった――「Gemini 4 Neon」に動画、ゲーム、3D制作をまかせてわかった実力",
+      "summary_ja": "Gemini 4 Neonで動画生成、小説執筆、3DゲームやBlender作品の制作を試した詳細レビュー。制作速度や日本語能力、トークン効率を評価しつつ、細部の作り込みやアニメーションの課題、継続利用への懸念も紹介している。\n\nGoogleが開発したGemini 4 Neonは、マルチモーダルな生成能力を持ち、テキストだけでなく画像・動画・3Dコンテンツの生成が可能。実際の使用感から、実用レベルに達している部分と改善が必要な部分が明らかになった。\n\nOpenAIやAnthropicとの競争が激化する中、Googleが反撃の狼煙を上げた製品として、実務での活用可能性を検証した内容。",
+      "consultant_insight": "マルチモーダル生成AIの実務適用において、ツールごとの得手不得手を見極めた使い分け提案が重要",
       "importance": 4,
-      "category": "業界",
-      "source_name": "ITmedia AI+",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html"
+      "category": "ツール",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/455/4455991/?rss"
     },
     {
       "rank": 9,
-      "title_ja": "川崎重工のフィジカルAIロボ戦略──2軸で分析、ファナック・トヨタとの違い",
-      "summary_ja": "川崎重工業が、造船所や介護の現場で鍛えたフィジカルAIロボットを外部に売り出す。溶接用の4脚ロボットと高齢者を見守る犬型ロボットは、いずれも開発開始から約半年で試作機を完成。ファナックやトヨタとの違いを2軸で分析。",
-      "consultant_insight": "フィジカルAI市場参入の日本勢の動き。ロボット提案の差別化要素を整理",
+      "title_ja": "ヤンマー建機、AI類似図面検索で「品番・品名しばり」を解消――グループ全体で展開へ",
+      "summary_ja": "ヤンマー建機は、AIによって類似図面を検索できるクラウドサービスの新ツールを導入し、複数の部署で運用を開始。原価企画の担当者が過去の類似品の実績を調べたいというニーズがきっかけだった。\n\n従来は品番や品名での検索に限られていたが、AIの画像認識技術により、形状や特徴から類似図面を見つけられるようになった。ヤンマーグループ全体としてもAIを活用して現場の暗黙知を形式知化している。\n\n過去の設計資産を有効活用し、設計業務の効率化と品質向上を実現する実践例として、他の製造業にも応用可能な取り組み。",
+      "consultant_insight": "図面検索のAI化は、設計部門の生産性向上に直結する即効性の高い施策として提案できる",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00204/00002/"
+    },
+    {
+      "rank": 10,
+      "title_ja": "川崎重工のフィジカルAIロボ戦略――2軸で分析、ファナック・トヨタとの違い",
+      "summary_ja": "川崎重工業は、造船所や介護の現場で鍛えたフィジカルAIロボットを、外部に売り出す戦略を進めている。溶接用の4脚ロボットと高齢者を見守る犬型ロボットは、いずれも開発開始から約半年で試作機を完成させた。\n\n自社の実際の現場で試行錯誤を重ねながらAIを学習させる「現場起点のフィジカルAI開発」が特徴。ファナックやトヨタとは異なるアプローチで、実環境でのデータ収集とAI学習を重視している。\n\nフィジカルAI市場が今後200兆円規模に成長すると予測される中、日本企業が強みを持つ製造現場でのロボット活用から得られるデータが競争力の源泉になる可能性を示している。",
+      "consultant_insight": "フィジカルAIは「現場データ×AI」の組み合わせが勝負――日本企業の強みを活かせる領域",
       "importance": 4,
       "category": "業界",
       "source_name": "日経クロステック AI",
       "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00011/00378/"
-    },
-    {
-      "rank": 10,
-      "title_ja": "UniConvo、生成AIでの自社の扱われ方を継続調査・分析する「VeReach GEO」提供開始",
-      "summary_ja": "UniConvo株式会社が、生成AIの中で自社や商品がどのように扱われているかを継続的に調べ、分析するサービス「VeReach GEO」の一般提供を開始。従来の検索順位のような指標がない生成AIの回答傾向を数値化する「GEO（生成エンジン最適化）」の仕組み。",
-      "consultant_insight": "生成AI時代のブランド管理手法。SEOからGEOへのシフトを提案する材料",
-      "importance": 4,
-      "category": "ツール",
-      "source_name": "ASCII.jp AI",
-      "url": "https://ascii.jp/elem/000/004/455/4455740/?rss"
     }
   ],
   "digest": [
     {
-      "title_ja": "SaaS終焉論に結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
-      "one_liner": "AIエージェント台頭でSaaSは終わるのか、ITRの2029年度までの市場予測",
+      "title_ja": "「Fit to Standardの限界」とは――AI時代のERPの役割を矢野経済研究所に聞く",
+      "one_liner": "日本企業のFit to Standard導入状況とAI時代におけるERPの役割を分析",
       "category": "業界",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html"
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html"
     },
     {
-      "title_ja": "パナソニック・ソニーがいない「CES」──AI時代、日本に漂う所在なさ",
-      "one_liner": "テクノロジーの祭典CESから大手2社が撤退、日本の技術はどこへ向かうのか",
+      "title_ja": "Autodesk、鉄道設計を支える「3層技術戦略」――点群から設計モデルへ",
+      "one_liner": "データ基盤・インテリジェントモデリング・AIの3層で鉄道設計を高度化",
+      "category": "ツール",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html"
+    },
+    {
+      "title_ja": "ソフトバンクとSynapSpark、AI・ロボットでビル管理を省人化",
+      "one_liner": "JAPAN BUILD TOKYOでビルOS「SYNAPSMART」とAI連携を展示",
+      "category": "実務",
+      "url": "https://ascii.jp/elem/000/004/456/4456005/?rss"
+    },
+    {
+      "title_ja": "「築年数が経つほど価値が上がる」建物のつくり方――ビルOSとは",
+      "one_liner": "データとAIで建物の価値を維持・向上させるビルOSの挑戦",
+      "category": "実務",
+      "url": "https://ascii.jp/elem/000/004/453/4453813/?rss"
+    },
+    {
+      "title_ja": "UniConvo、生成AIでの自社言及を分析する「VeReach GEO」提供開始",
+      "one_liner": "ChatGPTやGeminiで自社がどう語られるかを継続調査・数値化",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/455/4455740/?rss"
+    },
+    {
+      "title_ja": "AIで米行政機関への開示請求が急増、規制強化で透明性後退の恐れも",
+      "one_liner": "AIスタートアップが公文書をビジネスデータ化、自治体は対応に追われる",
+      "category": "業界",
+      "url": "https://ascii.jp/elem/000/004/455/4455995/?rss"
+    },
+    {
+      "title_ja": "米メキシコ国境のAI監視塔、下院議員が廃止を提案",
+      "one_liner": "監視塔カバー範囲内での死亡事例が4件に1件と判明、調査報道受け",
+      "category": "業界",
+      "url": "https://ascii.jp/elem/000/004/455/4455992/?rss"
+    },
+    {
+      "title_ja": "日新技研、過去文書からテキスト抽出する全文検索システム構築中",
+      "one_liner": "LLM活用で費用を抑えつつ、お蔵入り資料を財産に変える取り組み",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00204/00003/"
+    },
+    {
+      "title_ja": "パナもソニーもいない「CES」――AI時代、日本に漂う所在なさ",
+      "one_liner": "パナソニックとソニーがCESから撤退、日本の技術の行方を問う",
       "category": "業界",
       "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03671/111600011/"
     },
@@ -121,76 +163,34 @@
       "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03831/111600005/"
     },
     {
-      "title_ja": "トヨタのロボット事業を成功させるには",
-      "one_liner": "2030年以降に売上拡大を目指すトヨタロボティクス、FA領域から開始",
+      "title_ja": "ロボット事業を成功させるには――トヨタの新組織「トヨタロボティクス」",
+      "one_liner": "フィジカルAIを活用したロボットで2030年以降の売上拡大を狙う",
       "category": "業界",
       "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00019/00106/"
     },
     {
-      "title_ja": "FAに再編の波、三菱電機がABBと合弁　シュナイダーはPTC買収でソフト強化",
-      "one_liner": "三菱電機が配電制御機器事業をABBと合弁、AI活用サービスに注力",
+      "title_ja": "FAに再編の波――三菱電機がABBと合弁、シュナイダーはPTC買収",
+      "one_liner": "データとAIを活用した製造サービスに注力、業界再編が加速",
       "category": "業界",
       "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00012/00409/"
     },
     {
-      "title_ja": "なぜいまフィジカルAIなのか",
-      "one_liner": "ヒューマノイドの技術進化とともに産業を変える技術として期待されるフィジカルAI",
-      "category": "業界",
+      "title_ja": "なぜいまフィジカルAIなのか――産業を変える技術として期待",
+      "one_liner": "ヒューマノイドの技術進化とともに注目される、その本質とは",
+      "category": "研究",
       "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00014/00099/"
     },
     {
-      "title_ja": "世界各地で建設進む「AIデータセンター」、消費電力や発熱量の大きさが課題",
-      "one_liner": "GPUを中心に構成されるAI特化型データセンター、専用設備設計が求められる",
+      "title_ja": "世界各地で建設進む「AIデータセンター」、消費電力や発熱量が課題",
+      "one_liner": "GPUを中心としたAI特化型データセンター、専用設備設計が必要",
       "category": "業界",
       "url": "https://xtech.nikkei.com/atcl/nxt/column/18/01679/110400310/"
     },
     {
-      "title_ja": "英自転車レンタル会社が示すフィジカルAIの勝ち筋、配送で実世界データ収集",
-      "one_liner": "英PORT社、電動自転車レンタルで実世界データを収集しフィジカルAIを強化",
-      "category": "業界",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/112300027/"
-    },
-    {
-      "title_ja": "新顔ランサムウエアの「n0n」が激増、攻撃ツールをAIで作る悪用も",
-      "one_liner": "2026年10月のランサムウエア被害が直近1年間で最悪水準、AI悪用も確認",
-      "category": "業界",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03053/112700025/"
-    },
-    {
-      "title_ja": "AIエージェントがDXを「吸い取る」、解雇できない日本企業を待つ悲惨な未来",
-      "one_liner": "個人の業務効率化は進むが企業全体の生産性向上に貢献しない「茶番劇」の再来",
-      "category": "業界",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00148/111300464/"
-    },
-    {
-      "title_ja": "AIトークノミクスの趣旨は「切り詰め」にあらず、ビジネス成果で考える",
-      "one_liner": "トークンコスト管理はビジネス成果を基準にAIの費用対効果を考える",
+      "title_ja": "英POSTの自転車レンタルがフィジカルAIの勝ち筋を示す",
+      "one_liner": "フードデリバリー配達向け電動自転車で実世界データを収集",
       "category": "実務",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03837/112600002/"
-    },
-    {
-      "title_ja": "データセンター業界の新潮流「スケールアクロス」、土地・電力不足解決の切り札に",
-      "one_liner": "AIデータセンター同士を長距離・低遅延で結び1つのシステムのように扱う手法",
-      "category": "業界",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00138/112602155/"
-    },
-    {
-      "title_ja": "フィジカルAIも「カイゼン」、トヨタの勝ち筋　人が嫌がる作業をロボットに",
-      "one_liner": "製造現場にロボット導入し運用データからフィジカルAIをカイゼンする日本の勝ち筋",
-      "category": "業界",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03793/112400001/"
-    },
-    {
-      "title_ja": "スマートコンタクトレンズからスマート包帯まで、人体に近づくウェアラブル技術",
-      "one_liner": "2つのスタートアップが人間の目と皮膚に直接装着する電子機器を探求",
-      "category": "研究",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
-    },
-    {
-      "title_ja": "Rocket、インドのLovable・Replit対抗サービスが資金難で閉鎖",
-      "one_liner": "Accel・Salesforce Ventures出資も投資家が資金調達を中止し数カ月分の資金に",
-      "category": "業界",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/112300027/"
     }
   ],
   "date": "20261130",
