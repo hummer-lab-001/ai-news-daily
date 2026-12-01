@@ -149,14 +149,18 @@ def call_claude(user_message: str) -> dict:
     client = anthropic.Anthropic(api_key=api_key, timeout=180.0, max_retries=1)
     logger.info("Claude API にリクエスト送信中...")
 
+    # 🔴2026-12-01: claude-sonnet-4-5 は 2026-11-30 で提供終了（この日から要約が3回とも失敗した）→ claude-sonnet-5-5 へ。
+    # 5.5 は答えの前に thinking の部分が付く事がある＝先頭でなく種類（text）で選ぶ。thinking も max_tokens に数えるので 16000。
+    # 考えすぎて遅くならないよう effort は low（extra_body＝SDK の版に左右されない渡し方）。
     message = client.messages.create(
-        model="claude-sonnet-4-5",
-        max_tokens=8000,
+        model="claude-sonnet-5-5",
+        max_tokens=16000,
         system=SYSTEM_PROMPT,
         messages=[{"role": "user", "content": user_message}],
+        extra_body={"output_config": {"effort": "low"}},
     )
 
-    raw_text = message.content[0].text.strip()
+    raw_text = "".join(b.text for b in message.content if getattr(b, "type", "") == "text").strip()
     logger.info(f"Claude API 応答受信 (入力: {message.usage.input_tokens} tokens, 出力: {message.usage.output_tokens} tokens)")
 
     # JSONブロックが ```json ... ``` で囲まれている場合に対応

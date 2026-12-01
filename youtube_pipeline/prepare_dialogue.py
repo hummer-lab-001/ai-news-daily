@@ -44,7 +44,10 @@ def convert_to_dialogue(text: str) -> dict:
         print("[エラー] anthropic がインストールされていません: pip install anthropic")
         sys.exit(1)
 
-    model = os.environ.get("CLAUDE_MODEL", "claude-sonnet-4-5")
+    # 🔴2026-12-01: claude-sonnet-4-5 は 2026-11-30 で提供終了（この日から要約が3回とも失敗した）→ claude-sonnet-5-5 へ。
+    # 5.5 は答えの前に thinking の部分が付く事がある＝先頭でなく種類（text）で選ぶ。thinking も max_tokens に数えるので 16000。
+    # 考えすぎて遅くならないよう effort は low（extra_body＝SDK の版に左右されない渡し方）。
+    model = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
     # 🔴2026-08-20: タイムアウト未指定だと待ち続けてハングするため、3分で切る（上と同じ理由）
     client = anthropic.Anthropic(api_key=api_key, timeout=180.0, max_retries=1)
 
@@ -148,11 +151,12 @@ def convert_to_dialogue(text: str) -> dict:
     print(f"[Claude] {model} でダイアログ変換中...")
     response = client.messages.create(
         model=model,
-        max_tokens=8000,
+        max_tokens=16000,
         messages=[{"role": "user", "content": prompt}],
+        extra_body={"output_config": {"effort": "low"}},
     )
 
-    raw = response.content[0].text.strip()
+    raw = "".join(b.text for b in response.content if getattr(b, "type", "") == "text").strip()
     # コードブロックを削除
     raw = re.sub(r"^```(?:json)?\s*", "", raw)
     raw = re.sub(r"\s*```$", "", raw)
