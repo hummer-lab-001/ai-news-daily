@@ -1,0 +1,201 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "Anthropic、次期モデルの事前学習を6週間以上延期　連邦AI規制5原則も提案",
+      "summary_ja": "アモデイCEOはエッセイで、次期モデルの事前学習開始を少なくとも6週間延期し2027年1月にすると明らかにした。セキュリティとアライメント強化のための自主措置である。あわせて連邦レベルのAI規制5原則も提案した。批判側は、同社のロビー活動や流出した法案草案と実態は異なると指摘している。",
+      "consultant_insight": "次期モデルの提供時期がずれる可能性がある。顧客のAI導入ロードマップは特定モデルの登場を前提にせず、柔軟に組む。",
+      "importance": 5,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/"
+    },
+    {
+      "rank": 2,
+      "title_ja": "Anthropic「現行の暗号標準は破っていない」　暗号解読のうわさを否定",
+      "summary_ja": "同社エンジニアの意味深な投稿をきっかけに、AIが暗号を破ったというパニック的なうわさが広がった。これに対しAnthropicは、現行の暗号標準を破ってはいないと説明した。セキュリティ領域でのAIの能力への関心が高まっている。",
+      "consultant_insight": "セキュリティ不安が広がる局面では、顧客へ事実確認と暗号の移行方針を整理して伝えられるようにしておく。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+    },
+    {
+      "rank": 3,
+      "title_ja": "OpenAI、Anthropicに続きAIのペース抑制に言及　ただし具体策なし",
+      "summary_ja": "アモデイCEOが減速のための法制化を提案した数時間後、OpenAIのアルトマン氏とブロックマン氏が超知能への制限を求めた。ただし中身となる詳細は示していない。主要ラボ間でAI規制をめぐる議論が加速している。",
+      "consultant_insight": "規制の方向性は調達や契約条件に影響する。顧客にはガバナンス体制の準備を促す。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    },
+    {
+      "rank": 4,
+      "title_ja": "Amazon、AI搭載のDocs・Sheets・Slidesを発表　MicrosoftとGoogleに対抗",
+      "summary_ja": "AWSはAIエージェント「Quick」を組み込んだ文書・表計算・スライドのオフィスアプリ群を発表した。Microsoft 365やGoogle Workspaceに対抗する位置づけで、エージェントが作業に能動的に関わる点が特徴である。",
+      "consultant_insight": "オフィススイートの選択肢が増える。AWS利用企業には比較検討の材料として提示できる。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+    },
+    {
+      "rank": 5,
+      "title_ja": "Google、検索履歴のAI学習利用を拒否可能に　履歴保存は維持",
+      "summary_ja": "Googleは検索・マップ・ショッピングの利用履歴について、保存は維持したままAI学習への利用だけを拒否できる設定を追加すると発表した。今後数カ月かけて世界で段階的に提供する。物議を醸した方針の撤回を受けた対応である。",
+      "consultant_insight": "従業員が使うアカウントの設定ポリシーを見直す好機である。社内のデータ取扱いルールに反映する。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/"
+    },
+    {
+      "rank": 6,
+      "title_ja": "ナウキャスト、ローカルLLMで外部LLM比最大98％のコスト削減を試算",
+      "summary_ja": "ナウキャストは2026年夏、クレジットカード決済データの整備業務にローカルLLMを導入した。モデルの選定、業務の細分化、通常プログラムとの使い分けを工夫し、外部LLMと比べて費用を最大98％抑えられると試算した。",
+      "consultant_insight": "大量処理の案件では、ローカルLLMと従来プログラムの併用によるコスト最適化を提案できる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03837/112700003/"
+    },
+    {
+      "rank": 7,
+      "title_ja": "日立「HMAX」設計製造ナレッジ基盤、工数を約50％削減",
+      "summary_ja": "日立は、部門ごとに分散した製造の知識をオントロジーと生成AIで一元管理する「設計製造ナレッジプラットフォーム」の提供を始めた。日立ハイテクでの実証では、検索時間が月14時間減るなどの効果を確認した。",
+      "consultant_insight": "製造業では、ナレッジを構造化してから生成AIに載せる設計が有効である。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html"
+    },
+    {
+      "rank": 8,
+      "title_ja": "ロッテ、6つのAIエージェントで研究部門の業務を再構築　事業部門主導で内製",
+      "summary_ja": "ロッテの研究部門では、調整や書類確認のため本来業務に割ける時間が約2割まで落ち込んでいた。そこで6つのAIエージェントで業務プロセスを再構築した。ICT部門ではなく事業部門が主導して内製し、その成果を共通基盤の改善につなげている。",
+      "consultant_insight": "現場主導の内製と共通基盤の両立モデルとして、他社事例に使える。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/01/2000003567/"
+    },
+    {
+      "rank": 9,
+      "title_ja": "Cursorが「Grok Build」に改称　イチから書き直して高速化",
+      "summary_ja": "SpaceXSI（旧SpaceXAI）は、AIコーディングツール「Cursor」を「Grok Build」に改称したと発表した。ゼロから書き直したことで高速化したという。AIコーディングツール市場の再編が進んでいる。",
+      "consultant_insight": "導入済みのコーディングツールの名称や契約変更に注意し、開発組織のツール選定を再確認する。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/"
+    },
+    {
+      "rank": 10,
+      "title_ja": "Apple、Siri AIのニュース回答強化で報道機関と商業契約　日本の報道機関は未参加",
+      "summary_ja": "AppleはSiri AIの回答にニュースを活用するため、AP通信、CNN、BBCなどと商業契約を結んだ。回答には参照元へのリンクが表示される。日本の報道機関は現時点で含まれておらず、今後提携を拡大する方針である。",
+      "consultant_insight": "AI回答への引用と権利処理の潮流を、メディアやコンテンツ企業に共有できる。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "ibisOffice 0.8.9、AIアプリから文書操作できるMCPに対応",
+      "one_liner": "無料OSSオフィスがMCP対応、PDFや法令XMLも開ける",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/456/4456999/?rss"
+    },
+    {
+      "title_ja": "AIを使った不正アクセスとシステム刷新トラブルの共通点",
+      "one_liner": "自社システムとデータの実態把握を問い直す",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00138/112402154/"
+    },
+    {
+      "title_ja": "College Board、AIを使った攻撃でSATデータが流出",
+      "one_liner": "受験者の氏名とメールが流出",
+      "category": "業界",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+    },
+    {
+      "title_ja": "OpenAI、Appleに営業秘密窃取で反訴",
+      "one_liner": "AppleとOpenAIの法廷闘争が拡大",
+      "category": "業界",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+    },
+    {
+      "title_ja": "AIロボット協会、トヨタのウーブン・シティで家事データ収集",
+      "one_liner": "日本のフィジカルAI向けデータ収集体制が整う",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03793/112500002/"
+    },
+    {
+      "title_ja": "AI活用の木造住宅向け無料BIMソフト「SumiCAD」",
+      "one_liner": "確認申請を支援、有料版も準備中",
+      "category": "ツール",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00154/02992/"
+    },
+    {
+      "title_ja": "GoogleとMolecule.one、AIで商業的に有用な化学反応を発見",
+      "one_liner": "自動化ラボによる発見の可能性を示す",
+      "category": "研究",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    },
+    {
+      "title_ja": "AIロールアップのAries Global、General Catalystから5億ドル調達",
+      "one_liner": "ソフト企業を買収しAIで再生する手法",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    },
+    {
+      "title_ja": "Nvidia、チップ輸出管理を強化　人員増と追跡要件",
+      "one_liner": "密輸・転用対策でコンプライアンスを強化",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+    },
+    {
+      "title_ja": "ゴムマリ、AI-BPO「間接材の支出分析」を提供開始",
+      "one_liner": "調達の間接材支出分析をAIで代行",
+      "category": "実務",
+      "url": "https://ascii.jp/elem/000/004/456/4456981/?rss"
+    },
+    {
+      "title_ja": "Soket AI、インド主導で2700万ドル調達",
+      "one_liner": "2027年に1兆パラメータ級モデルを目指す",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+    },
+    {
+      "title_ja": "Mistral Clipstral、マルチモーダル検索向け1.2Bオープンモデル",
+      "one_liner": "軽量なオープンモデルで検索を実現",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/mistral-7b"
+    },
+    {
+      "title_ja": "Google Antigravity責任者が語る、エージェントがソフト開発を変える方法",
+      "one_liner": "AIエージェントによるソフト開発の変化を解説",
+      "category": "ツール",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    },
+    {
+      "title_ja": "Juggler、オープンソースのGUIコーディングエージェント",
+      "one_liner": "JUCE作者によるOSSのコーディングエージェント",
+      "category": "ツール",
+      "url": "https://github.com/juggler-ai/juggler"
+    },
+    {
+      "title_ja": "Nuvacore、創業8カ月でシリーズA、評価額22億ドル",
+      "one_liner": "次世代CPUスタートアップにCoatueが2億ドル",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+    }
+  ],
+  "date": "20261201",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
