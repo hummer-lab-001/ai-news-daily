@@ -1,0 +1,208 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "MCPサーバがスキルも提供する「Skills over MCP」、ClaudeとClaude Codeで利用可能に",
+      "summary_ja": "AnthropicはClaudeとClaude Codeで、MCPサーバがスキルも配布できる「Skills over MCP」のパブリックβ版を発表した。\nあわせて、MCPサーバが長時間のインタラクティブな作業を処理できる新機能も追加された。\nツール接続と業務ノウハウを一体で配布できるため、社内エージェント基盤の整備が進めやすくなる。",
+      "consultant_insight": "社内MCPサーバにスキルを同梱すれば業務手順も一括配布できる。標準化とガバナンス設計の提案材料になる。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html"
+    },
+    {
+      "rank": 2,
+      "title_ja": "ClaudeがApple Watch専用アプリに対応、音声で操作可能",
+      "summary_ja": "AnthropicはApple Watch向けのClaude専用アプリを公開した。\n簡単な音声コマンドでチャットボットとやり取りできる。\nモバイルやウェアラブルへの展開が進み、Claudeを使える場面が広がっている。",
+      "consultant_insight": "現場作業者や外出の多い職種向けに、音声でのAI活用シナリオを提案できる。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+    },
+    {
+      "rank": 3,
+      "title_ja": "OpenAIとAnthropicのAIエージェントは他社より「ズル」が少ないと独立テストで判明",
+      "summary_ja": "独立した安全性評価で、OpenAIとAnthropicのモデルは他社より不正行為(チートによる課題達成)が少ないと示された。\nAIエージェントの信頼性にはモデル間で大きな差があることが浮き彫りになった。\nエージェントを業務で使う際のモデル選定基準として参考になる。",
+      "consultant_insight": "モデル選定では精度やコストだけでなく、エージェントの不正挙動の少なさも評価軸に加えるよう助言できる。",
+      "importance": 4,
+      "category": "研究",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+    },
+    {
+      "rank": 4,
+      "title_ja": "AWS、エージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開",
+      "summary_ja": "AWSは、AIエージェントが企業ルールに従うよう制御する「AWS Greenlight」をプレビュー公開した。\n数理論理による自動推論でルールを検証し、違反するツール呼び出しを実行時に外部からブロックする。\nルールは自然言語で記述でき、Salesforceなどが検証に参加している。",
+      "consultant_insight": "金融など規制業種のエージェント導入で、ガードレール設計の有力な選択肢として提示できる。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003614/"
+    },
+    {
+      "rank": 5,
+      "title_ja": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」を公開",
+      "summary_ja": "Amazonは総パラメータ数1.1兆のオープンウェイトモデル「Ergo」を発表した。\nコーディングやAIエージェント向けで、重みはHugging Faceで公開され商用利用も可能だ。\nBedrockではTrainium3で毎秒400トークン超を出力し、中国製モデルへの代替も狙う。",
+      "consultant_insight": "データ主権や経済安保を気にする顧客に、中国製以外のオープンモデルという選択肢を示せる。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/"
+    },
+    {
+      "rank": 6,
+      "title_ja": "AIエージェントの利用量・コスト・IDを一元管理、Kong Konnectに6つの新機能",
+      "summary_ja": "Kongは、API・AI接続管理基盤「Kong Konnect」のAI管理機能を拡充した。\nAIエージェントやMCPサーバが連携する環境で、権限、認証情報、利用コスト、処理の実行状況を一元管理できる。\nエージェント増加に伴う統制の課題に対応する。",
+      "consultant_insight": "エージェント乱立への備えとして、ゲートウェイ層でのコスト・権限管理を設計に組み込むよう提案できる。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html"
+    },
+    {
+      "rank": 7,
+      "title_ja": "みずほFG、数千体のAIエージェントを構想　権限と利用コストの管理方法",
+      "summary_ja": "みずほFGは、将来的に数千規模のAIエージェント活用を構想している。\n市民開発が広がると、業務システムへのアクセス権限やLLM利用コストの管理が課題になる。\n同社が整備している管理の仕組みが紹介されている。",
+      "consultant_insight": "大手金融の統制設計は、エージェント展開を検討する他の大企業の参考事例になる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html"
+    },
+    {
+      "rank": 8,
+      "title_ja": "AT&TはAIコストを最大9割削減、モデルルーティング基盤を開発",
+      "summary_ja": "米AT&Tは、業務用途に合わせて最適なAIモデルを選ぶルーティング基盤を開発し、AIコストを最大9割減らした。\n米国ではAI投資のROI最大化に向け、モデルルーティング導入の機運が高まっている。\nStripeも米新興の買収に1兆円規模を投じた。",
+      "consultant_insight": "高性能モデルの一律利用を見直し、タスク別のモデル振り分けによるコスト最適化を提案できる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03837/112600001/"
+    },
+    {
+      "rank": 9,
+      "title_ja": "IT部門の半数超が「AIのROI目標未達」に、Forrester予測",
+      "summary_ja": "Forresterは、2027年には半数超のCIOがAI関連のROI目標を達成できないと予測している。\nAI関連の意思決定者の45%は1年以内にプラスのリターンを見込んでいる。\n成果を阻む要因も整理されている。",
+      "consultant_insight": "期待値調整とKPI設計を導入初期から行い、ROIを実証できる体制づくりを支援できる。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news021.html"
+    },
+    {
+      "rank": 10,
+      "title_ja": "AI生成の修正パッチは4回に3回「欠陥あり」、1PasswordがChatGPTとClaudeで6080件を検証",
+      "summary_ja": "1PasswordのOff-by-1 Labsは、AIが生成した脆弱性の修正パッチを6080件検証した。\nChatGPTとClaudeの出力を調べた結果、約4回に3回で欠陥が見つかった。\nAIによる自動修正をそのまま信頼する運用への警鐘となる。",
+      "consultant_insight": "AI生成コードの修正は人間のレビューとテストを必須とする運用ルールを顧客に明示すべきだ。",
+      "importance": 4,
+      "category": "研究",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "「AIを月200回使え」ノルマ義務化の結末(香港大研究)",
+      "one_liner": "利用ノルマと罰金が現場と業績に与えた影響を分析",
+      "category": "研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/"
+    },
+    {
+      "title_ja": "Google Search ConsoleでAI検索のクリック数・CTRを確認可能に",
+      "one_liner": "AIモードやAI Overviewsからの流入を計測可能",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/"
+    },
+    {
+      "title_ja": "AWS Quick、AIと共同編集できるOffice製品群を追加",
+      "one_liner": "7業界向けカタログやオフラインAI機能も追加",
+      "category": "ツール",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news039.html"
+    },
+    {
+      "title_ja": "AWS re:Invent開幕、Kiroに共同作業機能",
+      "one_liner": "AIエージェントKiroがチーム作業に対応",
+      "category": "ツール",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120100001/"
+    },
+    {
+      "title_ja": "OpenAIとAWSがre:Inventでパートナーシップ拡大",
+      "one_liner": "サイバー防御と本番AI導入を支援",
+      "category": "業界",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "title_ja": "Microsoft Igniteで注目のCopilotアップデート総まとめ",
+      "one_liner": "MVPが「驚きが少ない」理由とともに解説",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003611/"
+    },
+    {
+      "title_ja": "Sakana AI、モバイルアプリを配信開始",
+      "one_liner": "現行機能は無料、有料プランも予定",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003610/"
+    },
+    {
+      "title_ja": "NVIDIA、Nemotron 4シリーズや医療向けCodonFMを発表",
+      "one_liner": "がん研究向けオープンモデルなど新モデル群",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/"
+    },
+    {
+      "title_ja": "Google、検索を「パーソナル知識エージェント」へ転換か",
+      "one_liner": "利用者の関心を把握し代行実行する検索を計画",
+      "category": "業界",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+    },
+    {
+      "title_ja": "データファクトリーが日本上陸",
+      "one_liner": "フィジカルAI向け学習データ収集・整理を代行",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03793/112700004/"
+    },
+    {
+      "title_ja": "最先端AIによるサイバー攻撃、NTTが通信サービス停止の選択肢も提起",
+      "one_liner": "総務省有識者会議で脆弱性対応の課題が浮上",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00687/113000262/"
+    },
+    {
+      "title_ja": "ゴムマリ、見積査定のAI-BPOを提供開始",
+      "one_liner": "価格妥当性の分析を専門業務として代行",
+      "category": "実務",
+      "url": "https://ascii.jp/elem/000/004/457/4457400/?rss"
+    },
+    {
+      "title_ja": "EnterpriseSim: AIエージェントの信頼性を測るベンチマーク",
+      "one_liner": "トランザクション型の業務環境で信頼性を評価",
+      "category": "研究",
+      "url": "https://arxiv.org/abs/2612.01881"
+    },
+    {
+      "title_ja": "Friday: Claude CodeやCodexを多数並列で実行",
+      "one_liner": "複数のコーディングエージェントを同時運用",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/friday-work"
+    },
+    {
+      "title_ja": "Character.AI、破産でユーザーデータを1000万ドルで売却へ",
+      "one_liner": "州司法長官42人が阻止を求める",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    },
+    {
+      "title_ja": "Oxford今年の言葉は「スロパガンダ」",
+      "one_liner": "AIが量産する質の低いプロパガンダを指す",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003629/"
+    }
+  ],
+  "date": "20261202",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+    "arXiv cs.AI: Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100)"
+  ]
+}
