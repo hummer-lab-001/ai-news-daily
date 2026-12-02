@@ -1,0 +1,197 @@
+{
+  "must_read": [
+    {
+      "title_ja": "AWS、Claudeをオンプレミスで初提供　AI Factories経由で顧客データセンターへ",
+      "summary_ja": "AWSはフルマネージドの「AI Factories」基盤の選択肢として、Anthropic Claudeを提供する。Claudeが顧客のデータセンター内で動かせるのは初めてとなる。\nデータを外に出せない規制業種や機密性の高い業務でも、Claudeを使える道が開ける。\nクラウド一辺倒だったフロンティアモデルの提供形態が、オンプレ・ソブリン需要へ広がる動きだ。",
+      "consultant_insight": "金融・製造・官公庁などデータ持出し不可の顧客に、Claudeのオンプレ選択肢を提案材料にできる。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+      "title_ja": "OpenAI、ChatGPT PlusにDotsエージェントを展開　月20ドルで利用可能に",
+      "summary_ja": "OpenAIは、アプリ横断で日常タスクを先回りして処理するエージェント「Dots」を、世界のChatGPT Plusユーザーに提供開始した。\n当初の高額プランから月額で約80ドル安くなり、個人でも手が届く価格になった。\nモバイルアプリのデザインも刷新され、Dots専用のタブが追加された。",
+      "consultant_insight": "低価格化でエージェントが一般社員に浸透する。社内利用ルールとデータ連携範囲の整備を先に進めたい。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+    },
+    {
+      "title_ja": "OpenAIとAWSがre:Inventで提携拡大　サイバー防御と本番AI導入を支援",
+      "summary_ja": "OpenAIとAWSは、企業がサイバー防御を強化し、AIを本番環境へ移行できるよう提携を拡大すると発表した。\nAWS基盤でOpenAIのモデルを活用しやすくなり、エンタープライズ導入の選択肢が増える。\nAWSはAnthropicとも連携しており、マルチモデル戦略が一層進む。",
+      "consultant_insight": "AWS利用顧客には、モデルを固定せず複数ベンダーを使い分ける設計を勧める好機。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "OpenAI Blog",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "title_ja": "AWS re:Invent 2026開幕、AIエージェント「Kiro」に共同作業機能",
+      "summary_ja": "AWSの年次イベントが開幕し、AIエージェント型開発環境「Kiro」にチームでの共同作業機能が追加された。\nエージェント開発を個人作業からチーム開発へ広げる狙いがある。\nClaude CodeやCursorなどとの競争が一段と激しくなる。",
+      "consultant_insight": "開発エージェントの比較表にKiroを加え、チーム運用機能を軸に顧客の選定を支援したい。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120100001/"
+    },
+    {
+      "title_ja": "Google、Search ConsoleでAI検索のクリック数・CTRを確認可能に",
+      "summary_ja": "GoogleはSearch Consoleで、AIモードやAI Overviewsからのクリック数とクリック率を世界で確認できるようにした。\nあわせて「優先するニュース提供元」やDiscoverのフォロー機能も拡充した。\nAI検索による流入減の中、効果測定が可能になる。",
+      "consultant_insight": "SEO/GEO施策の効果測定に直結する。顧客サイトのAI検索流入を早速計測し、レポート化を提案できる。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/"
+    },
+    {
+      "title_ja": "Google、検索を「パーソナル知識エージェント」へ根本転換か",
+      "summary_ja": "報道によれば、Googleは検索を、ユーザーの関心を把握し代わりに行動できる「パーソナル知識エージェント」へ根本的に変える計画だ。\n検索が回答提示から行動代行へ移ると、情報流通やマーケティングの前提が変わる。\n公式発表ではなく報道ベースの情報である。",
+      "consultant_insight": "検索経由の集客に依存する顧客には、エージェント経由で選ばれるための情報整備が中期課題になる。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+    },
+    {
+      "title_ja": "Jio×Accenture、4.8億ドルの合弁で米企業向けAI市場へ",
+      "summary_ja": "リライアンス傘下のJioとAccentureは、4.8億ドル規模の合弁を設立する。\nリライアンスの事業でAI製品を開発・検証し、Accentureの顧客網で販売する。\n大手コンサルが製品開発側にも踏み込む動きだ。",
+      "consultant_insight": "大手コンサルの製品化志向が強まる中、自社の差別化は業界特化と伴走支援で示す必要がある。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+    },
+    {
+      "title_ja": "Ora、7500万ドル調達　AIエージェント向けにWebを整備",
+      "summary_ja": "Oraは、Sequoia、Index、Bessemerから7500万ドルを調達した。評価額は設立半年で4.35億ドル。\nGoogle、Anthropic、OpenAIとエージェント研究で協業し、Webをエージェントが扱える形に整える。\nエージェント対応のWeb基盤が新たな投資テーマになっている。",
+      "consultant_insight": "自社サイトやAPIをエージェントが読める形にする対応を、顧客のDX課題として提起できる。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+    },
+    {
+      "title_ja": "「AIを月200回使え、未達なら罰金」社員5000人に義務化した企業の結末",
+      "summary_ja": "香港大学の研究者らが、社内AIの利用ノルマを課した場合の現場の行動と業績への影響を分析した。\n論文は、一律ノルマよりも適応的なインセンティブ設計が有効だと示唆する。\n強制型の導入施策は、利用の質を下げる恐れがある。",
+      "consultant_insight": "利用回数KPIの危うさを示す根拠として、AI定着施策の設計見直しに使える。",
+      "importance": 4,
+      "category": "研究",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/"
+    },
+    {
+      "title_ja": "データファクトリーが日本上陸　フィジカルAIの学習データ整備を代行",
+      "summary_ja": "フィジカルAI向け学習データの収集・整理を代行する「データファクトリー」が日本で始まった。\nデータ準備はAI開発工程の約8割を占めるとされ、開発効率の向上が期待される。\n製造業を中心に、日本企業の需要が高まっている。",
+      "consultant_insight": "ロボット・製造系の顧客には、データ整備の外部委託をPoC計画に組み込むよう提案できる。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03793/112700004/"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "Sakana AIがモバイルアプリを配信開始",
+      "one_liner": "現行機能は無料、有料プランも予定",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003610/"
+    },
+    {
+      "title_ja": "Microsoft Ignite、Copilotの注目アップデートまとめ",
+      "one_liner": "MVPが「驚きが少ない」理由を解説",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003611/"
+    },
+    {
+      "title_ja": "Metaの「Muse Charm」が299ドルで発売",
+      "one_liner": "パーソナルAIエージェント搭載の小型ガジェット",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003618/"
+    },
+    {
+      "title_ja": "AWS Quick、7業界向けカタログとオフラインAIを追加",
+      "one_liner": "Office製品群と共同編集機能も拡充",
+      "category": "ツール",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news039.html"
+    },
+    {
+      "title_ja": "NVIDIA、Nemotron 4やCodonFM 5Bなど新モデル発表",
+      "one_liner": "医療・生物学向けオープンモデルも登場",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/"
+    },
+    {
+      "title_ja": "最先端AIによるサイバー攻撃、NTTがサービス停止の選択肢に言及",
+      "one_liner": "総務省の有識者会議で課題が浮上",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00687/113000262/"
+    },
+    {
+      "title_ja": "Character.AI、ユーザーデータを1000万ドルで売却へ",
+      "one_liner": "42州の司法長官が阻止を求める",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    },
+    {
+      "title_ja": "AI検索が変えるパブリッシャー支援、Googleがツール拡充",
+      "one_liner": "Favorites機能とAI検索の分析を強化",
+      "category": "ツール",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
+    },
+    {
+      "title_ja": "米判事、法廷でAIに依存した弁護士を叱責",
+      "one_liner": "指摘後もAIで質問に回答し続けた",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+    },
+    {
+      "title_ja": "Runway、世界モデルをロボット制御に応用",
+      "one_liner": "フィジカルAIを支える世界モデルの動向",
+      "category": "研究",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03088/113000027/"
+    },
+    {
+      "title_ja": "Friday：Claude Codeが書き、Codexがレビュー",
+      "one_liner": "複数コーディングエージェントを連携させるツール",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/friday-work"
+    },
+    {
+      "title_ja": "Software Factory Security",
+      "one_liner": "AIコーディングエージェント群のアクセス制御",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/permit-io"
+    },
+    {
+      "title_ja": "GoogleのCellGemma、細胞応答を予測しがん研究を加速",
+      "one_liner": "DeepMindの医療・創薬向け研究",
+      "category": "研究",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    },
+    {
+      "title_ja": "Hugging Face報告、ロボットのオープンデータが急増",
+      "one_liner": "ロボットデータ共有が大きく増加",
+      "category": "研究",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+    },
+    {
+      "title_ja": "ゴムマリ、AI-BPO『見積査定』を提供開始",
+      "one_liner": "価格妥当性の分析を専門業務として代行",
+      "category": "実務",
+      "url": "https://ascii.jp/elem/000/004/457/4457400/?rss"
+    },
+    {
+      "title_ja": "Wellows 2.0：ChatGPTやGoogle AIでの引用獲得を支援",
+      "one_liner": "AI検索で引用され続けるための施策ツール",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/wellows-3"
+    }
+  ],
+  "date": "20261203",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
