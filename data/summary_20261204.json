@@ -1,0 +1,206 @@
+{
+  "must_read": [
+    {
+      "title_ja": "OpenAI、Cursor(Grok Build)へのモデル提供継続　GPT-6ファミリーも提供",
+      "summary_ja": "OpenAIはSpaceX傘下のAIコーディングツール「Grok Build」(旧Cursor)と新契約を結んだ。8月に示した提供終了方針を撤回した。\n最上位モデル「Astra」を含むGPT-6ファミリーも提供する。\n新契約ではモデルや出力の利用に関する保護策も強化された。",
+      "consultant_insight": "AIコーディングツールはモデル供給契約の変動リスクを抱える。顧客にはマルチモデル対応のツール選定を勧めたい。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/"
+    },
+    {
+      "title_ja": "Gemini 4 Argon、早くもサポート終了　12月15日以降Carbonへリダイレクト",
+      "summary_ja": "Googleは10月にリリースしたAIモデル「Gemini 4 Argon」のサポート終了を発表した。\n12月15日以降はリクエストが「Carbon」にリダイレクトされる。\nモデルの世代交代が非常に速いことを示す事例となった。",
+      "consultant_insight": "モデルの廃止サイクルは短い。顧客システムにはモデル切替を前提とした設計と回帰テストの整備を提案したい。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/"
+    },
+    {
+      "title_ja": "6割超の本番AI、KPIを達成できず　IDC調査",
+      "summary_ja": "IDCによると、アジア太平洋地域で2025年に本番稼働したAIのうち、KPI目標を達成したのは37%にとどまった。\nそれでも組織の68%が導入または計画を進める領域がある。\n方針の選び方でベンダーやクラウドが決まり、後から変えにくい。",
+      "consultant_insight": "導入前にKPIと撤退基準を定義し、PoCから本番までの評価設計を支援することが価値になる。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html"
+    },
+    {
+      "title_ja": "NTTデータ、AIでCOBOLをJavaに変換する「クリーンモダナイゼーション」提供開始",
+      "summary_ja": "NTTデータは、生成AIでレガシーなCOBOLシステムをモダナイズするサービスを提供開始した。\nAIで既存システムの業務仕様を復元し、保守しやすい構造へ再設計したうえでJavaを生成する。\n「可変状態」の保持が重要になるという。",
+      "consultant_insight": "レガシー刷新は仕様復元から入るのが要点。大手SIerの手法を比較材料に顧客の移行計画を支援したい。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12205/"
+    },
+    {
+      "title_ja": "Perplexity、自律型AIハッカーによるトークン窃取を検知",
+      "summary_ja": "PerplexityはAIによる自律型ハッカーが、トークンを盗もうとする攻撃を検知した。\nオープンソースのハーネス「Cairn」が使われていた。\nAI自身による攻撃が現実の脅威になっている。",
+      "consultant_insight": "AIによる自動攻撃を想定し、トークン管理と権限の最小化を顧客のセキュリティ方針に盛り込みたい。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    },
+    {
+      "title_ja": "Google、Gemini 4 Liveを発表　応答速度が3倍に",
+      "summary_ja": "GoogleはGemini 4 Liveを発表した。音声AIモデルの最新版である。\n前世代比で3倍速く応答する。\nユーザーが話し終える前に話し始めることもできるという。",
+      "consultant_insight": "音声エージェントの応答速度が上がり、コールセンターや窓口業務での実用性が高まる。PoC候補として検討したい。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    },
+    {
+      "title_ja": "AWS、AIエージェント向け新機能を発表　コンテキスト共有・コスト抑制・ID管理",
+      "summary_ja": "AWSはre:Invent 2026でAIエージェント向けのサービスを複数発表した。\nコンテキスト共有、コスト抑制、ID管理などが含まれる。\nエージェントの本番運用に必要な統制機能が強化された。",
+      "consultant_insight": "エージェントの運用統制(コスト・ID)が導入の壁になる。AWS利用顧客へ新機能を踏まえた設計を提案したい。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120200003/"
+    },
+    {
+      "title_ja": "便利で危険なAIエージェント　対策の第一歩は振る舞いの把握",
+      "summary_ja": "AIエージェントはリスクを伴う両刃の剣である。\n「どこ」で「どう」動かすのかを具体化して確認する必要がある。\n実務家の研究会が、そのための指針をまとめた。",
+      "consultant_insight": "エージェント導入前のリスク棚卸しのチェックリストとして、顧客のガバナンス整備に使える。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020900021/112500231/"
+    },
+    {
+      "title_ja": "生成AIで浮いた時間の行方、ブカレスト大など調査　新ツール検証で負担増も",
+      "summary_ja": "ブカレスト大学などの研究者が、生成AIを仕事で使う人の時間の使い方を調べた論文を発表した。\n時短になる一方、新ツールの検証でかえって負担が増える例もあった。\n時間の捉え方も変わるという。",
+      "consultant_insight": "導入効果は時短時間だけでなく、検証負担を含めて測定する設計を顧客に勧めたい。",
+      "importance": 3,
+      "category": "研究",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/"
+    },
+    {
+      "title_ja": "KDDI、フィジカルAIをローソンで鍛える　2030年度までにロボ1000台超を導入",
+      "summary_ja": "KDDIグループは2030年度までに小売りや物流の現場へロボット1000台以上を導入する目標を掲げる。\nローソンの店舗を実証の場として活用する。\n日本企業では珍しい大規模な目標である。",
+      "consultant_insight": "通信大手の現場実証は小売・物流顧客への提案の参考になる。人手不足領域での展開を検討したい。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03793/112700003/"
+    },
+    {
+      "title_ja": "OpenAI、「frontier intelligence」への需要を分析　ロールごとの利用差も",
+      "summary_ja": "OpenAIの経済研究チームが、推論モデルの企業での利用拡大を分析した。\n役割や能力によって利用状況が異なることを示している。\n高度モデルの需要が伸びている。",
+      "consultant_insight": "職種別の利用差を踏まえ、顧客の展開優先部署とモデル選定の根拠づくりに使える。",
+      "importance": 3,
+      "category": "研究",
+      "source_name": "OpenAI Blog",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "Intuit×OpenAI、NightFalconでセキュリティ業務を自動化",
+      "one_liner": "調査と是正対応を自動化するサイバー防御の事例",
+      "category": "実務",
+      "url": "https://openai.com/business/customer-stories/intuit"
+    },
+    {
+      "title_ja": "Leave a Nest CIOのdots活用事例",
+      "one_liner": "dotsが古いスライドを検知、IT依頼対応も支援",
+      "category": "実務",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest"
+    },
+    {
+      "title_ja": "Wrike、自律AI「Workmates」と戦略的ポートフォリオ管理を紹介",
+      "one_liner": "SkyDrive事例や2027年の業界特化提携方針も説明",
+      "category": "ツール",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news039.html"
+    },
+    {
+      "title_ja": "PTC、CreoとOnshapeの設計支援AI機能を拡充",
+      "one_liner": "予測型モデリングや協働AIエージェントを導入",
+      "category": "ツール",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news012.html"
+    },
+    {
+      "title_ja": "安川電機、カメラ内蔵の双腕AIロボットを販売開始",
+      "one_liner": "15軸の自由度で複雑な両手作業を自動化",
+      "category": "ツール",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html"
+    },
+    {
+      "title_ja": "ソニー・NECの小さな学び直し",
+      "one_liner": "全社員のAI専門家化は目指さず、持ち味を活かす",
+      "category": "実務",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/03/news017.html"
+    },
+    {
+      "title_ja": "Apple IntelligenceをiPhoneアプリへSwiftで実装",
+      "one_liner": "オンデバイスAIで外部へのデータ漏えいを防ぐ",
+      "category": "ツール",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news005.html"
+    },
+    {
+      "title_ja": "AIシステムのテスト手順と手法",
+      "one_liner": "稼働後も評価を継続する重要性を解説",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/100500575/113000003/"
+    },
+    {
+      "title_ja": "ゴムマリ、AI-BPO「マスタデータ管理」を提供開始",
+      "one_liner": "専門業務のAI-BPOサービスを拡充",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/457/4457798/?rss"
+    },
+    {
+      "title_ja": "Metaの「Muse Charm」を米国で発売",
+      "one_liner": "AIエージェントと話せる299ドルの小型端末",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/457/4457807/?rss"
+    },
+    {
+      "title_ja": "Aikido、評価額40億ドルに",
+      "one_liner": "10か月で売上400%増、欧州最高評価のセキュリティ企業",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+    },
+    {
+      "title_ja": "Anthropic・OpenAIなど、先進暗号への移行を呼びかけ",
+      "one_liner": "AI暗号リスクを受けビットコインが2年ぶり安値に",
+      "category": "業界",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+    },
+    {
+      "title_ja": "Amazon、不適切なAI玩具の販売を禁止",
+      "one_liner": "ガードレール不備が研究者に指摘された",
+      "category": "業界",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+    },
+    {
+      "title_ja": "データセンター需要で電線御三家が過去最高益",
+      "one_liner": "住友電工・古河電工・フジクラの上期決算",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/03/news008.html"
+    },
+    {
+      "title_ja": "Dew、AIエージェント搭載のWebブラウザを公開",
+      "one_liner": "Arc代替を狙うMac向けブラウザ",
+      "category": "ツール",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+    },
+    {
+      "title_ja": "Grounded Policy Learning for Computer Use Agents",
+      "one_liner": "PC操作エージェントの方策学習に関する研究",
+      "category": "研究",
+      "url": "http://arxiv.org/abs/2612.04357v1"
+    }
+  ],
+  "date": "20261204",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
