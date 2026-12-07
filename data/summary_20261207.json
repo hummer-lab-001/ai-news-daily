@@ -2,195 +2,195 @@
   "must_read": [
     {
       "rank": 1,
-      "title_ja": "Claude Code「今後確認しない」設定の落とし穴　公開リポジトリ1122件で認証情報が漏えい",
-      "summary_ja": "AIコーディングエージェントの設定ファイル、作業履歴、プロンプトに残った認証情報が、この1カ月で相次いで漏えいした。公開リポジトリ1122件で発覚している。\n「今後確認しない」といった許可設定や履歴ファイルに認証情報が保存され、公開リポジトリ経由で外部から見つかる仕組みを解説している。\nエージェントへ渡した認証情報の保存場所と、今すぐ取れる対策も整理されている。",
-      "consultant_insight": "顧客のClaude Code導入時は、設定・履歴ファイルのgit除外とシークレットスキャンを標準ルールに組み込む。",
+      "title_ja": "Claude Codeの「今後確認しない」設定で、公開リポジトリ1122件から認証情報が漏えい",
+      "summary_ja": "AIコーディングエージェントの設定ファイル、作業履歴、プロンプトに残った認証情報が、この1カ月で相次いで漏えいした。公開リポジトリ1122件で発覚している。\n「今後確認しない」の許可設定などにより、認証情報がローカルに保存され、リポジトリ経由で外部から見つかる経路が生まれる。\n記事は認証情報の保存先と、なぜ外部から見つかるのかを整理し、今できる対策も示している。",
+      "consultant_insight": "Claude Code導入済みの顧客には、設定ファイルのgit除外とシークレットスキャンを標準運用に入れるよう提案できる。",
       "importance": 5,
-      "category": "実務",
+      "category": "ツール",
       "source_name": "ITmedia AI+",
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html"
     },
     {
       "rank": 2,
-      "title_ja": "AnthropicとOpenAIが共同声明　AIが暗号の弱点を発見、自社のPQC移行を2027年上半期に前倒し",
-      "summary_ja": "両社は未公開モデルのテスト中に暗号技術の一部の弱点を見つけ、米政府に報告したと共同声明で発表した。\nNISTの耐量子暗号(PQC)標準には影響しないとし、AIによる弱点発見は差し迫った脅威ではないとしている。\nNSAの手順に沿った早期移行を呼びかけ、自社システムの移行も2027年上半期に前倒しする。",
-      "consultant_insight": "暗号資産の棚卸しとPQC移行ロードマップ策定を、顧客のセキュリティ提案に加える好機になる。",
+      "title_ja": "みんなの銀行、LLMアクセスを一元管理する基盤でAI駆動開発のコストと監査に対応",
+      "summary_ja": "AI駆動開発の拡大で、LLMの利用コスト増加や、誰がどれほど使ったのか分からない問題が生じていた。\nみんなの銀行とゼロバンク・デザインファクトリーは、LLMへのアクセスを一元管理する基盤を整備した。\n利用状況の可視化とコスト管理に加え、金融機関に求められる監査への対応も狙う。",
+      "consultant_insight": "LLMゲートウェイによる利用量・コスト・監査ログの一元化は、金融など規制業種への提案の定番になる。",
       "importance": 5,
-      "category": "業界",
+      "category": "実務",
       "source_name": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/"
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html"
     },
     {
       "rank": 3,
-      "title_ja": "英MI6長官、AIの「再帰的自己改善」が目前と警告　開発企業に3つの要請",
-      "summary_ja": "MI6のメトレウェリ長官はドーハ・フォーラムで、AIの再帰的自己改善(RSI)が目前に迫り、広範なサイバー混乱の恐れがあると警告した。\n開発企業には、オープンウェイトを含む公開前の第三者評価、防御側への優先提供、人間の監督維持の3点を求めた。",
-      "consultant_insight": "AI規制・安全性の議論が加速している。顧客のAIガバナンス方針を見直す材料として共有したい。",
+      "title_ja": "“自称ソブリンAI”の実態：3割のベンダーが「ソブリン性の証拠は見せない」(Omdia調査)",
+      "summary_ja": "Omdiaの調査によると、ソブリン性の証拠を示さないベンダーが3割あった。「調べたいなら自腹で」と求める例もある。\nデータの保管場所だけでなく、契約やネットワークにも目を向ける必要がある。\nソブリンAIを選ぶ際は、ベンダーの主張をそのまま信頼しない検証姿勢が求められる。",
+      "consultant_insight": "ソブリンAI選定のチェックリスト(契約・運用主体・ネットワーク経路)を作り、顧客のベンダー評価に使える。",
       "importance": 4,
       "category": "業界",
       "source_name": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/"
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html"
     },
     {
       "rank": 4,
-      "title_ja": "AIエージェント新潮流　人の役割はサポートへ（スキル・ループ・ハーネス）",
-      "summary_ja": "AIエージェントの性能向上で、人が作り込んでいた部分もAIに任せられるようになり、人が手を加える領域は絞られつつある。\n変化の中心にあるキーワードは「スキル」「ループ」「ハーネス」の3つ。\nこれらを手掛かりに、エージェントへの仕事の任せ方がどう変わったかを解説している。",
-      "consultant_insight": "業務設計を人中心からエージェント中心へ組み替える際の、顧客向け説明フレームとして使える。",
+      "title_ja": "IDC分析:AIエージェントの成果を分けるのはモデル性能ではない(AWS re:Invent 63件の発表を分析)",
+      "summary_ja": "IDCのアナリストは、AWSがre:Inventで行った63件の発表を分析した。\n新しい半導体やAIモデルの発表が並ぶ中でも、AIエージェントに欠けているのは能力ではないと指摘する。\n成果を左右するのは、モデル性能以外の要素だという。",
+      "consultant_insight": "モデル選定に偏らず、ガバナンス・データ整備・運用設計に投資を配分する説得材料として使える。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html"
+    },
+    {
+      "rank": 5,
+      "title_ja": "中国銀行、厳格な統制下でローコード内製によりAIアプリを4カ月で開発、開発期間50%減",
+      "summary_ja": "中国銀行は、金融機関の厳格な統制を維持したまま、ローコード基盤による内製開発を本格化した。\nAIアプリを4カ月で開発し、開発期間を50%削減している。\n統制と開発速度を両立できた理由を、記事で解説している。",
+      "consultant_insight": "規制業種でも統制を保ったまま内製化できる事例として、慎重な顧客の合意形成に使える。",
       "importance": 4,
       "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003721/"
+    },
+    {
+      "rank": 6,
+      "title_ja": "関西電力、会議に「AI悪魔」を召喚　AIファーストで“脱JTC”を目指すDX戦略",
+      "summary_ja": "関西電力はAIファーストを掲げ、“脱JTC”を目指している。\n会議にダメ出しをする「AI悪魔」を導入するなど、ユニークな取り組みを進めている。\nIT戦略室長が、変革の道筋を語っている。",
+      "consultant_insight": "AIを反対意見役に使う会議設計は、意思決定の質を上げる低コストな施策として提案できる。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html"
+    },
+    {
+      "rank": 7,
+      "title_ja": "AIエージェント新潮流:「スキル」「ループ」「ハーネス」で人の役割はサポートへ",
+      "summary_ja": "AIの性能向上で、人が作り込んでいた部分もAIに任せられるようになった。\nこれにより、人が手を加える領域は絞られつつある。\n変化の中心にあるキーワードは「スキル」「ループ」「ハーネス」の3つで、仕事の任せ方がどう変わったかを解説している。",
+      "consultant_insight": "エージェント設計の共通語彙として整理し、顧客の業務委任範囲を再設計する議論に使える。",
+      "importance": 4,
+      "category": "ツール",
       "source_name": "日経クロステック AI",
       "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600014/113000240/"
     },
     {
-      "rank": 5,
-      "title_ja": "AX（Agent Experience）：AIエージェントにとっての使いやすさ",
-      "summary_ja": "AXとは、AIエージェントにとっての使いやすさを指す言葉で、人間向けのUXになぞらえたもの。\nAIが目的に合ったWebサイトやソフトを探し当て、その機能を正しく操作できるかに着目する。",
-      "consultant_insight": "自社サイトやAPIをエージェントが使える形に整える視点を、顧客のWeb・SaaS戦略に加える。",
-      "importance": 3,
-      "category": "実務",
-      "source_name": "日経クロステック AI",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600009/112500237/"
-    },
-    {
-      "rank": 6,
-      "title_ja": "オムロン デジタルとSmart Craftが協業　製造現場データとAIでスマートファクトリー化",
-      "summary_ja": "Smart Craftとオムロン デジタルは、製造業のスマートファクトリー化に向けた協業を11月に開始したと発表した。\n第一弾として、オムロン デジタルがクラウド型MES「Smart Craft」を販売する。\n導入から運用定着、データ活用まで一貫して支援する。",
-      "consultant_insight": "製造業顧客のAI活用の前提となる現場データ基盤整備の選択肢として提案できる。",
+      "rank": 8,
+      "title_ja": "AI活用のIT技術者、75%が「成果物の質向上」を実感",
+      "summary_ja": "生成AIを活用するITエンジニアが実感する効果についての調査を紹介している。\n75%が成果物の質が向上したと回答した。\n同じ回では、企業のサイバーレジリエンス戦略に関する12カ国調査も取り上げている。",
+      "consultant_insight": "時短だけでなく品質向上の実感データとして、導入効果の社内説明に使える。",
       "importance": 3,
       "category": "実務",
       "source_name": "ASCII.jp AI",
-      "url": "https://ascii.jp/elem/000/004/457/4457792/?rss"
-    },
-    {
-      "rank": 7,
-      "title_ja": "バイブコーディングのAnythingがサービス終了　評価額1億ドルから1年、Replitへの移行を推奨",
-      "summary_ja": "AIアプリビルダーのAnythingは、評価額1億ドルに達してから1年でサービスを終了する。\n顧客にはライバルのReplitへの移行を勧めている。",
-      "consultant_insight": "新興AIツールは終了リスクがある。導入時は撤退・データ移行の計画を契約前に確認する。",
-      "importance": 3,
-      "category": "業界",
-      "source_name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-    },
-    {
-      "rank": 8,
-      "title_ja": "Apple、AIエージェント向けApp Storeを構築か",
-      "summary_ja": "AppleはSiriを完全なエージェント型AIチャットボットにする開発を急いでおり、サードパーティサービスとの統合も進めている。\nその延長として、AIエージェント向けのApp Storeを作る可能性が報じられた。",
-      "consultant_insight": "iPhone上のエージェント流通が始まれば、自社サービスの対応準備が必要になる。",
-      "importance": 3,
-      "category": "業界",
-      "source_name": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      "url": "https://ascii.jp/elem/000/004/458/4458260/?rss"
     },
     {
       "rank": 9,
-      "title_ja": "AI OCRの仕組み：文脈考慮や特定項目の抽出で精度向上",
-      "summary_ja": "AI OCRはOCRにAIを組み合わせ、認識精度と機能を高めた技術。\n従来苦手だった手書き文字の読み取り精度が向上し、文脈を考慮した認識も可能になる。\n特定項目の抽出にも対応する。",
-      "consultant_insight": "帳票処理など紙業務の自動化提案で、基礎説明として使える。",
+      "title_ja": "ダイソー、顧客情報26万件超が漏えい　店舗別注システムへの不正アクセス",
+      "summary_ja": "大創産業は12月4日、店舗別注システムへの不正アクセスで、顧客情報26万6080件が漏えいしたと発表した。\n全店舗で商品の取り寄せ受付を停止している。\nAI活用の拡大と並行して、既存システムの防御も重要な課題である。",
+      "consultant_insight": "AI導入の前提として、周辺システムのセキュリティ棚卸しを顧客に促す材料になる。",
       "importance": 3,
-      "category": "ツール",
-      "source_name": "日経クロステック AI",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/01679/110400311/"
+      "category": "業界",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/458/4458350/?rss"
     },
     {
       "rank": 10,
-      "title_ja": "YouTube、AI生成音楽の収益化を停止",
-      "summary_ja": "YouTubeは全プラットフォームでAI生成音楽の収益化を停止する。\nTidalやDeezerなど他の配信プラットフォームも同様の措置を取った後の動きである。",
-      "consultant_insight": "AI生成コンテンツを使うマーケ施策では、プラットフォームの収益化規約の確認を促す。",
+      "title_ja": "英MI6長官、AIの「再帰的自己改善」が目前と警告　開発企業に3つの要請",
+      "summary_ja": "MI6のメトレウェリ長官はドーハ・フォーラムで、AIの再帰的自己改善が目前に迫っていると警告した。\n広範なサイバー混乱が起きる恐れがあるという。\n開発企業には、公開前の第三者評価、防御側への優先提供、人間の監督維持の3点を求めた。",
+      "consultant_insight": "AIリスク管理の外部動向として、顧客の経営層向けガバナンス議論に使える。",
       "importance": 3,
       "category": "業界",
-      "source_name": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/"
     }
   ],
   "digest": [
     {
-      "title_ja": "ファイザーCSO「AIは製薬を時代遅れにしない」",
-      "one_liner": "AIは社内のあらゆる場面で使われるが、変化は漸進的",
+      "title_ja": "バイブコーディングのAnything、AIアプリビルダーを終了",
+      "one_liner": "評価額1億ドルから1年で撤退し、顧客にReplitへの移行を推奨",
       "category": "業界",
-      "url": "https://ascii.jp/elem/000/004/458/4458326/?rss"
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
     },
     {
-      "title_ja": "AI動画は「ガチャ」から演出へ　クリエイター2人の制作術",
-      "one_liner": "プリビズを活用した2通りの制作手法を比較",
-      "category": "実務",
-      "url": "https://ascii.jp/elem/000/004/458/4458325/?rss"
+      "title_ja": "Apple、AIエージェント向けApp Storeを構築か",
+      "one_liner": "Siriのエージェント化に合わせ、外部サービス連携を拡大する構想",
+      "category": "業界",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
     },
     {
-      "title_ja": "DXは攻めの方が簡単、AXも同じ",
-      "one_liner": "業務改革は難易度が高く、新ビジネス創出は容易という論",
-      "category": "実務",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00148/112500465/"
+      "title_ja": "YouTube、AI生成音楽の収益化を停止",
+      "one_liner": "TidalやDeezerに続き、AI音楽への対応を厳格化",
+      "category": "業界",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
     },
     {
-      "title_ja": "ローカルLLMで学習支援アプリを作る（OllamaとFlask導入）",
-      "one_liner": "テスト問題を無限生成するアプリの下準備を解説",
+      "title_ja": "歌手のAdoさん、AI使用のファンアート投稿の自粛を要請",
+      "one_liner": "「クリエイターを傷つける」として生成AIの利用を控えるよう求めた",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/"
+    },
+    {
+      "title_ja": "MSI、ローカルLLM向け小型AI PC「EdgeMesa N AI+」発売",
+      "one_liner": "約1.3Lの筐体に最大128GBメモリーを搭載、12月11日発売",
       "category": "ツール",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03812/110200001/"
+      "url": "https://ascii.jp/elem/000/004/458/4458336/?rss"
     },
     {
-      "title_ja": "フィジカルAIに最適なロボットハンドは何本指か",
-      "one_liner": "「トング仮説」を検証し、指の数を比較表で整理",
-      "category": "研究",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00138/120302158/"
-    },
-    {
-      "title_ja": "小鵬、ヒューマノイドを公開　27年に接客で投入",
-      "one_liner": "自動運転と同じAI基盤と自社AI半導体を搭載",
-      "category": "業界",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03367/120100054/"
-    },
-    {
-      "title_ja": "Qwen4-35B-A3B：ローカル向け初のオープンウェイトQwen4",
-      "one_liner": "ローカル環境向けのオープンモデル",
+      "title_ja": "Qwen4-35B-A3B、ローカル向け初のオープンウェイトQwen4",
+      "one_liner": "ローカル環境での運用を想定したオープンウェイトモデル",
       "category": "ツール",
       "url": "https://www.producthunt.com/products/qwen3"
     },
     {
-      "title_ja": "Molmo 3：3D groundingに対応した4B/8B視覚言語モデル",
-      "one_liner": "Ai2が公開したオープンモデル",
-      "category": "研究",
-      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence"
+      "title_ja": "Notion Notetaker、AIエージェントも使える会議メモ機能",
+      "one_liner": "会議の記憶をチームとAIエージェントで共有",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/notion"
     },
     {
-      "title_ja": "dl.new：コーディングエージェント向け定額ルーター",
-      "one_liner": "月額固定でコーディングエージェントを利用",
+      "title_ja": "dl.new、コーディングエージェント向け定額ルーター",
+      "one_liner": "従量課金ではなく定額でコーディングエージェントを利用",
       "category": "ツール",
       "url": "https://www.producthunt.com/products/dl-new"
     },
     {
-      "title_ja": "Pangram CEO「AI検出は万能ではない」",
-      "one_liner": "AI検出ツールを絶対視すべきでないと認める",
+      "title_ja": "AX（Agent Experience）とは",
+      "one_liner": "AIエージェントにとっての使いやすさを指す概念",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600009/112500237/"
+    },
+    {
+      "title_ja": "DXは攻めの方が簡単、AXでも同様",
+      "one_liner": "業務改革は難易度が高く、新ビジネス創出は比較的容易という主張",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00148/112500465/"
+    },
+    {
+      "title_ja": "オムロン デジタルとSmart Craft、スマートファクトリー化で協業",
+      "one_liner": "クラウドMESの販売と、導入から運用定着までを一貫して支援",
+      "category": "実務",
+      "url": "https://ascii.jp/elem/000/004/457/4457792/?rss"
+    },
+    {
+      "title_ja": "ファイザーCSO、AIは製薬を漸進的に変える",
+      "one_liner": "社内のあらゆる場面で活用中だが、変化は段階的だと語る",
+      "category": "業界",
+      "url": "https://ascii.jp/elem/000/004/458/4458326/?rss"
+    },
+    {
+      "title_ja": "AI OCRの仕組み：文脈考慮や特定項目の抽出",
+      "one_liner": "手書き文字の認識精度が向上し、文脈を考慮した読み取りも可能に",
+      "category": "ツール",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/01679/110400311/"
+    },
+    {
+      "title_ja": "Pangram CEO「AI検出ツールは無謬ではない」",
+      "one_liner": "AI検出ツールを絶対視すべきでないと自ら認める",
       "category": "業界",
       "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
     },
     {
-      "title_ja": "司法長官、Nvidiaに犯罪はないとの認識",
-      "one_liner": "日曜のニュース番組で複数回Nvidiaを擁護",
+      "title_ja": "小鵬、ヒューマノイドを公開　2027年に接客で投入",
+      "one_liner": "自動運転と同じAI基盤と自社開発半導体を搭載、触覚センサーは1500点",
       "category": "業界",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
-    },
-    {
-      "title_ja": "Juggler：オープンソースのGUIコーディングエージェント",
-      "one_liner": "JUCE作者によるOSSツール",
-      "category": "ツール",
-      "url": "https://github.com/juggler-ai/juggler"
-    },
-    {
-      "title_ja": "Plandex：複雑なタスク向けAIコーディングエンジン",
-      "one_liner": "大規模タスクに対応するコーディング支援",
-      "category": "ツール",
-      "url": "https://github.com/plandex-ai/plandex"
-    },
-    {
-      "title_ja": "Copanion：信頼できる自律研究エージェントを目指して",
-      "one_liner": "自律型リサーチエージェントの信頼性に関する論文",
-      "category": "研究",
-      "url": "https://arxiv.org/abs/2612.04936"
-    },
-    {
-      "title_ja": "PandaProbe：エージェントのミスを減らす",
-      "one_liner": "エージェントの精度改善を支援するツール",
-      "category": "ツール",
-      "url": "https://www.producthunt.com/products/pandaprobe"
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03367/120100054/"
     }
   ],
   "date": "20261207",
