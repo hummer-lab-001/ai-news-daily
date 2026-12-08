@@ -57,7 +57,7 @@
     <div class="max-w-2xl mx-auto px-4 py-3 flex items-center justify-between">
       <div>
         <h1 class="text-lg font-bold leading-tight">📰 今日のAIニュース</h1>
-        <p class="text-blue-200 text-xs mt-0.5">2026年12月08日 &nbsp;|&nbsp; 最終更新: 13:09 JST</p>
+        <p class="text-blue-200 text-xs mt-0.5">2026年12月08日 &nbsp;|&nbsp; 最終更新: 15:40 JST</p>
       </div>
       <button
         onclick="document.documentElement.classList.toggle('dark'); localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light')"
@@ -71,140 +71,47 @@
     <section>
       <h2 class="text-xl font-bold mb-4 flex items-center gap-2">
         <span class="bg-red-600 text-white text-xs px-2 py-0.5 rounded font-semibold">必読</span>
-        TOP 11
+        TOP 10
       </h2>
 
       
       <div class="space-y-4">
         
-        <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
+        <article class="border-l-4 rounded-lg p-4 shadow-sm border-red-500 bg-red-50 dark:bg-gray-800 dark:border-opacity-60">
           <div class="flex items-start justify-between gap-2 mb-1">
             <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#</span>
-              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#1</span>
+              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
             </div>
             <span class="text-sm whitespace-nowrap">
-              <span class="text-orange-400 font-bold">★★★★</span><span class="text-gray-300">☆</span>
+              <span class="text-red-500 font-bold">★★★★★</span><span class="text-gray-300"></span>
             </span>
           </div>
 
           <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://www.itmedia.co.jp/news/article/2612/08/2000003819/" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.itmedia.co.jp/news/article/2612/08/2000003808/" target="_blank" rel="noopener noreferrer"
                class="hover:underline text-blue-700 dark:text-blue-400">
-              アモデイCEO、中国を含むAI開発の世界的一時停止に条件付きで賛成
+              OpenAI・Microsoft・NVIDIA・Notionが「Interoperable Context」を始動、エージェント間でスキルや指示を持ち運べる
             </a>
           </h3>
 
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">AnthropicのダリオCEOは、検証可能な形で中国を含む世界規模のAI開発一時停止が実現するなら賛成するとXで表明した。
-ただし実現性は極めて低いとし、民主主義国の法規制と対中輸出規制を組み合わせた開発減速を改めて提案した。
-安全規制への姿勢をめぐる批判にも反論し、立法への積極関与を表明している。</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">OpenAI、Microsoft、NVIDIA、Notion Labsの4社が、AIエージェント間の相互運用性を高める「Interoperable Context」を立ち上げた。
+MCPやAGENTS.mdなどの標準への対応を広げ、複数のAIツール間でナレッジベース、スキル、指示を共有できるようにする。
+The Vergeも同じ動きを報じており、ベンダーロックインを避けるエージェント基盤の標準化が進む。</p>
 
           
           <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 規制動向は調達方針に直結する。ベンダーの安全・規制姿勢を選定基準に加えるよう顧客へ助言したい。
+            💼 <strong>実務ポイント:</strong> スキルや指示を資産として標準形式で管理する方針を、顧客のエージェント設計に今から取り入れる提案ができる。
           </div>
           
 
           <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
-        </article>
-        
-        <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
-          <div class="flex items-start justify-between gap-2 mb-1">
-            <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#</span>
-              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-gray-100 text-gray-800">研究</span>
-            </div>
-            <span class="text-sm whitespace-nowrap">
-              <span class="text-orange-400 font-bold">★★★★</span><span class="text-gray-300">☆</span>
-            </span>
-          </div>
-
-          <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/" target="_blank" rel="noopener noreferrer"
-               class="hover:underline text-blue-700 dark:text-blue-400">
-              Anthropicの数学者、Claudeで「ABC予想」を証明したと投稿
-            </a>
-          </h3>
-
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">Anthropic所属の数学者レベント・アルポーゲ氏が、同僚とClaudeを活用して数学の未解決問題「ABC予想」を証明したとXで投稿した。
-先にリーマン予想でも同様の成果が報じられており、AIによる数学的発見が続いている。
-検証の行方に注目が集まる。</p>
-
-          
-          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 高度推論の進化を示す材料。ただし検証待ちなので、顧客には過度な期待を避けた説明を。
-          </div>
-          
-
-          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
-        </article>
-        
-        <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
-          <div class="flex items-start justify-between gap-2 mb-1">
-            <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#</span>
-              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
-            </div>
-            <span class="text-sm whitespace-nowrap">
-              <span class="text-orange-400 font-bold">★★★★</span><span class="text-gray-300">☆</span>
-            </span>
-          </div>
-
-          <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://www.itmedia.co.jp/business/articles/2612/08/news021.html" target="_blank" rel="noopener noreferrer"
-               class="hover:underline text-blue-700 dark:text-blue-400">
-              Anthropic日韓の1人広報が明かすClaude実践術：日程調整3時間→1時間
-            </a>
-          </h3>
-
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">Anthropicで日本と韓国の広報を1人で担う寒田美緒氏が、少人数チームでのClaude活用法を紹介した。
-3時間かかっていた日程調整を1時間以内に短縮する自動化ノウハウを公開している。
-アイデア出しの拡張より得意な用途についても語っている。</p>
-
-          
-          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 少人数部門向けの具体的な型として、導入研修や社内展開の事例に転用しやすい。
-          </div>
-          
-
-          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
-        </article>
-        
-        <article class="border-l-4 rounded-lg p-4 shadow-sm border-yellow-400 bg-yellow-50 dark:bg-gray-800 dark:border-opacity-60">
-          <div class="flex items-start justify-between gap-2 mb-1">
-            <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#</span>
-              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-gray-100 text-gray-800">研究</span>
-            </div>
-            <span class="text-sm whitespace-nowrap">
-              <span class="text-yellow-500 font-bold">★★★</span><span class="text-gray-300">☆☆</span>
-            </span>
-          </div>
-
-          <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://xtech.nikkei.com/atcl/nxt/column/18/03098/110400094/" target="_blank" rel="noopener noreferrer"
-               class="hover:underline text-blue-700 dark:text-blue-400">
-              Claudeで量子回路設計、計算リソース推定量を削減（Anthropic×ハーバード大）
-            </a>
-          </h3>
-
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">AnthropicとハーバードLの研究者らが、Claudeで8つのタスクの量子回路を設計した。
-量子アルゴリズムの主要な処理に必要な計算リソースの推定量を削減した。
-AIが科学・工学の設計領域で成果を出し始めている例である。</p>
-
-          
-          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 研究開発部門のAI活用提案で、設計最適化の先行事例として使える。
-          </div>
-          
-
-          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: 日経クロステック AI</p>
         </article>
         
         <article class="border-l-4 rounded-lg p-4 shadow-sm border-red-500 bg-red-50 dark:bg-gray-800 dark:border-opacity-60">
           <div class="flex items-start justify-between gap-2 mb-1">
             <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#</span>
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#2</span>
               <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
             </div>
             <span class="text-sm whitespace-nowrap">
@@ -215,48 +122,17 @@ AIが科学・工学の設計領域で成果を出し始めている例である
           <h3 class="font-bold text-base leading-snug mb-2">
             <a href="https://www.itmedia.co.jp/news/article/2612/08/2000003811/" target="_blank" rel="noopener noreferrer"
                class="hover:underline text-blue-700 dark:text-blue-400">
-              SalesforceとOpenAIが「ChatGPTforce」発表、dotsで営業対応を実現
+              SalesforceとOpenAIが「ChatGPTforce」を発表、dotsと話して営業対応
             </a>
           </h3>
 
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">SalesforceとOpenAIが提携を強化し、両社製品を統合した「ChatGPTforce」を発表した。
-OpenAIのdotsと話すだけで、Salesforce上の状況把握や見積もり作成など営業対応ができる。
-営業現場でのエージェント活用が進む。</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表した。
+OpenAIのdotsと対話するだけで、Salesforce上の商談状況の把握や見積もり作成といった営業対応ができる。
+アルトマンCEOはdotsの活用でPlusプランの料金以上に節約できる可能性が高いと述べた。</p>
 
           
           <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> Salesforce利用企業には営業DXの有力な選択肢。権限設計とデータ連携の整理から着手を。
-          </div>
-          
-
-          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
-        </article>
-        
-        <article class="border-l-4 rounded-lg p-4 shadow-sm border-red-500 bg-red-50 dark:bg-gray-800 dark:border-opacity-60">
-          <div class="flex items-start justify-between gap-2 mb-1">
-            <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#</span>
-              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
-            </div>
-            <span class="text-sm whitespace-nowrap">
-              <span class="text-red-500 font-bold">★★★★★</span><span class="text-gray-300"></span>
-            </span>
-          </div>
-
-          <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://www.itmedia.co.jp/news/article/2612/08/2000003808/" target="_blank" rel="noopener noreferrer"
-               class="hover:underline text-blue-700 dark:text-blue-400">
-              OpenAI・Microsoft・NVIDIA・Notion、エージェント相互運用性の「Interoperable Context」始動
-            </a>
-          </h3>
-
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">4社がAIエージェント間の相互運用性を高める取り組みを立ち上げた。
-MCPやAGENTS.mdなどの標準対応を広げ、複数ツール間でナレッジやスキル、指示を持ち運べるようにする。
-ベンダーロックイン緩和が期待される。</p>
-
-          
-          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 特定ツールに依存しない設計を勧める根拠になる。スキルや指示の資産化を今から進めたい。
+            💼 <strong>実務ポイント:</strong> Salesforce導入済みの顧客には、営業業務の対話型自動化を試す具体的なPoC題材になる。
           </div>
           
 
@@ -266,7 +142,131 @@ MCPやAGENTS.mdなどの標準対応を広げ、複数ツール間でナレッ�
         <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
           <div class="flex items-start justify-between gap-2 mb-1">
             <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#</span>
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#3</span>
+              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
+            </div>
+            <span class="text-sm whitespace-nowrap">
+              <span class="text-orange-400 font-bold">★★★★</span><span class="text-gray-300">☆</span>
+            </span>
+          </div>
+
+          <h3 class="font-bold text-base leading-snug mb-2">
+            <a href="https://www.itmedia.co.jp/business/articles/2612/08/news021.html" target="_blank" rel="noopener noreferrer"
+               class="hover:underline text-blue-700 dark:text-blue-400">
+              Anthropic日韓広報が明かすClaude実践術、日程調整を3時間から1時間以内に
+            </a>
+          </h3>
+
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">Anthropicで日本と韓国の広報を1人で担う寒田美緒氏が、少人数チームでのClaude活用法を語った。
+3時間かかっていた日程調整を1時間以内に短縮した自動化ノウハウを紹介している。
+アイデア出しの拡張より苦手な作業を任せる使い方など、現場目線の知見が得られる。</p>
+
+          
+          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
+            💼 <strong>実務ポイント:</strong> 少人数部門でも成果が出る定型業務の自動化例として、顧客研修にそのまま使える。
+          </div>
+          
+
+          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
+        </article>
+        
+        <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
+          <div class="flex items-start justify-between gap-2 mb-1">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#4</span>
+              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-gray-100 text-gray-800">研究</span>
+            </div>
+            <span class="text-sm whitespace-nowrap">
+              <span class="text-orange-400 font-bold">★★★★</span><span class="text-gray-300">☆</span>
+            </span>
+          </div>
+
+          <h3 class="font-bold text-base leading-snug mb-2">
+            <a href="https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/" target="_blank" rel="noopener noreferrer"
+               class="hover:underline text-blue-700 dark:text-blue-400">
+              AnthropicのClaudeでABC予想を証明か、リーマン予想に続く数学成果
+            </a>
+          </h3>
+
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">Anthropic所属の数学者レベント・アルポーゲ氏が、同僚とClaudeを活用して数学の未解決問題であるABC予想を証明したとXで投稿した。
+リーマン予想に続く成果として注目される。
+検証が今後の焦点となるが、AIによる高度な推論能力の進展を示す事例だ。</p>
+
+          
+          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
+            💼 <strong>実務ポイント:</strong> 推論能力の進化を示す材料として、研究開発部門向けのAI活用提案の説得力を高められる。
+          </div>
+          
+
+          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
+        </article>
+        
+        <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
+          <div class="flex items-start justify-between gap-2 mb-1">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#5</span>
+              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
+            </div>
+            <span class="text-sm whitespace-nowrap">
+              <span class="text-orange-400 font-bold">★★★★</span><span class="text-gray-300">☆</span>
+            </span>
+          </div>
+
+          <h3 class="font-bold text-base leading-snug mb-2">
+            <a href="https://www.itmedia.co.jp/news/article/2612/08/2000003819/" target="_blank" rel="noopener noreferrer"
+               class="hover:underline text-blue-700 dark:text-blue-400">
+              アモデイCEO、中国を含む検証可能なAI開発の一時停止に条件付きで賛成
+            </a>
+          </h3>
+
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">AnthropicのアモデイCEOは、中国を含む世界規模のAI開発の一時停止が検証可能な形で実現するなら賛成するとXで示した。
+ただし実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案した。
+安全規制への姿勢をめぐる批判に反論し、立法への積極関与も表明した。</p>
+
+          
+          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
+            💼 <strong>実務ポイント:</strong> AI規制動向の変化を、顧客のガバナンス方針やリスク説明に織り込む材料になる。
+          </div>
+          
+
+          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
+        </article>
+        
+        <article class="border-l-4 rounded-lg p-4 shadow-sm border-yellow-400 bg-yellow-50 dark:bg-gray-800 dark:border-opacity-60">
+          <div class="flex items-start justify-between gap-2 mb-1">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#6</span>
+              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-gray-100 text-gray-800">研究</span>
+            </div>
+            <span class="text-sm whitespace-nowrap">
+              <span class="text-yellow-500 font-bold">★★★</span><span class="text-gray-300">☆☆</span>
+            </span>
+          </div>
+
+          <h3 class="font-bold text-base leading-snug mb-2">
+            <a href="https://xtech.nikkei.com/atcl/nxt/column/18/03098/110400094/" target="_blank" rel="noopener noreferrer"
+               class="hover:underline text-blue-700 dark:text-blue-400">
+              AnthropicとハーバードがClaudeで量子回路を設計、計算リソース推定量を削減
+            </a>
+          </h3>
+
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">AnthropicとハーバードがClaudeを使い、8つのタスクで効率的な量子回路を設計した。
+量子アルゴリズムで使われる主要な処理に必要な計算リソースの推定量を削減した。
+科学研究領域でのClaude活用が広がっていることを示す成果だ。</p>
+
+          
+          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
+            💼 <strong>実務ポイント:</strong> 素材や創薬など研究開発系の顧客に、AIの科学応用事例として紹介できる。
+          </div>
+          
+
+          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: 日経クロステック AI</p>
+        </article>
+        
+        <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
+          <div class="flex items-start justify-between gap-2 mb-1">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#7</span>
               <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
             </div>
             <span class="text-sm whitespace-nowrap">
@@ -277,17 +277,17 @@ MCPやAGENTS.mdなどの標準対応を広げ、複数ツール間でナレッ�
           <h3 class="font-bold text-base leading-snug mb-2">
             <a href="https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html" target="_blank" rel="noopener noreferrer"
                class="hover:underline text-blue-700 dark:text-blue-400">
-              MUFG、Bedrockでエージェント化し業務90%削減へ、AWSと連携強化
+              MUFG、AWSと連携強化しBedrockのAIエージェントで業務90%削減を目指す
             </a>
           </h3>
 
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">AWSはMUFGの「AIネイティブ企業」への変革に向けた連携強化を発表した。
-Amazon Bedrockを用いたAIエージェントで業務の90%削減を目指す。
-世界約2300拠点を横断するクラウド基盤のガバナンス強化も進める。</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">AWSは、MUFGが「AIネイティブ企業」への変革に向けて連携を強化したと発表した。
+Amazon BedrockのAIエージェントで業務の90%削減を進める。
+世界約2300拠点を横断するクラウド基盤のガバナンス強化も並行して実施する。</p>
 
           
           <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 金融大手の基盤刷新とガバナンス両立の事例として、大企業顧客への説得材料になる。
+            💼 <strong>実務ポイント:</strong> AI活用とクラウド基盤のガバナンス刷新をセットで進める金融向けの参考モデルになる。
           </div>
           
 
@@ -297,7 +297,7 @@ Amazon Bedrockを用いたAIエージェントで業務の90%削減を目指す�
         <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
           <div class="flex items-start justify-between gap-2 mb-1">
             <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#</span>
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#8</span>
               <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
             </div>
             <span class="text-sm whitespace-nowrap">
@@ -308,17 +308,17 @@ Amazon Bedrockを用いたAIエージェントで業務の90%削減を目指す�
           <h3 class="font-bold text-base leading-snug mb-2">
             <a href="https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news020.html" target="_blank" rel="noopener noreferrer"
                class="hover:underline text-blue-700 dark:text-blue-400">
-              JR九州、コードの9割以上をGeminiで作成　全社展開の工夫
+              JR九州と徳島県庁、Geminiで内製開発を拡大　コードの9割以上をAIで生成
             </a>
           </h3>
 
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">JR九州は生成AIの利用状況のばらつきという課題に直面した。
-一部の従業員だけのものにせず、現場の業務改善につなげるための施策を実施している。
-コードの9割以上をGeminiで書く水準に到達した。</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">JR九州はコードの9割以上をGeminiで書き、利用のばらつきを解消して全社展開を図っている。
+徳島県庁ではGeminiとPythonによる内製開発が現場から自然に広がった。
+細かなルールで縛らず、リスクをシステム側で制御して職員が試行錯誤できる環境を整えた。</p>
 
           
           <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 利用格差の解消策が実務の肝。社内展開の設計で参考にしたい。
+            💼 <strong>実務ポイント:</strong> 統制はルールではなく仕組みで担保する、現場主導型の展開設計を提案できる。
           </div>
           
 
@@ -328,37 +328,7 @@ Amazon Bedrockを用いたAIエージェントで業務の90%削減を目指す�
         <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
           <div class="flex items-start justify-between gap-2 mb-1">
             <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#</span>
-              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
-            </div>
-            <span class="text-sm whitespace-nowrap">
-              <span class="text-orange-400 font-bold">★★★★</span><span class="text-gray-300">☆</span>
-            </span>
-          </div>
-
-          <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://kn.itmedia.co.jp/kn/article/2612/08/2000003789/" target="_blank" rel="noopener noreferrer"
-               class="hover:underline text-blue-700 dark:text-blue-400">
-              徳島県庁、Geminiとデータ分析言語Pythonの内製開発が現場から拡大
-            </a>
-          </h3>
-
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">徳島県庁ではGeminiとPythonによる内製開発が、トップダウンではなく現場から自然発生的に広がった。
-細かなルールで縛らず、リスクをシステム側で制御して職員が試行錯誤できる環境を構築した。</p>
-
-          
-          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 禁止より仕組みで統制する発想は自治体・大企業のガバナンス設計にそのまま使える。
-          </div>
-          
-
-          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
-        </article>
-        
-        <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
-          <div class="flex items-start justify-between gap-2 mb-1">
-            <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#</span>
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#9</span>
               <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
             </div>
             <span class="text-sm whitespace-nowrap">
@@ -369,47 +339,48 @@ Amazon Bedrockを用いたAIエージェントで業務の90%削減を目指す�
           <h3 class="font-bold text-base leading-snug mb-2">
             <a href="https://www.itmedia.co.jp/enterprise/articles/2612/07/news058.html" target="_blank" rel="noopener noreferrer"
                class="hover:underline text-blue-700 dark:text-blue-400">
-              Zendesk、AI費用を成果連動にし予算枠で支出制御する新料金
+              Zendeskが成果連動型のAI新料金、予算枠で支出も制御
             </a>
           </h3>
 
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">AI導入では費用対効果が見えにくく支出の見通しも立てにくい。
-Zendeskはこの課題に対し、AI費用を成果に連動させ、予算枠で支出を制御できる新料金プランを打ち出した。</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">ZendeskはAI費用を成果に連動させる新料金プランを打ち出した。
+予算枠を設定して支出を制御でき、費用対効果が見えにくいという課題に対応する。
+AI導入のROIや支出の見通しに悩む企業にとって、課金モデルの転換を示す動きだ。</p>
 
           
           <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 成果課金は契約交渉の論点になる。ROI測定指標を先に定義して提案したい。
+            💼 <strong>実務ポイント:</strong> AI契約を成果課金や上限設定で設計する交渉の論点として、顧客に提示できる。
           </div>
           
 
           <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
         </article>
         
-        <article class="border-l-4 rounded-lg p-4 shadow-sm border-yellow-400 bg-yellow-50 dark:bg-gray-800 dark:border-opacity-60">
+        <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
           <div class="flex items-start justify-between gap-2 mb-1">
             <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#</span>
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#10</span>
               <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
             </div>
             <span class="text-sm whitespace-nowrap">
-              <span class="text-yellow-500 font-bold">★★★</span><span class="text-gray-300">☆☆</span>
+              <span class="text-orange-400 font-bold">★★★★</span><span class="text-gray-300">☆</span>
             </span>
           </div>
 
           <h3 class="font-bold text-base leading-snug mb-2">
             <a href="https://www.itmedia.co.jp/business/articles/2612/08/news036.html" target="_blank" rel="noopener noreferrer"
                class="hover:underline text-blue-700 dark:text-blue-400">
-              矢野経済研究所、調査レポート1400冊をAI化　数百ページを数分でパワポ化
+              矢野経済・ロッテ・日本生命の活用事例、調査資料の数分パワポ化や営業支援
             </a>
           </h3>
 
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">矢野経済研究所は市場調査レポート1400冊をAI化した。
-数百ページの資料を読み込み、要点を抜き出して数分でPowerPointにまとめられる。
-経営企画や新規事業開発の調査工数削減が見込める。</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">矢野経済は調査レポート1400冊をAI化し、数百ページの資料を数分でパワポにまとめられるようにした。
+ロッテはガーナチョコレート担当の業務をAIアプリで効率化し、成果は社員50人分に相当する。
+日本生命は営業職員の活動データをAIで分析し、売り時の提案で営業の脱属人化を進めている。</p>
 
           
           <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 自社の知的資産をAI化する事例として、情報サービス・調査系の顧客に刺さる。
+            💼 <strong>実務ポイント:</strong> 業務特化の成果を人数換算で示す事例は、顧客への効果試算の根拠として使いやすい。
           </div>
           
 
@@ -425,46 +396,20 @@ Zendeskはこの課題に対し、AI費用を成果に連動させ、予算枠�
     <section>
       <h2 class="text-xl font-bold mb-4 flex items-center gap-2">
         <span class="bg-gray-500 text-white text-xs px-2 py-0.5 rounded font-semibold">注目</span>
-        その他 16 件
+        その他 15 件
       </h2>
 
       <ul class="divide-y divide-gray-200 dark:divide-gray-700 bg-white dark:bg-gray-800 rounded-lg shadow-sm overflow-hidden">
-        
-        <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
-          <div class="min-w-0">
-            <a href="https://www.itmedia.co.jp/business/articles/2612/08/news051.html" target="_blank" rel="noopener noreferrer"
-               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              ロッテ、ガーナ担当の業務をAIアプリで効率化　成果は社員50人分
-            </a>
-            
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">目視やExcel作業をAIアプリ化し、社員50人分の成果</p>
-            
-          </div>
-        </li>
-        
-        <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
-          <div class="min-w-0">
-            <a href="https://xtech.nikkei.com/atcl/nxt/column/18/03845/120400002/" target="_blank" rel="noopener noreferrer"
-               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              日本生命、AIで営業を脱属人化　「売り時」も提案
-            </a>
-            
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">提案内容を一元管理しAIが最適なタイミングを指示</p>
-            
-          </div>
-        </li>
         
         <li class="px-4 py-3 flex items-start gap-3">
           <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
           <div class="min-w-0">
             <a href="https://www.itmedia.co.jp/aiplus/article/2612/08/2000003802/" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              200ドル級AIサブスク、最もお得なのはGoogle AI Ultra（Arena試算）
+              200ドル級AIサブスクで最もコスパが良いのはGoogle AI Ultra
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Arena Intelligenceがコスパを試算</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Arena Intelligenceが試算、Google AI Ultraが最もお得</p>
             
           </div>
         </li>
@@ -472,51 +417,25 @@ Zendeskはこの課題に対し、AI費用を成果に連動させ、予算枠�
         <li class="px-4 py-3 flex items-start gap-3">
           <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
           <div class="min-w-0">
-            <a href="https://www.itmedia.co.jp/aiplus/article/2612/08/2000003806/" target="_blank" rel="noopener noreferrer"
-               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              アルトマン氏「dotsでPlusの元が取れる」
-            </a>
-            
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">dotsの節約効果をCEOが言及</p>
-            
-          </div>
-        </li>
-        
-        <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-gray-100 text-gray-700">技術</span>
-          <div class="min-w-0">
             <a href="https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              OpenShell：形式手法で権限変更を検証するエージェント基盤OSS
+              CNCF、AIエージェント基盤OSS「OpenShell」の仕組みを公開
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">CNCFがサンドボックス実行と認証情報隠匿の仕組みを公開</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">サンドボックスと形式手法で権限変更を検証</p>
             
           </div>
         </li>
         
         <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
           <div class="min-w-0">
-            <a href="https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html" target="_blank" rel="noopener noreferrer"
+            <a href="https://ascii.jp/elem/000/004/458/4458349/?rss" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              SAPが語るAIエージェントのマルチベンダー連携の課題
+              AIコーディングエージェントを並列稼働、役割はPMに
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">全社業務適用に向けた障壁を解説</p>
-            
-          </div>
-        </li>
-        
-        <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-gray-100 text-gray-800">研究</span>
-          <div class="min-w-0">
-            <a href="https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/" target="_blank" rel="noopener noreferrer"
-               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              富士通のフルスクラッチ国産モデル、蒸留は一切なし
-            </a>
-            
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">3B規模でデータを徹底選別して精度を実現</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Claude CodeやCodexを5〜10セッション同時運用</p>
             
           </div>
         </li>
@@ -529,7 +448,7 @@ Zendeskはこの課題に対し、AI費用を成果に連動させ、予算枠�
               IT機器が高騰・品薄、逼迫は2028年まで
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">AI向けメモリー需要でサーバーは5倍超の例も</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">AI向けメモリー需要でサーバー価格が5倍超の例も</p>
             
           </div>
         </li>
@@ -542,7 +461,20 @@ Zendeskはこの課題に対し、AI費用を成果に連動させ、予算枠�
               NEC、技術開発の注力5領域を発表
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">AI基盤・ソフト開発・自律制御・セキュリティ・宇宙</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">AI基盤、ソフト開発、自律制御、セキュリティ、宇宙</p>
+            
+          </div>
+        </li>
+        
+        <li class="px-4 py-3 flex items-start gap-3">
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
+          <div class="min-w-0">
+            <a href="https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600001/113000223/" target="_blank" rel="noopener noreferrer"
+               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
+              ランサム被害から再成長へ、AI駆動で顧客価値を高める
+            </a>
+            
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">営業・商品開発をAI駆動に移行しエージェント購買にも対応</p>
             
           </div>
         </li>
@@ -552,10 +484,10 @@ Zendeskはこの課題に対し、AI費用を成果に連動させ、予算枠�
           <div class="min-w-0">
             <a href="https://www.itmedia.co.jp/business/articles/2612/08/news052.html" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              マクロミル、システム刷新で途中方針転換して成功
+              マクロミル、システム刷新で方針を大転換
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">20年分の技術負債にどう向き合ったか</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">20年分の技術負債を段階的に返済する取り組み</p>
             
           </div>
         </li>
@@ -563,25 +495,38 @@ Zendeskはこの課題に対し、AI費用を成果に連動させ、予算枠�
         <li class="px-4 py-3 flex items-start gap-3">
           <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
           <div class="min-w-0">
-            <a href="https://www.itmedia.co.jp/aiplus/article/2612/07/2000003768/" target="_blank" rel="noopener noreferrer"
+            <a href="https://ascii.jp/elem/000/004/458/4458958/?rss" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              国産AI複数で作る「発言裏取りチェッカー」
+              ChatGPT・Geminiへの質問で推奨される企業を調査
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Sarashina等でGeminiやNotebookLMの弱点を補う試み</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">不動産売却は東急リバブル、WiFiレンタルは言及率100%の例も</p>
             
           </div>
         </li>
         
         <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
           <div class="min-w-0">
-            <a href="https://ascii.jp/elem/000/004/458/4458851/?rss" target="_blank" rel="noopener noreferrer"
+            <a href="https://ascii.jp/elem/000/004/458/4458952/?rss" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              neoAI Chat、金融業界向けAIエージェントで3部門No.1
+              生成AI活用推進率を業種別に統合分析
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">シェア・契約社数・ユーザー数で首位</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">情報通信64.4%、建設25.7%、金融は上位</p>
+            
+          </div>
+        </li>
+        
+        <li class="px-4 py-3 flex items-start gap-3">
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
+          <div class="min-w-0">
+            <a href="https://ascii.jp/elem/000/004/458/4458945/?rss" target="_blank" rel="noopener noreferrer"
+               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
+              YouTube、完全AI生成楽曲を収益分配から除外
+            </a>
+            
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">人間が作詞した曲の扱いが不明瞭と指摘</p>
             
           </div>
         </li>
@@ -591,10 +536,10 @@ Zendeskはこの課題に対し、AI費用を成果に連動させ、予算枠�
           <div class="min-w-0">
             <a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              Nvidiaと北京当局の密約が中国AIの追い上げに寄与（TechCrunch）
+              Nvidiaと北京当局の秘密取引が中国AIの追い上げに寄与
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">DeepSeekが関連技術で2024年に最先端LLMを訓練したと説明</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">DeepSeekが対象技術で2024年に最先端LLMを学習</p>
             
           </div>
         </li>
@@ -604,10 +549,10 @@ Zendeskはこの課題に対し、AI費用を成果に連動させ、予算枠�
           <div class="min-w-0">
             <a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              Cohere、オープンソース文字起こしモデルを更新しnano版も公開
+              Cohere、オープンソース文字起こしモデルを更新しnano版を投入
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">口述向けの音声クリーン化モードを搭載</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">音声のノイズ除去モード付きで口述入力に適する</p>
             
           </div>
         </li>
@@ -617,10 +562,10 @@ Zendeskはこの課題に対し、AI費用を成果に連動させ、予算枠�
           <div class="min-w-0">
             <a href="https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              Instinct×DoorDash、エージェント主導の配達で提携
+              InstinctとDoorDash、エージェント主導の配達で提携
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">AIによる注文の自動化が進む</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">AIが注文まで行う自動化が現実味を帯びる</p>
             
           </div>
         </li>
@@ -628,12 +573,25 @@ Zendeskはこの課題に対し、AI費用を成果に連動させ、予算枠�
         <li class="px-4 py-3 flex items-start gap-3">
           <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
           <div class="min-w-0">
-            <a href="https://ascii.jp/elem/000/004/458/4458858/?rss" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.producthunt.com/products/gemini-6" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              自社技術・特許から新規事業を生むAI「Seeds Bridge」α版
+              Gemini 4 Live＆Live Translate、70以上の言語に対応
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">5つの起点でアイデア生成、9観点で事業性評価</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">高速な音声AIとリアルタイム翻訳</p>
+            
+          </div>
+        </li>
+        
+        <li class="px-4 py-3 flex items-start gap-3">
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
+          <div class="min-w-0">
+            <a href="https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/" target="_blank" rel="noopener noreferrer"
+               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
+              OpenAI、校内銃撃訴訟の却下を申し立て
+            </a>
+            
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">ChatGPT会話の封印要求は裁判所が却下</p>
             
           </div>
         </li>
