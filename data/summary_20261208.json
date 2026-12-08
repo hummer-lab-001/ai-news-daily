@@ -1,0 +1,206 @@
+{
+  "must_read": [
+    {
+      "title_ja": "アモデイCEO、中国を含むAI開発の世界的一時停止に条件付きで賛成",
+      "summary_ja": "AnthropicのダリオCEOは、検証可能な形で中国を含む世界規模のAI開発一時停止が実現するなら賛成するとXで表明した。\nただし実現性は極めて低いとし、民主主義国の法規制と対中輸出規制を組み合わせた開発減速を改めて提案した。\n安全規制への姿勢をめぐる批判にも反論し、立法への積極関与を表明している。",
+      "consultant_insight": "規制動向は調達方針に直結する。ベンダーの安全・規制姿勢を選定基準に加えるよう顧客へ助言したい。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/"
+    },
+    {
+      "title_ja": "Anthropicの数学者、Claudeで「ABC予想」を証明したと投稿",
+      "summary_ja": "Anthropic所属の数学者レベント・アルポーゲ氏が、同僚とClaudeを活用して数学の未解決問題「ABC予想」を証明したとXで投稿した。\n先にリーマン予想でも同様の成果が報じられており、AIによる数学的発見が続いている。\n検証の行方に注目が集まる。",
+      "consultant_insight": "高度推論の進化を示す材料。ただし検証待ちなので、顧客には過度な期待を避けた説明を。",
+      "importance": 4,
+      "category": "研究",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/"
+    },
+    {
+      "title_ja": "Anthropic日韓の1人広報が明かすClaude実践術：日程調整3時間→1時間",
+      "summary_ja": "Anthropicで日本と韓国の広報を1人で担う寒田美緒氏が、少人数チームでのClaude活用法を紹介した。\n3時間かかっていた日程調整を1時間以内に短縮する自動化ノウハウを公開している。\nアイデア出しの拡張より得意な用途についても語っている。",
+      "consultant_insight": "少人数部門向けの具体的な型として、導入研修や社内展開の事例に転用しやすい。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news021.html"
+    },
+    {
+      "title_ja": "Claudeで量子回路設計、計算リソース推定量を削減（Anthropic×ハーバード大）",
+      "summary_ja": "AnthropicとハーバードLの研究者らが、Claudeで8つのタスクの量子回路を設計した。\n量子アルゴリズムの主要な処理に必要な計算リソースの推定量を削減した。\nAIが科学・工学の設計領域で成果を出し始めている例である。",
+      "consultant_insight": "研究開発部門のAI活用提案で、設計最適化の先行事例として使える。",
+      "importance": 3,
+      "category": "研究",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03098/110400094/"
+    },
+    {
+      "title_ja": "SalesforceとOpenAIが「ChatGPTforce」発表、dotsで営業対応を実現",
+      "summary_ja": "SalesforceとOpenAIが提携を強化し、両社製品を統合した「ChatGPTforce」を発表した。\nOpenAIのdotsと話すだけで、Salesforce上の状況把握や見積もり作成など営業対応ができる。\n営業現場でのエージェント活用が進む。",
+      "consultant_insight": "Salesforce利用企業には営業DXの有力な選択肢。権限設計とデータ連携の整理から着手を。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/"
+    },
+    {
+      "title_ja": "OpenAI・Microsoft・NVIDIA・Notion、エージェント相互運用性の「Interoperable Context」始動",
+      "summary_ja": "4社がAIエージェント間の相互運用性を高める取り組みを立ち上げた。\nMCPやAGENTS.mdなどの標準対応を広げ、複数ツール間でナレッジやスキル、指示を持ち運べるようにする。\nベンダーロックイン緩和が期待される。",
+      "consultant_insight": "特定ツールに依存しない設計を勧める根拠になる。スキルや指示の資産化を今から進めたい。",
+      "importance": 5,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/"
+    },
+    {
+      "title_ja": "MUFG、Bedrockでエージェント化し業務90%削減へ、AWSと連携強化",
+      "summary_ja": "AWSはMUFGの「AIネイティブ企業」への変革に向けた連携強化を発表した。\nAmazon Bedrockを用いたAIエージェントで業務の90%削減を目指す。\n世界約2300拠点を横断するクラウド基盤のガバナンス強化も進める。",
+      "consultant_insight": "金融大手の基盤刷新とガバナンス両立の事例として、大企業顧客への説得材料になる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html"
+    },
+    {
+      "title_ja": "JR九州、コードの9割以上をGeminiで作成　全社展開の工夫",
+      "summary_ja": "JR九州は生成AIの利用状況のばらつきという課題に直面した。\n一部の従業員だけのものにせず、現場の業務改善につなげるための施策を実施している。\nコードの9割以上をGeminiで書く水準に到達した。",
+      "consultant_insight": "利用格差の解消策が実務の肝。社内展開の設計で参考にしたい。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news020.html"
+    },
+    {
+      "title_ja": "徳島県庁、Geminiとデータ分析言語Pythonの内製開発が現場から拡大",
+      "summary_ja": "徳島県庁ではGeminiとPythonによる内製開発が、トップダウンではなく現場から自然発生的に広がった。\n細かなルールで縛らず、リスクをシステム側で制御して職員が試行錯誤できる環境を構築した。",
+      "consultant_insight": "禁止より仕組みで統制する発想は自治体・大企業のガバナンス設計にそのまま使える。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/08/2000003789/"
+    },
+    {
+      "title_ja": "Zendesk、AI費用を成果連動にし予算枠で支出制御する新料金",
+      "summary_ja": "AI導入では費用対効果が見えにくく支出の見通しも立てにくい。\nZendeskはこの課題に対し、AI費用を成果に連動させ、予算枠で支出を制御できる新料金プランを打ち出した。",
+      "consultant_insight": "成果課金は契約交渉の論点になる。ROI測定指標を先に定義して提案したい。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news058.html"
+    },
+    {
+      "title_ja": "矢野経済研究所、調査レポート1400冊をAI化　数百ページを数分でパワポ化",
+      "summary_ja": "矢野経済研究所は市場調査レポート1400冊をAI化した。\n数百ページの資料を読み込み、要点を抜き出して数分でPowerPointにまとめられる。\n経営企画や新規事業開発の調査工数削減が見込める。",
+      "consultant_insight": "自社の知的資産をAI化する事例として、情報サービス・調査系の顧客に刺さる。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news036.html"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "ロッテ、ガーナ担当の業務をAIアプリで効率化　成果は社員50人分",
+      "one_liner": "目視やExcel作業をAIアプリ化し、社員50人分の成果",
+      "category": "実務",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news051.html"
+    },
+    {
+      "title_ja": "日本生命、AIで営業を脱属人化　「売り時」も提案",
+      "one_liner": "提案内容を一元管理しAIが最適なタイミングを指示",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03845/120400002/"
+    },
+    {
+      "title_ja": "200ドル級AIサブスク、最もお得なのはGoogle AI Ultra（Arena試算）",
+      "one_liner": "Arena Intelligenceがコスパを試算",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003802/"
+    },
+    {
+      "title_ja": "アルトマン氏「dotsでPlusの元が取れる」",
+      "one_liner": "dotsの節約効果をCEOが言及",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003806/"
+    },
+    {
+      "title_ja": "OpenShell：形式手法で権限変更を検証するエージェント基盤OSS",
+      "one_liner": "CNCFがサンドボックス実行と認証情報隠匿の仕組みを公開",
+      "category": "技術",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html"
+    },
+    {
+      "title_ja": "SAPが語るAIエージェントのマルチベンダー連携の課題",
+      "one_liner": "全社業務適用に向けた障壁を解説",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html"
+    },
+    {
+      "title_ja": "富士通のフルスクラッチ国産モデル、蒸留は一切なし",
+      "one_liner": "3B規模でデータを徹底選別して精度を実現",
+      "category": "研究",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/"
+    },
+    {
+      "title_ja": "IT機器が高騰・品薄、逼迫は2028年まで",
+      "one_liner": "AI向けメモリー需要でサーバーは5倍超の例も",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/113000584/113000001/"
+    },
+    {
+      "title_ja": "NEC、技術開発の注力5領域を発表",
+      "one_liner": "AI基盤・ソフト開発・自律制御・セキュリティ・宇宙",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03500/"
+    },
+    {
+      "title_ja": "マクロミル、システム刷新で途中方針転換して成功",
+      "one_liner": "20年分の技術負債にどう向き合ったか",
+      "category": "実務",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news052.html"
+    },
+    {
+      "title_ja": "国産AI複数で作る「発言裏取りチェッカー」",
+      "one_liner": "Sarashina等でGeminiやNotebookLMの弱点を補う試み",
+      "category": "実務",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003768/"
+    },
+    {
+      "title_ja": "neoAI Chat、金融業界向けAIエージェントで3部門No.1",
+      "one_liner": "シェア・契約社数・ユーザー数で首位",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/458/4458851/?rss"
+    },
+    {
+      "title_ja": "Nvidiaと北京当局の密約が中国AIの追い上げに寄与（TechCrunch）",
+      "one_liner": "DeepSeekが関連技術で2024年に最先端LLMを訓練したと説明",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    },
+    {
+      "title_ja": "Cohere、オープンソース文字起こしモデルを更新しnano版も公開",
+      "one_liner": "口述向けの音声クリーン化モードを搭載",
+      "category": "ツール",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    },
+    {
+      "title_ja": "Instinct×DoorDash、エージェント主導の配達で提携",
+      "one_liner": "AIによる注文の自動化が進む",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+    },
+    {
+      "title_ja": "自社技術・特許から新規事業を生むAI「Seeds Bridge」α版",
+      "one_liner": "5つの起点でアイデア生成、9観点で事業性評価",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/458/4458858/?rss"
+    }
+  ],
+  "date": "20261208",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
