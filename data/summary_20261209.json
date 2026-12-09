@@ -1,0 +1,207 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "Google、画像生成AI「Nano Banana 3」発表　レイヤー分割・透過背景に対応、無料ユーザーも利用可",
+      "summary_ja": "GoogleはNano Banana 3をGeminiアプリや検索で提供開始した。画像内の要素を個別に編集でき、レイヤー分割や透過背景の生成にも対応する。\n多段階の編集でも一貫性を保ち、カスタムスタイルの再現も可能とされる。\n無料プランを含む18歳以上の全ユーザーが利用できるため、制作現場への導入ハードルは低い。",
+      "consultant_insight": "バナーや資料素材の内製化が進む。無料で試せるため、ブランド規定との整合と権利面のルール整備を先に提案したい。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/"
+    },
+    {
+      "rank": 2,
+      "title_ja": "Anthropic、Claudeでの暗号解読研究を禁止　Opus 5.5などの保護措置も拡大",
+      "summary_ja": "Anthropicは利用規約を改定した。広く使われている暗号を破る手法の開発や、安全性の前提となる数学的問題の解決にClaudeを使うことを禁じた。\nOpus 5.5などで保護措置も拡大し、Cyber Verification Programの参加者向けの扱いも見直した。\nセキュリティ研究での正当な利用と悪用の線引きが、規約面で明確になった。",
+      "consultant_insight": "セキュリティ部門がClaudeを使う際、規約に抵触しないか確認が要る。検証プログラムへの参加可否も顧客と整理したい。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/"
+    },
+    {
+      "rank": 3,
+      "title_ja": "みずほ証券、PHP脆弱性対応に「Devin」活用　数日かかる調査を38分に短縮",
+      "summary_ja": "Cognition AI Japanのイベントにみずほ証券らが登壇した。人手なら数日かかるPHP脆弱性の影響調査を、自律型エージェントDevinで38分に短縮した。\n日本の金融機関での具体的な成果であり、AI駆動開発が国内でも広がっている。\n日本市場の見通しも語られた。",
+      "consultant_insight": "金融など規制業種の実績として説得力が高い。脆弱性調査など定型で工数の大きい領域から、PoCを提案できる。",
+      "importance": 5,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/"
+    },
+    {
+      "rank": 4,
+      "title_ja": "API料金は最大80倍の差　ChatGPT・Gemini・Claudeのモデル使い分け方",
+      "summary_ja": "主要LLMはほぼ毎月更新され、API料金には最大80倍の差が生じている。\n最上位、バランス型、軽量の3クラスに整理し、用途別に使い分けることがコストと成果の両立に有効だという。\nモデル選定の基準を明確にすることが、運用コストの最適化につながる。",
+      "consultant_insight": "全業務に最上位モデルを使う設計を見直す好機。タスク難易度別のルーティング方針とコスト試算を提示したい。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003831/"
+    },
+    {
+      "rank": 5,
+      "title_ja": "生成AIの業務効率化に2.3倍の差　鍵は社内情報の信頼性、体制が整う企業は6.4％",
+      "summary_ja": "生成AIを導入しても効率が上がらない企業が多い。背景には、元となる社内情報が古く、AIの回答を裏取りする手間が生じている実態がある。\n社内情報の整備体制が適切な企業はわずか6.4％で、効率化の効果には2.3倍の差が出た。",
+      "consultant_insight": "AI導入前にナレッジの鮮度管理と責任者設定を入れる提案が有効。データ整備をAI施策の初期工程に組み込みたい。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003824/"
+    },
+    {
+      "rank": 6,
+      "title_ja": "三菱UFJ銀行・NTTデータなど7社、エージェンティックコマースで協業",
+      "summary_ja": "三菱UFJ銀行やNTTデータなど7社は、AIエージェントが商品選択から購買までを支援するエージェンティックコマース分野での協業を発表した。\nAIエージェントの識別や権限管理、誤購入・不正利用の防止、発生時の役割分担を整理する。",
+      "consultant_insight": "EC・決済事業者は、エージェント経由の購買を見据えた本人性や責任分界の整理に今から着手を。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12223/"
+    },
+    {
+      "rank": 7,
+      "title_ja": "「画面なきSaaS」が台頭　SAP・オラクルがAIエージェント向け製品を投入",
+      "summary_ja": "基幹業務向けSaaSの大手が、AIエージェントに最適化した新製品を相次ぎ投入している。\n人が画面を操作する前提から、指示を受けたエージェントが業務を完全自動化する構造へ転換する。\n導入企業は業務プロセスの見直しや利用料金の管理も求められる。",
+      "consultant_insight": "SaaS契約更新時に、エージェント対応と課金体系の変化を確認する観点を、顧客のIT戦略に加えたい。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/113000583/113000001/"
+    },
+    {
+      "rank": 8,
+      "title_ja": "AIエージェントで99％が「ヒヤリハット」経験　見直すべき4つの論点",
+      "summary_ja": "AIエージェントに重要な業務判断を委ねる企業が増える一方、制御体制の整備が遅れている。\n人間の監視だけでは限界があり、調査では統制の度合いと成果に関係があることが示された。\n管理手法の見直しが急務となっている。",
+      "consultant_insight": "権限設計、ログ、承認フローなど統制の型を先に整えると、エージェントの本番展開が進めやすくなる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003826/"
+    },
+    {
+      "rank": 9,
+      "title_ja": "Microsoft、最先端AIの公開前の政府審査義務化を提言　2027年上半期の法制化を要請",
+      "summary_ja": "Microsoftは白書「AI Safety Can't Wait」で、米連邦議会に2027年上半期の包括的なAI安全法成立を求めた。\n最先端モデルの公開前審査の義務化、暗号解読目的のAI利用制限、自律的な自己改良の禁止などを提案している。",
+      "consultant_insight": "規制強化の流れを顧客のAIガバナンス方針に反映し、米国規制の動向を継続的に共有したい。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/"
+    },
+    {
+      "rank": 10,
+      "title_ja": "ドライブスルー注文の8割以上を人の介入なしで処理　飲食チェーンのAI活用事例32選",
+      "summary_ja": "くるみバディが、飲食チェーンのAI活用事例32選を無料公開した。国内外32社の事例を収録した全42ページのPDFと、試行計画を作れるExcelテンプレートが付く。\nドライブスルー注文の8割以上を人の介入なしで処理する事例も含まれる。",
+      "consultant_insight": "外食・小売顧客への提案の叩き台として使える。テンプレートで試行計画を共同作成するのも有効。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news037.html"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "NEC、cotomiのウェイト公開は計画なし",
+      "one_liner": "「完全に安全」なAIとして透明性と継続性を強調",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003847/"
+    },
+    {
+      "title_ja": "高市政権の成長戦略原案、半導体15兆円・AI拠点1000万kW追加",
+      "one_liner": "日本成長戦略実行計画の原案を提示",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/09/news043.html"
+    },
+    {
+      "title_ja": "NYT、SpaceXのAI部門を著作権侵害で提訴",
+      "one_liner": "Grokがペイウォールを回避し記事を出力と主張",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/"
+    },
+    {
+      "title_ja": "AWS、ゼロデイを11分で発見・悪用するAI攻撃を確認",
+      "one_liner": "AIエージェントによるサイバー攻撃が相次ぐ",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00676/120300241/"
+    },
+    {
+      "title_ja": "日本生命、全社DX案件90件でデジタル・AI推進室を新設",
+      "one_liner": "部門任せから全社視点のAI活用へ転換",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03845/120700003/"
+    },
+    {
+      "title_ja": "BacklogのAIにユーザー制限機能",
+      "one_liner": "企業利用の統制ニーズに対応",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/457/4457411/?rss"
+    },
+    {
+      "title_ja": "富士通、デジタルツインを自動構築するDTIを開発",
+      "one_liner": "対話でデータとモデルをAIが選定",
+      "category": "ツール",
+      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03496/"
+    },
+    {
+      "title_ja": "AIは「ハーネスを飲み込む」か",
+      "one_liner": "ハーネス改良自体をAIに任せる手法の論文が話題",
+      "category": "研究",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/040900481/113000042/"
+    },
+    {
+      "title_ja": "Canva、AIエージェント「Cora」を発表",
+      "one_liner": "プラットフォーム全体でデザイン作成が可能",
+      "category": "ツール",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+    },
+    {
+      "title_ja": "Nothing、AI議事録イヤホン「Ear Note」を199ドルで発売",
+      "one_liner": "会議録音・要約特化のAIガジェット",
+      "category": "ツール",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
+    },
+    {
+      "title_ja": "米司法省、Nvidia GPUの中国への横流しで3人を起訴",
+      "one_liner": "Megaspeed関連の輸出規制違反",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    },
+    {
+      "title_ja": "Concept、1800万ドル調達　AIエージェントを同僚化",
+      "one_liner": "役割や目標を理解するエージェントを開発",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+    },
+    {
+      "title_ja": "OpenAI、Codexで重大脆弱性への協調対応を実施",
+      "one_liner": "パッチ公開前にリスク評価と防御テストを行う",
+      "category": "実務",
+      "url": "https://openai.com/index/vulnerability-response-with-ai"
+    },
+    {
+      "title_ja": "Google Analyticsに「Ask Advisor」",
+      "one_liner": "Geminiで2026年の成果を対話的に振り返れる",
+      "category": "ツール",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+    },
+    {
+      "title_ja": "Suno、AI楽曲に人間の関与度を示すLiner Notes導入へ",
+      "one_liner": "YouTubeの収益化除外方針を受けた対応",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003843/"
+    },
+    {
+      "title_ja": "ナイアンティック・スペーシャル、3D地図AI「Vega」発表",
+      "one_liner": "実データから正確な3Dマップを生成しロボット誘導に活用",
+      "category": "研究",
+      "url": "https://ascii.jp/elem/000/004/459/4459128/?rss"
+    }
+  ],
+  "date": "20261209",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
