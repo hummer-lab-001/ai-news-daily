@@ -3,8 +3,8 @@
     {
       "rank": 1,
       "title_ja": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
-      "summary_ja": "Googleは企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Workspaceの各アプリや外部サービスと連携して動作する。AnthropicやOpenAIのモデルも選択可能になる。",
-      "consultant_insight": "Workspace導入済みの顧客は追加契約なしで試せる。業務特化のminisを使い、定型業務の委任範囲を整理するPoCを提案できる。",
+      "summary_ja": "GoogleはWorkspaceの各アプリや外部サービスと連携する企業向けGeminiエージェントを日本を含む世界で展開する。特定業務を継続して担当するAI社員「minis」もプレビュー提供する。AnthropicやOpenAIのモデルも選択でき、中小企業向けの割引も用意される。",
+      "consultant_insight": "Workspace導入済みの顧客はまずminisで定型業務の自動化を試験し、モデル選択の自由度を比較検証の材料にできる。",
       "importance": 5,
       "category": "ツール",
       "source_name": "ITmedia AI+",
@@ -13,8 +13,8 @@
     {
       "rank": 2,
       "title_ja": "AnthropicやOpenAIらが共同策定、エージェント認可の新標準「WAG」",
-      "summary_ja": "AnthropicはAIエージェントのアクセス制御用OAuthベースのオープン標準「WAG」のサポートを発表した。共有APIキーが不要になる。エージェント単位の追跡と権限管理が可能になり、複数ベンダーが共同で策定している。",
-      "consultant_insight": "エージェント導入時の認可・監査設計の基準になる。顧客のID管理方針を今のうちにWAG前提で見直すよう促したい。",
+      "summary_ja": "AnthropicはAIエージェントのアクセス制御に使うOAuthベースのオープン標準「WAG」のサポートを発表した。共有APIキーが不要になり、エージェント単位での追跡や権限管理が可能になる。OpenAIなども共同で策定しており、エージェントのガバナンス基盤になり得る。",
+      "consultant_insight": "エージェント導入時の認可・監査設計の指針になる。共有APIキー運用の顧客には移行計画を提案したい。",
       "importance": 5,
       "category": "ツール",
       "source_name": "ITmedia AI+",
@@ -23,8 +23,8 @@
     {
       "rank": 3,
       "title_ja": "ZOZO、AI活用で開発完了数1.8倍　月200ドル上限でツールを自由選択",
-      "summary_ja": "ZOZOはClaude Codeをはじめとする開発向けAIエージェントを、グループ内の対象企業の全エンジニアが使える体制にした。月200ドルを上限にツールを自由に選べる運用で、開発完了数は1.8倍になった。",
-      "consultant_insight": "利用額の上限設定と自由選択を組み合わせた運用はコスト管理の好例。顧客の導入ルール設計にそのまま転用できる。",
+      "summary_ja": "ZOZOはClaude Codeをはじめとする開発向けAIエージェントを、グループ内対象企業のエンジニア全員が使える体制にした。月200ドルを上限に、ツールは各自が自由に選べる。結果として開発完了数が1.8倍になったという。",
+      "consultant_insight": "上限額付きの自由選択という運用ルールは、コスト統制と現場の生産性を両立する参考モデルとして提示できる。",
       "importance": 5,
       "category": "実務",
       "source_name": "日経クロステック AI",
@@ -32,49 +32,49 @@
     },
     {
       "rank": 4,
-      "title_ja": "ClaudeとChatGPTをSlackに連携、先回り仕事術",
-      "summary_ja": "SlackにAIエージェントを招く動きが広がっている。標準のSlackbotと、外部エージェントのClaude Tag、ChatGPT dotsを使い込む現場の工夫を紹介する。楽になる業務と注意点から、導入の勘所を探る。",
-      "consultant_insight": "チャット基盤上のエージェントは定着しやすい。権限と情報の範囲を決めたうえで、部門単位の小規模導入から始めるとよい。",
-      "importance": 4,
-      "category": "実務",
-      "source_name": "ITmedia AI+",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/10/2000003870/"
-    },
-    {
-      "rank": 5,
       "title_ja": "Claudeに新しいexploreページ、同僚が作ったアーティファクトを検索可能に",
-      "summary_ja": "Anthropicは、同僚が作成したアーティファクトを探せるexploreページをClaudeに追加する。あわせて、公開アーティファクトを集めた厳選ページも公開した。社内でのAI成果物の共有と再利用がしやすくなる。",
-      "consultant_insight": "社内のプロンプトや成果物のナレッジ共有を、Claude上で仕組み化する提案材料になる。",
+      "summary_ja": "Anthropicは、Claudeで組織内の同僚が作成したアーティファクトを探せるexploreページを追加した。あわせて、公開アーティファクトを集めた厳選ページも公開している。社内でのAI成果物の共有と再利用が進めやすくなる。",
+      "consultant_insight": "社内のプロンプトや成果物の共有・再利用の仕組みづくりに使える。展開時は公開範囲の管理ルールも決めておきたい。",
       "importance": 4,
       "category": "ツール",
       "source_name": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
     },
     {
-      "rank": 6,
-      "title_ja": "Google AI Ultraの利用枠でHermes AgentやOpenClawが使用可能に（27年1月9日まで試験提供）",
-      "summary_ja": "Googleは、個人向け最上位のGoogle AI Ultraの利用枠を、特定のサードパーティ製エージェントで使えるようにした。対象にはHermes AgentやOpenClawなどがある。提供は2027年1月9日までの試験で、Gemini 4を対応コーディングエージェントから直接使える。",
-      "consultant_insight": "期間限定の試験なので、顧客の開発チームでエージェントの比較検証を低コストでできる好機。",
+      "rank": 5,
+      "title_ja": "ChatGPTとClaudeをSlackとつなぐ、AIを使い倒す先回り仕事術",
+      "summary_ja": "標準のSlackbotに加え、外部エージェントの「Claude Tag」「ChatGPT dots」を使いこなす現場の工夫を紹介している。AIエージェントをSlackに招き入れることで実際に楽になる業務や、注意すべき点を整理した。導入の勘所をつかめる内容である。",
+      "consultant_insight": "Slack中心の顧客には、Claude TagとChatGPT dotsの併用検証を軸にPoCを設計できる。",
       "importance": 4,
-      "category": "ツール",
+      "category": "実務",
       "source_name": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/"
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/10/2000003870/"
+    },
+    {
+      "rank": 6,
+      "title_ja": "日本生命、保険事務のAI活用に挑む　25工程を5つのAIエージェントで",
+      "summary_ja": "日本生命は2026年度から全社DXの新体制で、最難関とされる複雑な保険事務への生成AI適用に取り組んでいる。25工程を5つのAIエージェントで担う構想で、業務の集約・廃止も視野に入れる。既存システムへのAI組み込みとツール導入を検討している。",
+      "consultant_insight": "業務そのものの整理・廃止とAI化を同時に進める点は、金融など複雑業務の顧客への提案に使える。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03845/120700004/"
     },
     {
       "rank": 7,
-      "title_ja": "AI活用のコスト実態：76%が事前予測困難、効果測定は39%（freee調査）",
-      "summary_ja": "freeeの調査では、76.2%の企業がAI活用のコストを事前に予測しにくいと感じている。効果を定量測定できている企業は39.1%にとどまる。人的工数を含めた総コストの把握が課題になっている。",
-      "consultant_insight": "ROI設計と工数込みのTCO算定を、AI導入支援の標準メニューにできる。",
+      "title_ja": "freee調査：AI活用のコスト事前予測は76%が困難、効果測定は39%止まり",
+      "summary_ja": "freeeの調査で、企業の76.2%がAI活用コストの事前予測を難しいと感じていることが分かった。効果を定量的に測定できている企業も39.1%にとどまる。人的工数を含めた総コストの把握が課題で、人件費が思うように減らない実態も見える。",
+      "consultant_insight": "導入前に総コストとKPIの測定設計を支援することが、成果の出るAI案件の差別化になる。",
       "importance": 4,
-      "category": "実務",
+      "category": "業界",
       "source_name": "ITmedia AI+",
       "url": "https://kn.itmedia.co.jp/kn/article/2612/10/2000003875/"
     },
     {
       "rank": 8,
-      "title_ja": "AIが成功するほどIT部門の評価が下がる？　IDCが示す新評価軸",
-      "summary_ja": "IDCは、2029年までに大企業のIT部門トップの4割が、予算順守ではなく「AIの単位経済性」で評価されると予測する。AI利用が増えるほど費用は予算を超える。取締役会から成果1件当たりのコストを問われる前に取るべき4つの行動を示している。",
-      "consultant_insight": "成果単価（ユニットエコノミクス）のKPI設計を、IT部門向けの新しい支援テーマとして提案できる。",
+      "title_ja": "IDC予測：2029年までに大企業IT部門長の4割が「AIの単位経済性」で評価される",
+      "summary_ja": "IDCは、2029年までに大企業のIT部門トップの4割が、予算順守ではなく「AIの単位経済性」で評価されると予測する。AIの利用が増えるほど費用が予算を超える傾向があるためだ。取締役会から成果1件当たりのコストを問われる前にIT部門が取るべき4つの行動も示された。",
+      "consultant_insight": "成果1件あたりコストを可視化するダッシュボードやFinOpsの支援が新たな提案テーマになる。",
       "importance": 4,
       "category": "業界",
       "source_name": "ITmedia AI+",
@@ -82,121 +82,115 @@
     },
     {
       "rank": 9,
-      "title_ja": "日本生命、保険事務の25工程を5つのAIエージェントで",
-      "summary_ja": "日本生命は2026年度から全社DXを新体制で進めている。苦労しているのは複雑な保険事務へのAI適用で、25工程を5つのAIエージェントで処理する構想を描く。業務の集約・廃止も視野に入れ、既存システムへのAI組み込みやツール導入を検討している。",
-      "consultant_insight": "AIに合わせた業務の統廃合を先に行う進め方が参考になる。金融・保険の顧客に示せる実例。",
+      "title_ja": "富士通、AI基盤の売上を2035年度に1.5兆円へ　独自LLM技術「PHOTON」投入",
+      "summary_ja": "富士通は技術戦略説明会で、AIプラットフォーム「Fujitsu Kozuchi」の売上を2030年度に5000億円、2035年度に1兆5000億円とする目標を掲げた。独自のLLM技術「PHOTON」も投入する。国内SIerのAI戦略の方向性を示す動きである。",
+      "consultant_insight": "国内SIerの動向は、顧客のベンダー選定やソブリンAI議論の前提として押さえておきたい。",
       "importance": 4,
-      "category": "実務",
-      "source_name": "日経クロステック AI",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03845/120700004/"
-    },
-    {
-      "rank": 10,
-      "title_ja": "富士通、AI基盤の売上を35年度に1.5兆円へ　独自LLM技術PHOTON投入",
-      "summary_ja": "富士通は技術戦略説明会で、AIプラットフォーム「Fujitsu Kozuchi」の売上目標を、2030年度に5000億円、2035年度に1兆5000億円とすると発表した。独自のLLM技術「PHOTON」も投入する。",
-      "consultant_insight": "国産ベンダーのAI基盤戦略は顧客の選定基準に影響する。比較提案の材料として押さえておきたい。",
-      "importance": 3,
       "category": "業界",
       "source_name": "日経クロステック AI",
       "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12224/"
+    },
+    {
+      "rank": 10,
+      "title_ja": "Google AI Ultraの利用枠でHermes AgentやOpenClawなど外部エージェントが利用可能に",
+      "summary_ja": "Googleは、Google AI Ultraの利用枠を、Hermes AgentやOpenClawなど特定のサードパーティAIエージェントで使えるようにした。2027年1月9日までの試験提供で、Gemini 4を対象のコーディングエージェントから直接使える。",
+      "consultant_insight": "既存のコーディングエージェント環境で、Geminiのコストと性能を試算比較する好機になる。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/"
     }
   ],
   "digest": [
     {
-      "title_ja": "AIエージェント62事例の用途・サービス名Excelリスト",
-      "one_liner": "アイスマイリーが全国の導入・実証事例を整理し無料提供",
+      "title_ja": "経産省「フィジカルAIを一丁目一番地に」GENIAC・ノエトラの布陣",
+      "one_liner": "経産省がフィジカルAIを最重点に据え、産官学の総力戦体制を整える。",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html"
+    },
+    {
+      "title_ja": "AIエージェント全国62事例の用途・サービス名Excelリスト",
+      "one_liner": "アイスマイリーが導入・実証事例の整理資料を無料提供。",
       "category": "実務",
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html"
     },
     {
-      "title_ja": "Gemini agentとminisがGoogle Workspaceに展開",
-      "one_liner": "法人向け各プランに順次展開されるマルチエージェント",
+      "title_ja": "Gemini agentとminisがGoogle Workspace法人プランに順次展開",
+      "one_liner": "クラウド動作のマルチエージェントと業務特化エージェントを提供。",
       "category": "ツール",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/"
     },
     {
-      "title_ja": ".NET Frameworkに緊急脆弱性、OpenAIのAIで発見",
-      "one_liner": "CVSS 9.8。Windows更新が必要",
+      "title_ja": ".NET Framework緊急脆弱性、OpenAIのAIで発見",
+      "one_liner": "CVSS9.8の脆弱性。発見から暫定防御策の検証までAIを活用。",
       "category": "業界",
       "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/"
     },
     {
       "title_ja": "nginxの危険な脆弱性、複数組織がAIで発見",
-      "one_liner": "修正版へ更新が急務",
-      "category": "業界",
+      "one_liner": "修正版は11月18日公開。利用企業は更新が急務。",
+      "category": "実務",
       "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/113001534/"
     },
     {
-      "title_ja": "Midjourney V9公開",
-      "one_liner": "思考モードと4Kアップスケーラーを搭載",
-      "category": "ツール",
-      "url": "https://ascii.jp/elem/000/004/459/4459766/?rss"
-    },
-    {
-      "title_ja": "AI生成UIだとバレる8パターン",
-      "one_liner": "AIっぽさの3つの原因と消し方を解説",
-      "category": "実務",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news016.html"
-    },
-    {
-      "title_ja": "ChatGPT・Gemini推薦の言及率調査（Webマーケ会社）",
-      "one_liner": "144回質問でサイバーエージェントが言及率50%",
-      "category": "実務",
-      "url": "https://ascii.jp/elem/000/004/459/4459792/?rss"
-    },
-    {
-      "title_ja": "生成AI活用率の地域差：東京44.6%、四国30.0%",
-      "one_liner": "公開調査7件の統合分析",
-      "category": "業界",
-      "url": "https://ascii.jp/elem/000/004/459/4459790/?rss"
-    },
-    {
-      "title_ja": "IT技術者はAI時代の雇用の調整弁か",
-      "one_liner": "AIが多重下請け構造を崩す可能性",
-      "category": "業界",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00849/00205/"
-    },
-    {
-      "title_ja": "デジタル庁、アナログ規制を26年度中に洗い出し",
-      "one_liner": "27年4月以降、順次見直し",
-      "category": "業界",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02853/"
-    },
-    {
-      "title_ja": "AI前提で再設計する新データアーキテクチャー",
-      "one_liner": "4つの領域に分けた全体像を解説",
+      "title_ja": "AIを前提に再設計する新データアーキテクチャーの全体像",
+      "one_liner": "エージェント活用を見据えたデータ基盤を4領域で解説。",
       "category": "実務",
       "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03242/120900037/"
     },
     {
-      "title_ja": "MazdaとOpenAI、Astraで自動車設計を再考",
-      "one_liner": "AIエージェントで衝突部品やエアロをシミュレーション",
+      "title_ja": "デジタル庁、AI発展を踏まえ「アナログ規制」を再点検",
+      "one_liner": "2026年度末までに洗い出し、27年4月以降順次見直す。",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02853/"
+    },
+    {
+      "title_ja": "AIが壊す多重下請け構造、IT技術者は雇用の調整弁か",
+      "one_liner": "コーディングエージェントの実用化で下請け技術者が最初に影響を受ける。",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00849/00205/"
+    },
+    {
+      "title_ja": "マツダとOpenAI、Astraで自動車設計を再考",
+      "one_liner": "衝突部品や空力の試験にAIエージェントとシミュレーションを活用。",
       "category": "実務",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
     },
     {
-      "title_ja": "OpenAI、ChatGPTに暴力リスク対応の介入機能",
-      "one_liner": "会話内の警告と一時的なアカウント停止を導入",
+      "title_ja": "OpenAI、ChatGPTに暴力リスクへの早期介入機能",
+      "one_liner": "チャット内の警告や一時的なアカウント停止で被害防止を図る。",
       "category": "ツール",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt"
     },
     {
-      "title_ja": "Hercules、業務向けバイブコーディングで41M調達",
-      "one_liner": "既製ソフトをAI生成の専用アプリに置き換える",
-      "category": "業界",
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
-    },
-    {
-      "title_ja": "AIのジェボンズのパラドックスが失速か",
-      "one_liner": "Citadel SecuritiesとRampの新調査",
+      "title_ja": "AIのJevons paradoxは勢いを失いつつある可能性（Citadel/Ramp）",
+      "one_liner": "AI設備投資の根拠とされた需要拡大論に疑問を投げる新調査。",
       "category": "業界",
       "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
     },
     {
-      "title_ja": "Canva「Cora」、編集可能なプロジェクトを丸ごと生成",
-      "one_liner": "Canvaが新たなAIエージェントを投入",
+      "title_ja": "Hercules、業務向けバイブコーディングで4100万ドル調達",
+      "one_liner": "既製ソフトをAI生成の自社専用アプリに置き換える構想。",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+    },
+    {
+      "title_ja": "Meta Muse、Messengerに展開",
+      "one_liner": "メッセージアプリ上でMuseを使えるようになり利用者が広がる。",
       "category": "ツール",
-      "url": "https://www.producthunt.com/products/canva"
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+    },
+    {
+      "title_ja": "Crew Chief：Claude Codeがマネージャーとして最適モデルを選択",
+      "one_liner": "タスクごとにモデルを振り分けるClaude Code活用ツール。",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/crew-chief-2"
+    },
+    {
+      "title_ja": "大手100社で本番運用66%・自走は6%　AI最新動向の総括レポート",
+      "one_liner": "本番運用と自律稼働の差を生む要因を読み解く無料資料。",
+      "category": "業界",
+      "url": "https://ascii.jp/elem/000/004/459/4459942/?rss"
     }
   ],
   "date": "20261210",
