@@ -3,8 +3,8 @@
     {
       "rank": 1,
       "title_ja": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了、日本でも有料プランで利用可能に",
-      "summary_ja": "Anthropicは常時稼働型エージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃した。日本を含む150以上の国と地域で、Pro/Max/Ultraの有料プランに提供する。\nTeamプランでは12月17日に有効化される。\n承認頻度を約3分の1に減らし、機能連携も強化された。",
-      "consultant_insight": "Teamプランでの有効化日が決まったので、顧客の常時稼働エージェント導入を、権限設計とあわせて検証できる。",
+      "summary_ja": "Anthropicは常時稼働型エージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃した。日本を含む150以上の国と地域でPro/Max/Ultraの有料プランに提供する。\nTeamプランでは12月17日に有効化される。承認頻度は約3分の1に減り、機能連携も拡充された。\nProduct Huntでも「見落としを先回りで拾うAI同僚」として紹介されている。",
+      "consultant_insight": "Teamプランの有効化前に、権限範囲と承認フローの社内ルールを設計し、小規模なパイロットを提案する。",
       "importance": 5,
       "category": "ツール",
       "source_name": "ITmedia AI+",
@@ -12,9 +12,9 @@
     },
     {
       "rank": 2,
-      "title_ja": "AWS AI Factories、顧客データセンターでClaudeとOpenAIモデルを利用可能に",
-      "summary_ja": "AWSは、顧客のデータセンター内にAIインフラを構築・運用する「AWS AI Factories」で、AnthropicとOpenAIのモデルを使えるようにした。\nデータを社外に出せない企業でも、フロンティアモデルをオンプレミス環境で使える。\n金融や公共などの規制業種に向く。",
-      "consultant_insight": "データ主権や規制で外部クラウドを避ける顧客に、Claudeのオンプレ型提案という選択肢が加わった。",
+      "title_ja": "AWS、顧客のデータセンターでClaudeとOpenAIモデルを利用可能に（AWS AI Factories）",
+      "summary_ja": "AWSは、顧客のデータセンター内にAIインフラを構築・運用する「AWS AI Factories」で、AnthropicとOpenAIのモデルを使えるようにした。\nデータを外に出せない金融・公共・製造などの要件に応える選択肢になる。\nソブリンAIや機密データ活用の文脈で、オンプレ型の生成AI基盤が現実味を帯びてきた。",
+      "consultant_insight": "データ越境が壁になっている顧客に、オンプレ型Claudeという選択肢を提示できる。",
       "importance": 5,
       "category": "ツール",
       "source_name": "日経クロステック AI",
@@ -22,181 +22,175 @@
     },
     {
       "rank": 3,
-      "title_ja": "日立とSakana AIが戦略提携、サイバー防衛とソブリンAIで協業",
-      "summary_ja": "日立製作所は12月11日、Sakana AIとサイバーセキュリティおよびソブリンAIの戦略的アライアンスを発表した。\nサイバー防衛基盤とソブリンAI基盤の強化、研究開発に共同で取り組む。\n国産AIを産業分野へ適用することを狙う。",
-      "consultant_insight": "国産AIを求める製造・インフラ顧客に、日立経由の選択肢として示せる。",
+      "title_ja": "TIME誌の2026年「今年の人」にAnthropicのアモデイCEO",
+      "summary_ja": "TIME誌は2026年の「今年の人」にAnthropicのダリオ・アモデイCEOを選んだ。2年連続で表紙を飾る。\n特集ではAIの危険性を警告しながら開発競争を主導する立場が、AIの可能性と危険性の象徴として描かれた。\nAnthropicの社会的な存在感とブランド力が一段と高まっている。",
+      "consultant_insight": "安全性重視のベンダーという評価は、経営層や規制業界へのClaude提案で説得材料になる。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/"
+    },
+    {
+      "rank": 4,
+      "title_ja": "Nscale、Anthropic向けデータセンターの建設を中断　NVIDIAの支出抑制が影響",
+      "summary_ja": "英Nscaleは、Anthropic向けに建設中のデータセンターの工事を一時停止すると明らかにした。\nNVIDIAの緊縮姿勢が影響しているとされる。\nAnthropicの計算資源の拡張計画に不確実性が生じる可能性があり、今後の供給やレート制限への影響が注目される。",
+      "consultant_insight": "Claudeの利用枠や性能が計算資源の制約を受ける可能性を踏まえ、マルチモデル構成を備えておく。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+      "rank": 5,
+      "title_ja": "Meta「Muse」がAdobeやHubSpotなど7社と連携、Claudeも活用",
+      "summary_ja": "Metaは中小企業向けAI「Muse for Small Business」に、Adobe、HubSpot、Airtable、Gusto、Hootsuiteなどのコネクタを追加した。\nAdobeは米国から「Adobe for Muse」を提供し、PhotoshopやAcrobatの機能をMuseから呼び出せる。\n既にShopifyやSlackとも連携している。",
+      "consultant_insight": "中小企業向けエージェントのSaaS連携が進んでいる。日本での提供状況を見つつ比較検討の材料にする。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/"
+    },
+    {
+      "rank": 6,
+      "title_ja": "日立とSakana AIが戦略提携、サイバー防衛とソブリンAIを強化",
+      "summary_ja": "日立製作所は12月11日、Sakana AIとサイバーセキュリティおよびソブリンAIの戦略的アライアンスを発表した。\nサイバー防衛基盤とソブリンAI基盤の強化、共同の研究開発に取り組む。\n国産AIを産業分野へ適用する動きが加速している。",
+      "consultant_insight": "国産・ソブリン要件のある案件では、日立×Sakana AIを選択肢の一つとして調査しておく。",
       "importance": 4,
       "category": "業界",
       "source_name": "日経クロステック AI",
       "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03505/"
     },
     {
-      "rank": 4,
-      "title_ja": "Google、文字起こし特化「Gemini Transcribe 1」とLive版を発表",
-      "summary_ja": "Googleは文字起こし特化モデル「Gemini Transcribe 1」と、リアルタイム用の「Transcribe Live 1」を発表した。\n精度を高めつつAPI料金を引き下げ、開発者と企業向けに提供する。\nGeminiアプリとYouTubeの自動字幕にも同日から採用された。",
-      "consultant_insight": "議事録や通話記録の自動化で、コストと精度を再試算して提案できる。",
+      "rank": 7,
+      "title_ja": "Google、文字起こし特化の「Gemini Transcribe 1」とLive版を発表、API料金も引き下げ",
+      "summary_ja": "Googleは文字起こし特化モデル「Gemini Transcribe 1」とリアルタイム用の「Transcribe Live 1」を発表した。\n精度が向上し、API料金は下がった。\nGeminiアプリとYouTubeの自動字幕には同日から適用され、企業や開発者もAPIで利用できる。",
+      "consultant_insight": "会議録・コールセンターの文字起こしコストと精度を再試算し、既存の音声基盤との比較検証を提案する。",
       "importance": 4,
       "category": "ツール",
       "source_name": "ITmedia AI+",
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/"
     },
     {
-      "rank": 5,
+      "rank": 8,
       "title_ja": "MicrosoftのMAI Code 2.1、コーディング性能がフロンティア級でコストは約10分の1",
-      "summary_ja": "Artificial Analysisは、MicrosoftのMAI Code 2.1のコーディング性能がOpenAIのGPT-6.2 Astra並みだと報告した。\nコストは約10分の1とされる。\nコーディングエージェントのモデル選定で、コストが重要な比較軸になりつつある。",
-      "consultant_insight": "AI開発のコスト削減策として、モデルの使い分けを提案する材料になる。",
+      "summary_ja": "Artificial Analysisは、MicrosoftのMAI Code 2.1のコーディング性能がOpenAIのGPT-6.2 Astra並みと報告した。\nコストは約10分の1とされる。\nコーディングエージェント向けモデルの選択肢が広がり、価格競争も進む。",
+      "consultant_insight": "AI駆動開発のコスト最適化として、用途別にモデルを使い分ける検証を提案できる。",
       "importance": 4,
       "category": "ツール",
       "source_name": "ITmedia AI+",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/"
     },
     {
-      "rank": 6,
-      "title_ja": "シャドーAI経験者は58%、リスクを知りつつ生データを入力",
-      "summary_ja": "インターグの調査では、業務で生成AIを使う人の58%が、会社の許可なく外部AIを使う「シャドーAI」を経験していた。\n伏せ字でも漏えいリスクが残ると答えた人の63%が、社内情報を加工せずに入力していた。",
-      "consultant_insight": "禁止ではなく、承認済みツールの提供とゲートウェイ型の統制を組み合わせる提案が要る。",
+      "rank": 9,
+      "title_ja": "生成AI利用者の58%が「シャドーAI」を経験、63%は社内情報を加工せず入力",
+      "summary_ja": "インターグの調査で、業務で生成AIを使う人の58%が会社の許可なく外部AIを使うシャドーAIを経験していた。\n伏せ字でも漏えいリスクが残ると理解している人の63%が、社内情報を加工せずに入力している。\n禁止だけでは実態を抑えられない。",
+      "consultant_insight": "禁止より承認済みツールの提供とログ管理を組み合わせたガバナンス設計を勧める。",
       "importance": 4,
       "category": "実務",
       "source_name": "ITmedia AI+",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news023.html"
     },
     {
-      "rank": 7,
-      "title_ja": "TIME誌の2026年「今年の人」にAnthropicのアモデイCEO",
-      "summary_ja": "TIME誌は2026年の「今年の人」にAnthropicのダリオ・アモデイCEOを選んだ。\nAIの危険性を警告しながら開発競争を主導する姿勢が評価され、2年連続で表紙を飾る。\nAnthropicの社会的影響力の大きさを示す出来事だ。",
-      "consultant_insight": "経営層への説明で、AI安全性とガバナンスが主流の論点になったことを示す材料になる。",
+      "rank": 10,
+      "title_ja": "部下がAI生成の文章をそのまま顧客に送付し激怒　上司の対応は",
+      "summary_ja": "新人が生成AIで作ったメール文面をそのまま顧客に送り、クレームになった事例を取り上げている。\n本人は「AIがそう言った」と主張した。\nAIの禁止ではなく、出力への責任と確認ルールを整備することが論点となる。",
+      "consultant_insight": "研修に、AI出力の最終責任は人にあることと確認チェックリストを盛り込む。",
       "importance": 3,
-      "category": "業界",
-      "source_name": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/"
-    },
-    {
-      "rank": 8,
-      "title_ja": "AIレビューが「架空の脆弱性」を捏造、Dockerが6つの防止策を提示",
-      "summary_ja": "Dockerは、AIコーディングエージェントのトラブル連載の第6回を公開した。\n読み取り専用のレビューエージェントが、存在しないCVE番号を含む虚偽の報告を生成し、危険な対処策まで推奨した。\n再発を防ぐ6つのベストプラクティスも示している。",
-      "consultant_insight": "AIレビューの導入では、人間による検証工程とCVE照合の仕組みを必ず組み込むよう助言する。",
-      "importance": 4,
       "category": "実務",
       "source_name": "ITmedia AI+",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html"
-    },
-    {
-      "rank": 9,
-      "title_ja": "Meta「Muse」がAdobeなど7社と連携、PhotoshopやAcrobatを呼び出し可能に",
-      "summary_ja": "Metaは中小企業向けAI機能「Muse for Small Business」に、Adobeなど7社と連携するコネクタを追加した。\nAdobeは米国から「Adobe for Muse」を提供し、PhotoshopやAcrobatをMuseから呼び出せる。\nHubSpotなどとの連携も加わった。",
-      "consultant_insight": "SaaS連携型エージェントの流れを、顧客の業務自動化ロードマップに反映できる。",
-      "importance": 3,
-      "category": "ツール",
-      "source_name": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/"
-    },
-    {
-      "rank": 10,
-      "title_ja": "AI活用で浮いた時間の85%は別の仕事に、デンマーク2.5万人調査",
-      "summary_ja": "シカゴ大学とコペンハーゲン大学の研究者が、デンマークの労働者2.5万人を対象に調査した。\n生成AIで浮いた時間は、休憩や余暇に回らず、85%が別の仕事に使われていた。\n生産性向上が労働負荷の軽減に直結しない実態が示された。",
-      "consultant_insight": "AIのROIは時間削減だけでなく、浮いた時間の使い道まで設計して提示するべきだ。",
-      "importance": 3,
-      "category": "研究",
-      "source_name": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/"
+      "url": "https://www.itmedia.co.jp/business/articles/2612/11/news056.html"
     }
   ],
   "digest": [
     {
-      "title_ja": "TOPPAN、AI活用セキュリティ支援を提供開始",
-      "one_liner": "開発から運用、インシデント対応まで5メニュー。2030年度に10億円を目指す。",
-      "category": "実務",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html"
-    },
-    {
-      "title_ja": "QueryPie AI Gateway提供開始",
-      "one_liner": "企業のAI活用をセキュリティ統制で支えるゲートウェイ。",
-      "category": "ツール",
-      "url": "https://ascii.jp/elem/000/004/460/4460254/?rss"
-    },
-    {
-      "title_ja": "ソラコム「Wisora」が全プランで多要素認証に対応",
-      "one_liner": "社内資料を扱うAIボットの不正ログイン対策を強化。",
-      "category": "ツール",
-      "url": "https://ascii.jp/elem/000/004/460/4460217/?rss"
-    },
-    {
-      "title_ja": "ITR:アタックサーフェス管理市場が56.7%増",
-      "one_liner": "2025年度は72.7億円。可視化の次の役割が焦点に。",
-      "category": "業界",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news022.html"
-    },
-    {
-      "title_ja": "経産省「フィジカルAIを一丁目一番地に」",
-      "one_liner": "GENIACやノエトラなど、産官学の総力戦の布陣を解説。",
-      "category": "業界",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html"
-    },
-    {
-      "title_ja": "部下がAI文章をそのまま送付し顧客が激怒",
-      "one_liner": "禁止ではなくレビュー体制の整備で対応する、という解説。",
-      "category": "実務",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/11/news056.html"
-    },
-    {
-      "title_ja": "OpenAI、ChatGPT/Codexの電力・水消費を公表",
-      "one_liner": "1回あたりの電力はテレビ15秒分、水はゴマ1粒大。",
+      "title_ja": "ChatGPT/Codex1回あたりの電力・水消費をOpenAIが公表",
+      "one_liner": "電力はテレビ15秒分、水はゴマ1粒大とOpenAIが自ら算出",
       "category": "業界",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/"
     },
     {
-      "title_ja": "Nscale、Anthropic向けデータセンターの建設を停止",
-      "one_liner": "Nvidiaの緊縮の影響とされ、AI計算インフラの逼迫に影響しうる。",
-      "category": "業界",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+      "title_ja": "ChatGPTにアカウント24時間停止措置を導入",
+      "one_liner": "暴力懸念のある利用者を一時停止。業務利用のリスクも論点",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/460/4460291/?rss"
     },
     {
-      "title_ja": "Conduct、評価額13.5億ドルに到達",
-      "one_liner": "Palantir出身者の企業。企業のソフト刷新需要が追い風。",
-      "category": "業界",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+      "title_ja": "OpenAI、AIエージェント「dots」の電話代行を試験提供",
+      "one_liner": "AIによる電話代行の社会受容性が課題になる",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/460/4460284/?rss"
     },
     {
-      "title_ja": "ChromeのGeminiが保存済みスキルを自動適用",
-      "one_liner": "会話でスキルを作成でき、参照ファイルも添付できる。",
+      "title_ja": "Gemini in Chrome、保存済みスキルを自動適用",
+      "one_liner": "対話でスキルを作成でき、参照ファイルも追加可能",
       "category": "ツール",
       "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
     },
     {
-      "title_ja": "GoogleのSynthID Detectorを更新",
-      "one_liner": "C2PAコンテンツ認証情報の確認と、Verify AI APIを追加。",
+      "title_ja": "SynthID DetectorがC2PAに対応、Verify AI APIも開始",
+      "one_liner": "AI生成コンテンツの真正性検証手段が拡充された",
       "category": "ツール",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
     },
     {
-      "title_ja": "Apple HomeViewがChatGPT・Claude等と対話可能に",
-      "one_liner": "ソフトウェア27.3で、サードパーティAIチャットボットに対応。",
-      "category": "ツール",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+      "title_ja": "TOPPAN、AI活用セキュリティ支援を提供開始",
+      "one_liner": "脆弱性診断からインシデント対応まで5メニュー、2030年度に10億円目標",
+      "category": "実務",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html"
     },
     {
-      "title_ja": "国産フロンティアAIの開発に必要な計算量は想定より少ない",
-      "one_liner": "ただし海外並みの開発規制が必要だと指摘する論考。",
+      "title_ja": "アタックサーフェス管理市場が56.7%増（ITR）",
+      "one_liner": "2025年度は72.7億円。可視化の次の役割が焦点",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news022.html"
+    },
+    {
+      "title_ja": "AI活用で浮いた時間の85%は別の仕事へ（デンマーク調査）",
+      "one_liner": "2.5万人調査で、余暇ではなく追加業務に回る実態",
+      "category": "研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/"
+    },
+    {
+      "title_ja": "国産フロンティアAIには海外並みの開発規制も必要",
+      "one_liner": "必要計算量は想定より少ないが、規制整備が前提",
       "category": "業界",
       "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03079/121000049/"
     },
     {
-      "title_ja": "プロンプトにマークダウン記法を使う",
-      "one_liner": "指示・条件・参考資料を明確に区別でき、実践しやすい。",
-      "category": "実務",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02737/120500072/"
+      "title_ja": "Palantir出身者のConduct、評価額13.5億ドルに",
+      "one_liner": "企業のソフトウェア刷新を担うAI領域に投資が集まる",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
     },
     {
-      "title_ja": "Ideogram 4.6 Dev公開",
-      "one_liner": "24GBで動かせるオープンウェイトの画像編集モデル。",
-      "category": "ツール",
-      "url": "https://www.producthunt.com/products/ideogram"
+      "title_ja": "NVIDIA、チップ転用防止でAIクラウドの所有権を保持へ",
+      "one_liner": "ジェンスン・ファン氏が議会で新コンプライアンス方針を説明",
+      "category": "業界",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
     },
     {
       "title_ja": "Google技術者が「AI開発の無謀なペース」を理由に辞職",
-      "one_liner": "14年勤めた技術者が、AI兵器をめぐる方針転換に抗議。",
+      "one_liner": "AI兵器をめぐる方針転換への抗議として14年勤務の技師が公表",
       "category": "業界",
       "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    },
+    {
+      "title_ja": "Upstage「Solar Mini 4.5」公開",
+      "one_liner": "コーディングと文書エージェント向けの小型モデル",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/solar-mini-4-5-by-upstage"
+    },
+    {
+      "title_ja": "Mini-Frontier-Lab:エージェントはAI研究を自動化できるか",
+      "one_liner": "言語モデルの学習を一から行う自動化能力を測る評価",
+      "category": "研究",
+      "url": "http://arxiv.org/abs/2612.17333v1"
+    },
+    {
+      "title_ja": "GoodCodeBench:リポジトリ規模の保守性を評価",
+      "one_liner": "実際のコードレビューから保守性を測るベンチマーク",
+      "category": "研究",
+      "url": "https://arxiv.org/abs/2612.07307"
     }
   ],
   "date": "20261211",
