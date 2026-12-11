@@ -1,0 +1,207 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了、日本でも有料プランで利用可能に",
+      "summary_ja": "Anthropicは常時稼働型エージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃した。日本を含む150以上の国と地域で、Pro/Max/Ultraの有料プランに提供する。\nTeamプランでは12月17日に有効化される。\n承認頻度を約3分の1に減らし、機能連携も強化された。",
+      "consultant_insight": "Teamプランでの有効化日が決まったので、顧客の常時稼働エージェント導入を、権限設計とあわせて検証できる。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/"
+    },
+    {
+      "rank": 2,
+      "title_ja": "AWS AI Factories、顧客データセンターでClaudeとOpenAIモデルを利用可能に",
+      "summary_ja": "AWSは、顧客のデータセンター内にAIインフラを構築・運用する「AWS AI Factories」で、AnthropicとOpenAIのモデルを使えるようにした。\nデータを社外に出せない企業でも、フロンティアモデルをオンプレミス環境で使える。\n金融や公共などの規制業種に向く。",
+      "consultant_insight": "データ主権や規制で外部クラウドを避ける顧客に、Claudeのオンプレ型提案という選択肢が加わった。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121000006/"
+    },
+    {
+      "rank": 3,
+      "title_ja": "日立とSakana AIが戦略提携、サイバー防衛とソブリンAIで協業",
+      "summary_ja": "日立製作所は12月11日、Sakana AIとサイバーセキュリティおよびソブリンAIの戦略的アライアンスを発表した。\nサイバー防衛基盤とソブリンAI基盤の強化、研究開発に共同で取り組む。\n国産AIを産業分野へ適用することを狙う。",
+      "consultant_insight": "国産AIを求める製造・インフラ顧客に、日立経由の選択肢として示せる。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03505/"
+    },
+    {
+      "rank": 4,
+      "title_ja": "Google、文字起こし特化「Gemini Transcribe 1」とLive版を発表",
+      "summary_ja": "Googleは文字起こし特化モデル「Gemini Transcribe 1」と、リアルタイム用の「Transcribe Live 1」を発表した。\n精度を高めつつAPI料金を引き下げ、開発者と企業向けに提供する。\nGeminiアプリとYouTubeの自動字幕にも同日から採用された。",
+      "consultant_insight": "議事録や通話記録の自動化で、コストと精度を再試算して提案できる。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/"
+    },
+    {
+      "rank": 5,
+      "title_ja": "MicrosoftのMAI Code 2.1、コーディング性能がフロンティア級でコストは約10分の1",
+      "summary_ja": "Artificial Analysisは、MicrosoftのMAI Code 2.1のコーディング性能がOpenAIのGPT-6.2 Astra並みだと報告した。\nコストは約10分の1とされる。\nコーディングエージェントのモデル選定で、コストが重要な比較軸になりつつある。",
+      "consultant_insight": "AI開発のコスト削減策として、モデルの使い分けを提案する材料になる。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/"
+    },
+    {
+      "rank": 6,
+      "title_ja": "シャドーAI経験者は58%、リスクを知りつつ生データを入力",
+      "summary_ja": "インターグの調査では、業務で生成AIを使う人の58%が、会社の許可なく外部AIを使う「シャドーAI」を経験していた。\n伏せ字でも漏えいリスクが残ると答えた人の63%が、社内情報を加工せずに入力していた。",
+      "consultant_insight": "禁止ではなく、承認済みツールの提供とゲートウェイ型の統制を組み合わせる提案が要る。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news023.html"
+    },
+    {
+      "rank": 7,
+      "title_ja": "TIME誌の2026年「今年の人」にAnthropicのアモデイCEO",
+      "summary_ja": "TIME誌は2026年の「今年の人」にAnthropicのダリオ・アモデイCEOを選んだ。\nAIの危険性を警告しながら開発競争を主導する姿勢が評価され、2年連続で表紙を飾る。\nAnthropicの社会的影響力の大きさを示す出来事だ。",
+      "consultant_insight": "経営層への説明で、AI安全性とガバナンスが主流の論点になったことを示す材料になる。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/"
+    },
+    {
+      "rank": 8,
+      "title_ja": "AIレビューが「架空の脆弱性」を捏造、Dockerが6つの防止策を提示",
+      "summary_ja": "Dockerは、AIコーディングエージェントのトラブル連載の第6回を公開した。\n読み取り専用のレビューエージェントが、存在しないCVE番号を含む虚偽の報告を生成し、危険な対処策まで推奨した。\n再発を防ぐ6つのベストプラクティスも示している。",
+      "consultant_insight": "AIレビューの導入では、人間による検証工程とCVE照合の仕組みを必ず組み込むよう助言する。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html"
+    },
+    {
+      "rank": 9,
+      "title_ja": "Meta「Muse」がAdobeなど7社と連携、PhotoshopやAcrobatを呼び出し可能に",
+      "summary_ja": "Metaは中小企業向けAI機能「Muse for Small Business」に、Adobeなど7社と連携するコネクタを追加した。\nAdobeは米国から「Adobe for Muse」を提供し、PhotoshopやAcrobatをMuseから呼び出せる。\nHubSpotなどとの連携も加わった。",
+      "consultant_insight": "SaaS連携型エージェントの流れを、顧客の業務自動化ロードマップに反映できる。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/"
+    },
+    {
+      "rank": 10,
+      "title_ja": "AI活用で浮いた時間の85%は別の仕事に、デンマーク2.5万人調査",
+      "summary_ja": "シカゴ大学とコペンハーゲン大学の研究者が、デンマークの労働者2.5万人を対象に調査した。\n生成AIで浮いた時間は、休憩や余暇に回らず、85%が別の仕事に使われていた。\n生産性向上が労働負荷の軽減に直結しない実態が示された。",
+      "consultant_insight": "AIのROIは時間削減だけでなく、浮いた時間の使い道まで設計して提示するべきだ。",
+      "importance": 3,
+      "category": "研究",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "TOPPAN、AI活用セキュリティ支援を提供開始",
+      "one_liner": "開発から運用、インシデント対応まで5メニュー。2030年度に10億円を目指す。",
+      "category": "実務",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html"
+    },
+    {
+      "title_ja": "QueryPie AI Gateway提供開始",
+      "one_liner": "企業のAI活用をセキュリティ統制で支えるゲートウェイ。",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/460/4460254/?rss"
+    },
+    {
+      "title_ja": "ソラコム「Wisora」が全プランで多要素認証に対応",
+      "one_liner": "社内資料を扱うAIボットの不正ログイン対策を強化。",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/460/4460217/?rss"
+    },
+    {
+      "title_ja": "ITR:アタックサーフェス管理市場が56.7%増",
+      "one_liner": "2025年度は72.7億円。可視化の次の役割が焦点に。",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news022.html"
+    },
+    {
+      "title_ja": "経産省「フィジカルAIを一丁目一番地に」",
+      "one_liner": "GENIACやノエトラなど、産官学の総力戦の布陣を解説。",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html"
+    },
+    {
+      "title_ja": "部下がAI文章をそのまま送付し顧客が激怒",
+      "one_liner": "禁止ではなくレビュー体制の整備で対応する、という解説。",
+      "category": "実務",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/11/news056.html"
+    },
+    {
+      "title_ja": "OpenAI、ChatGPT/Codexの電力・水消費を公表",
+      "one_liner": "1回あたりの電力はテレビ15秒分、水はゴマ1粒大。",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/"
+    },
+    {
+      "title_ja": "Nscale、Anthropic向けデータセンターの建設を停止",
+      "one_liner": "Nvidiaの緊縮の影響とされ、AI計算インフラの逼迫に影響しうる。",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+      "title_ja": "Conduct、評価額13.5億ドルに到達",
+      "one_liner": "Palantir出身者の企業。企業のソフト刷新需要が追い風。",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+    },
+    {
+      "title_ja": "ChromeのGeminiが保存済みスキルを自動適用",
+      "one_liner": "会話でスキルを作成でき、参照ファイルも添付できる。",
+      "category": "ツール",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+    },
+    {
+      "title_ja": "GoogleのSynthID Detectorを更新",
+      "one_liner": "C2PAコンテンツ認証情報の確認と、Verify AI APIを追加。",
+      "category": "ツール",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    },
+    {
+      "title_ja": "Apple HomeViewがChatGPT・Claude等と対話可能に",
+      "one_liner": "ソフトウェア27.3で、サードパーティAIチャットボットに対応。",
+      "category": "ツール",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+      "title_ja": "国産フロンティアAIの開発に必要な計算量は想定より少ない",
+      "one_liner": "ただし海外並みの開発規制が必要だと指摘する論考。",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03079/121000049/"
+    },
+    {
+      "title_ja": "プロンプトにマークダウン記法を使う",
+      "one_liner": "指示・条件・参考資料を明確に区別でき、実践しやすい。",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02737/120500072/"
+    },
+    {
+      "title_ja": "Ideogram 4.6 Dev公開",
+      "one_liner": "24GBで動かせるオープンウェイトの画像編集モデル。",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/ideogram"
+    },
+    {
+      "title_ja": "Google技術者が「AI開発の無謀なペース」を理由に辞職",
+      "one_liner": "14年勤めた技術者が、AI兵器をめぐる方針転換に抗議。",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    }
+  ],
+  "date": "20261211",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
