@@ -1,0 +1,201 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "AIエージェント「ARTEX」悪用、1人の指示で世界290組織を攻撃か",
+      "summary_ja": "侵入テスト用AIエージェント「ARTEX」を悪用した攻撃が相次いでいる。CrowdStrikeによると約60の国・地域の約290組織が標的となった。たった1人の攻撃者が指示していた可能性があり、攻撃の自動化・大規模化が現実になっている。",
+      "consultant_insight": "AI導入支援に防御側の対策(攻撃面の棚卸し、権限最小化)を必ず組み込む提案材料になる。",
+      "importance": 5,
+      "category": "業界",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12229/"
+    },
+    {
+      "rank": 2,
+      "title_ja": "AIシステム狙う攻撃試行が約9倍に、エージェントが13分弱で侵入か　AWS調査",
+      "summary_ja": "AWSの調査で、公開されたAIシステムへの攻撃がWebアプリ等の非AIシステムへの攻撃を上回る勢いで増えていることが判明した。攻撃試行は約9倍に増加した。エージェントが13分弱で侵入した例も示されている。",
+      "consultant_insight": "自社AI基盤が主要な攻撃対象になった。公開範囲の見直しとログ監視を顧客に勧める根拠にできる。",
+      "importance": 5,
+      "category": "業界",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121100007/"
+    },
+    {
+      "rank": 3,
+      "title_ja": "アクセンチュアが警鐘、AIエージェントの権限逸脱は「新たな経営リスク」",
+      "summary_ja": "マルチベンダーでAIエージェントを使う際は、ガバナンスが十分に効いていることが大前提となる。権限逸脱、情報漏えい、予算超過などが新たな経営リスクになる。アクセンチュアのAI事業責任者が統制のあり方を語った。",
+      "consultant_insight": "権限・予算・ログの統制設計を導入計画の初期から入れるよう、顧客に提案できる。",
+      "importance": 5,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html"
+    },
+    {
+      "rank": 4,
+      "title_ja": "PFNに不正アクセス、ソースコードや顧客情報漏えいか　法人向けAIクラウド「PFCP」停止",
+      "summary_ja": "開発者向けシステムのアカウントが第三者に不正取得され、情報が窃取されたという。ソースコードや顧客情報が漏えいした可能性がある。法人向けAIクラウド「PFCP」は停止された。",
+      "consultant_insight": "国産AIクラウド利用中の顧客には、影響範囲の確認と代替手段・BCPの整理を促したい。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/"
+    },
+    {
+      "rank": 5,
+      "title_ja": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
+      "summary_ja": "Anthropicは180カ国のClaudeユーザー約49万人への大規模AIインタビュー調査結果を公開した。北米・欧州・東アジアでは「より安全なAI」が最多だった。アフリカや中南米では料金引き下げなどアクセス改善が首位だった。",
+      "consultant_insight": "安全性重視は日本の顧客のニーズと一致する。Claude提案時の訴求軸に使える。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/"
+    },
+    {
+      "rank": 6,
+      "title_ja": "GPT-6.3 Astraは「lowかmedium」推奨　OpenAIプロダクト責任者",
+      "summary_ja": "OpenAIのプロダクト責任者Tibo氏が、GPT-6.3 Astraはlowかmediumの推論設定で使うよう勧めた。第三者機関の性能評価も併せて紹介されている。コストと性能のバランスを取る運用の指針となる。",
+      "consultant_insight": "推論強度の設定でコストと品質を最適化する運用ルールを顧客に整備したい。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/"
+    },
+    {
+      "rank": 7,
+      "title_ja": "生成AIの影響が大きい職種、初任給が11%減　米国雇用データ分析",
+      "summary_ja": "ナバーラ大学などの研究で、生成AIに曝露されやすい職種ではChatGPT公開後に初任給が約11%減った。中途の転職も減り、賃金交渉では企業側が有利になっている。AIによる労働市場の変化を示すデータとなる。",
+      "consultant_insight": "人材戦略や育成計画の見直しを顧客に提起する際の定量的な根拠になる。",
+      "importance": 4,
+      "category": "研究",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/"
+    },
+    {
+      "rank": 8,
+      "title_ja": "【12月第2週のAIニュース】Gemini agent法人展開、Cursorのクラウドエージェントなど",
+      "summary_ja": "12月第2週は、Google Cloudの「Gemini agent」の展開開始や、チームで共同操作できるCursorのクラウドエージェントが登場した。日本語対応した「Sheets canvas」や管理コンソールの新仕様も含め、情シス向けの更新をまとめている。",
+      "consultant_insight": "週次の更新を情シス向けチェックリストにして、顧客への定期報告に活用したい。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/14/2000003958/"
+    },
+    {
+      "rank": 9,
+      "title_ja": "構造設計AIエージェント「Φ-DesignAgent」、CAD修正とシミュレーションを自動反復",
+      "summary_ja": "FAIが構造設計向けAIエージェントを発表した。既存CADデータと要件書をもとに、設計変更とシミュレーションを繰り返す。製法ごとの制約を考慮した編集可能なCADと、結果・考察のレポートを出力する。",
+      "consultant_insight": "製造業顧客の設計工程での、エージェント活用のPoC題材として提案しやすい。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html"
+    },
+    {
+      "rank": 10,
+      "title_ja": "GotoAI、日本語特化の埋め込みAPIを提供開始　処理は全て国内",
+      "summary_ja": "GotoAIがテキスト埋め込みAPI「GotoAI API」の提供を始めた。日本語特化と多言語対応の2モデルを用意する。データ処理は全て日本国内で完結する。",
+      "consultant_insight": "データ越境を気にする金融・公共系のRAG構築で、選択肢の一つとして検討できる。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/460/4460619/?rss"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "AI検索対策(AIO)入門、引用されるための4施策",
+      "one_liner": "AIに引用・参照されるための主要4施策と効果測定を解説",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03849/120400001/"
+    },
+    {
+      "title_ja": "葬儀社445社の集客力診断、2割はAI検索で社名が出ず",
+      "one_liner": "AI検索での可視性が業界の格差要因に",
+      "category": "実務",
+      "url": "https://ascii.jp/elem/000/004/460/4460635/?rss"
+    },
+    {
+      "title_ja": "OpenAI、リーマン予想やabc予想の証明を主張する論文原稿12本を公開",
+      "one_liner": "未公開の社内モデルが生成、完成論文ではない",
+      "category": "研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/"
+    },
+    {
+      "title_ja": "OpenAI独自チップ「Jalapeno」、9カ月で開発",
+      "one_liner": "Hot Chips 2026で注目された独自チップを解説",
+      "category": "業界",
+      "url": "https://ascii.jp/elem/000/004/460/4460455/?rss"
+    },
+    {
+      "title_ja": "AVEVA、産業用AIビジョンを発表",
+      "one_liner": "日本では2027年に向け食品やデータセンター等4領域を強化",
+      "category": "業界",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news027.html"
+    },
+    {
+      "title_ja": "経産省「5年後、10年後の日本の競争力を決める」",
+      "one_liner": "AI時代の競争力に差を生む要因を担当者が語る",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/14/news017.html"
+    },
+    {
+      "title_ja": "Meta「Instagram」「Muse」で障害",
+      "one_liner": "12月14日13時ごろから不具合の報告が相次ぐ",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/"
+    },
+    {
+      "title_ja": "Google MedGemma 2、スマホで動くオープン医療AIモデル",
+      "one_liner": "端末上で動作するヘルスケア向けモデル",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/google"
+    },
+    {
+      "title_ja": "BrewPing、LAN経由でスマホからコーディングエージェントを操作",
+      "one_liner": "外出先からコーディングエージェントを制御",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/brewping"
+    },
+    {
+      "title_ja": "Treehouse、チームとAIエージェントの共有フォルダ",
+      "one_liner": "人とエージェントが同じ資料を扱う基盤",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/treehouse-2"
+    },
+    {
+      "title_ja": "LocalBrief、完全オフラインのAI議事録アプリ",
+      "one_liner": "iPhone/Mac対応、機密会議向けの選択肢",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/localbrief"
+    },
+    {
+      "title_ja": "テトリスなどのゲームがAIサイバー攻撃を妨害できる可能性",
+      "one_liner": "AI攻撃への意外な対抗手段を研究者が特定",
+      "category": "研究",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    },
+    {
+      "title_ja": "Juggler、オープンソースのGUIコーディングエージェント",
+      "one_liner": "JUCE作者によるOSSエージェント",
+      "category": "ツール",
+      "url": "https://github.com/juggler-ai/juggler"
+    },
+    {
+      "title_ja": "Plandex、複雑タスク向けのAIコーディングエンジン",
+      "one_liner": "大規模なコーディング作業を支援するOSS",
+      "category": "ツール",
+      "url": "https://github.com/plandex-ai/plandex"
+    },
+    {
+      "title_ja": "IRISOアリーナ横手、AIカメラ5台で試合を同時中継",
+      "one_liner": "アマチュア大会の需要に対応した導入事例",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03848/120400004/"
+    }
+  ],
+  "date": "20261214",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
