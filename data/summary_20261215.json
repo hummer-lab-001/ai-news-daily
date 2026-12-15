@@ -2,39 +2,39 @@
   "must_read": [
     {
       "rank": 1,
-      "title_ja": "OpenAI、声でMacを操作できる「Skydive」発表　従来比最大26倍高速",
-      "summary_ja": "OpenAIは音声やテキストでMacをリアルタイム操作する新機能「Skydive」を発表した。画面のライブ映像と音声をGPT-6.1 Terraへ直接入力する方式で、従来のスクリーンショット方式より最大26倍高速に応答する。ProやBusiness Premium向けに段階的に提供される。",
-      "consultant_insight": "PC操作の自動化が実用速度に近づいた。定型業務の棚卸しとセキュリティ要件の整理を顧客と今から始めたい。",
+      "title_ja": "Claudeでスマホ用の自分専用ウィジェットを作成可能に（iOS/Android対応）",
+      "summary_ja": "Claudeに依頼するだけで、ホーム画面に置けるカスタムウィジェットをiOS・Androidで作れるようになった。ストア審査なしで端末上で動くミニアプリとして機能する。個人や現場の小さな業務ニーズを即座に形にできる点が特徴。",
+      "consultant_insight": "現場担当者が自作する軽量業務ツールの入口になる。社内ガイドライン整備と併せて提案できる。",
       "importance": 5,
       "category": "ツール",
-      "source_name": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/"
+      "source_name": "ITmedia AI+ / TechCrunch AI",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/"
     },
     {
       "rank": 2,
-      "title_ja": "OpenAI、ChatGPTの「Chat」と「Work」を統合　Codexと利用枠も共通化",
-      "summary_ja": "ChatGPTの対話機能「Chat」と業務向け「Work」が統合され、タブ切り替えなしで質問から資料作成、ブラウザ操作まで1つの会話内で完結する。Plus、Pro、BusinessではCodexと利用枠を共通化する。利用枠を使い切った場合の挙動にも変更がある。",
-      "consultant_insight": "利用枠の共通化は社内ライセンス設計やコスト見積もりに影響する。契約プランの再点検を促したい。",
+      "title_ja": "OpenAI、声でMacを操作する「Skydive」発表　従来比最大26倍高速",
+      "summary_ja": "OpenAIは、音声やテキストでMacをリアルタイム操作できる「Skydive」を発表した。画面のライブ映像と音声をGPT-6.1 Terraに直接入力し、スクリーンショット方式より最大26倍高速に応答する。ProやBusiness Premium向けに段階提供される。",
+      "consultant_insight": "PC操作の自動化が実用速度に達しつつある。RPA代替の検証とセキュリティ統制を同時に進めたい。",
       "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+ / OpenAI Blog",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/"
+    },
+    {
+      "rank": 3,
+      "title_ja": "OpenAI、ChatGPTの「Chat」と「Work」を統合　Codexと利用枠を共通化",
+      "summary_ja": "ChatGPTの対話機能Chatと業務向けWorkが統合され、タブ切り替えなしで質問から資料作成、ブラウザ操作まで1会話で完結する。Plus、Pro、BusinessではCodexと利用枠を共通化する。枠を使い切った場合の扱いも変更された。",
+      "consultant_insight": "利用枠の共通化でコスト管理が変わる。導入企業には利用実態の棚卸しを促したい。",
+      "importance": 4,
       "category": "ツール",
       "source_name": "ITmedia AI+",
       "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/"
     },
     {
-      "rank": 3,
-      "title_ja": "Claudeで「自分用スマホウィジェット」を作成可能に　iPhone・Android対応",
-      "summary_ja": "Claudeに依頼するだけで、ユーザー個々のニーズに応じたホーム画面ウィジェットを素早く作成できる機能が登場した。iPhoneとAndroidの両方に対応する。Product Huntでも話題になっている。",
-      "consultant_insight": "非エンジニアが自分用ツールを作る流れの好例。現場主導の業務ミニアプリ活用研修に使える。",
-      "importance": 4,
-      "category": "ツール",
-      "source_name": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/"
-    },
-    {
       "rank": 4,
-      "title_ja": "NEC「全員AIの部署」を外販へ　AI社員は200体超、監督の仕組みも開発",
-      "summary_ja": "NECは「全員AIの部署」で働くAI社員が200体を超えたと発表した。AI社員の働きぶりを監督する仕組みも開発済みである。社内事例で培った技術と知見をパッケージ化し、外販を目指す。",
-      "consultant_insight": "AI社員の運用と監督を一体で売る動きは、ガバナンス設計提案の競合にも参考にもなる。",
+      "title_ja": "NEC「全員AIの部署」を外販へ　AI社員は200体超",
+      "summary_ja": "NECは、全員AIで構成する部署のAI社員が200体を超えたと発表した。AI社員の働きぶりを監督する仕組みも開発した。社内事例で培った技術と知見をパッケージ化し、外販を目指す。",
+      "consultant_insight": "AI社員の運用と監督の仕組みは顧客の関心が高い領域。国内大手の動きとして比較材料にできる。",
       "importance": 4,
       "category": "実務",
       "source_name": "ITmedia AI+",
@@ -42,9 +42,9 @@
     },
     {
       "rank": 5,
-      "title_ja": "テックタッチ、APIのない既存システムもAIが操作する「Techtouch UI Agent」",
-      "summary_ja": "AIエージェントが業務画面を通じてシステムを操作する「Techtouch UI Agent」が発表された。APIがないWebシステムでも改修不要で、入力から添付までを自動実行できる。RPAやCUAとは異なる新手法とされる。",
-      "consultant_insight": "レガシーシステムが多い日本企業でAIエージェント導入の障壁を下げる現実的な選択肢になる。",
+      "title_ja": "テックタッチ「Techtouch UI Agent」、API非対応の既存システムもAIが操作",
+      "summary_ja": "AIエージェントが業務画面を通じてシステムを操作する新サービスが発表された。APIのないWebシステムでも改修不要で、入力から添付までを自動実行できる。RPAやCUAとは異なる新手法とされる。",
+      "consultant_insight": "レガシーシステムが多い日本企業で、改修なしの自動化案として提案しやすい。",
       "importance": 4,
       "category": "実務",
       "source_name": "ITmedia AI+",
@@ -52,29 +52,29 @@
     },
     {
       "rank": 6,
-      "title_ja": "Sakana AI、OSSのコーディングエージェント「Sakana Code」公開",
-      "summary_ja": "Sakana AIはオープンソースのコーディングエージェントハーネス「Sakana Code」を発表した。先着で10ドル分のクレジットも無料提供される。国産プレイヤーによるClaude Code等の代替候補となる。",
-      "consultant_insight": "ソブリン志向の顧客向けに、OSSの選択肢として検証する価値がある。",
-      "importance": 4,
+      "title_ja": "Sakana AI、オープンソースのコーディングエージェント「Sakana Code」公開",
+      "summary_ja": "Sakana AIは、オープンソースのエージェントハーネス「Sakana Code」を発表した。先着で10ドル分のクレジットも無料提供される。国産勢によるコーディングエージェント領域への参入となる。",
+      "consultant_insight": "国産OSSの選択肢として、ソブリン志向の顧客に比較検討材料を提供できる。",
+      "importance": 3,
       "category": "ツール",
       "source_name": "ITmedia AI+",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/"
     },
     {
       "rank": 7,
-      "title_ja": "DeepSeek-V4.1-Flash新版、MITライセンスで公開　Huawei製GPUも併用",
-      "summary_ja": "DeepSeekは「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能なMITライセンスで公開した。Huawei製GPUも併用して学習し、RSI(再帰的自己改善)に向けた能力も向上したとされる。",
-      "consultant_insight": "自社運用できる高性能OSSの選択肢が増える。ただし中国製モデルのリスク評価は必須。",
-      "importance": 4,
-      "category": "ツール",
+      "title_ja": "丸紅情報システムズ、2D図面を最短1時間で3D化するAIサービス「theia」",
+      "summary_ja": "AIが2D図面の投影図や寸法を自動認識し、最短1時間で製造に使える3Dモデルを生成する。STEP形式や各種パラメトリック3D CADのネイティブ形式にも対応する。サブスクリプション販売が始まった。",
+      "consultant_insight": "製造業の過去図面資産を活用する具体策。ROI試算がしやすい提案先が多い。",
+      "importance": 3,
+      "category": "実務",
       "source_name": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/"
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html"
     },
     {
       "rank": 8,
       "title_ja": "Perplexity、評価額350億ドルで資金調達　Nvidiaも参加",
-      "summary_ja": "Perplexityが評価額350億ドルで資金調達を行い、Nvidiaも参加した。企業向けAIへの転換が奏功していると報じられている。",
-      "consultant_insight": "検索AIの企業利用が拡大している。社内ナレッジ検索の比較検討候補に加えたい。",
+      "summary_ja": "Perplexityが評価額350億ドルで資金を調達し、Nvidiaも参加した。エンタープライズAIへの転換が奏功していると報じられている。検索系AIの企業向け市場が拡大している。",
+      "consultant_insight": "企業向けAI検索の選択肢が増えている。ナレッジ検索の比較検討に活かせる。",
       "importance": 3,
       "category": "業界",
       "source_name": "TechCrunch AI",
@@ -82,115 +82,121 @@
     },
     {
       "rank": 9,
-      "title_ja": "政府成長戦略、大規模建設の施工管理でAI活用を要件化へ",
-      "summary_ja": "政府の「日本成長戦略実行計画案」は、建設供給力不足を国内投資の制約と位置付けた。半導体工場やデータセンターなど大規模プロジェクトの施工管理で、AI活用やBIM活用を要件化する方針である。",
-      "consultant_insight": "建設・不動産系の顧客にとって、AI導入が補助や受注の条件になり得る政策動向である。",
-      "importance": 4,
-      "category": "業界",
-      "source_name": "日経クロステック AI",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02860/"
+      "title_ja": "DeepSeek-V4.1-Flashの新版、MITライセンスで公開　Huawei製GPUも併用",
+      "summary_ja": "DeepSeekは「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能なMITライセンスで公開した。学習にはHuawei製GPUも併用された。RSIに向けた能力も向上したとされる。",
+      "consultant_insight": "オープンウェイトの選択肢として有力。ただし中国製モデルのガバナンス判断が必要。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/"
     },
     {
       "rank": 10,
-      "title_ja": "丸紅情報システムズ、2D図面をAIで3Dモデル化する「theia」を販売開始",
-      "summary_ja": "AIが2D図面の投影図や寸法を自動認識し、最短1時間で製造に使える3Dモデルを生成する。STEP形式のほか、各種パラメトリック3D CADのネイティブ形式にも対応し、サブスクリプションで提供される。",
-      "consultant_insight": "蓄積図面資産を持つ製造業に分かりやすい提案材料となる。",
+      "title_ja": "OpenAI分析：企業のAI利用は2026年に2倍超、企業間の格差も拡大",
+      "summary_ja": "OpenAIは、2026年に企業のAI利用が2倍超に増え、エージェントが業界横断で広がったと報告した。先進企業のAIとの働き方や、エージェント時代への備え方も紹介している。活用が進む企業と遅れる企業の差が広がっているという。",
+      "consultant_insight": "格差拡大というデータは経営層への説得材料になる。自社の成熟度診断の導入に使える。",
       "importance": 3,
-      "category": "実務",
-      "source_name": "ITmedia AI+",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html"
+      "category": "業界",
+      "source_name": "OpenAI Blog",
+      "url": "https://openai.com/index/enterprise-ai-in-2027"
     }
   ],
   "digest": [
     {
-      "title_ja": "Google、Muse対抗の無料「Geminiエージェント」公開",
-      "one_liner": "米・加・豪・韓で先行提供。日本は未対応。",
+      "title_ja": "UK CMA、WhatsAppに他社AIエージェントの許可を命令",
+      "one_liner": "Metaが遮断したInstinctを受け、競合エージェントの受け入れを命じた。",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+    },
+    {
+      "title_ja": "Googleの新Geminiエージェント、米加豪韓で提供",
+      "one_liner": "MuseやInstinctに対抗。日本での提供はまだ。",
       "category": "ツール",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/"
     },
     {
-      "title_ja": "OpenAI、再帰的自己改善は追求しないと表明",
-      "one_liner": "AI研究を人間の指揮下に置く方針を説明。",
+      "title_ja": "Freebuff、広告収益で無料AIツールを提供し1500万ドル調達",
+      "one_liner": "ユーザー100万人、年間売上run rate750万ドル。",
       "category": "業界",
-      "url": "https://openai.com/index/preserving-human-understanding"
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
     },
     {
-      "title_ja": "Oracle、AI投資は2030年まで資金確保済みと表明",
-      "one_liner": "設備投資と収益のギャップは依然残る。",
+      "title_ja": "Neuralwatt、新規電源なしで推論容量を2倍にするソフト",
+      "one_liner": "既存データセンターの電力制約を緩和するとする。",
+      "category": "研究",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+    },
+    {
+      "title_ja": "Oracle、AI投資は2030年まで資金手当て済みと表明",
+      "one_liner": "設備投資と収益のギャップへの懸念に反論した。",
       "category": "業界",
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
     },
     {
-      "title_ja": "Apple、Siri RecapとLive Rewindを延期",
-      "one_liner": "iOS 27.3ではSiri AIが拡張される一方、一部機能は見送り。",
-      "category": "ツール",
-      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
-    },
-    {
-      "title_ja": "Meta、書籍スキャンでAI学習を計画か",
-      "one_liner": "数百万冊の紙の書籍を購入しスキャンする計画と出版社が主張。",
+      "title_ja": "政府成長戦略案、大規模建設の施工管理でAI活用を要件化",
+      "one_liner": "半導体工場やデータセンター等で、AIやBIMの活用を求める。",
       "category": "業界",
-      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02860/"
     },
     {
-      "title_ja": "富士フイルム、バイブコーディングのファームウェアに警告",
-      "one_liner": "AI製のカメラ改造ファームが流行、メーカーが注意喚起。",
+      "title_ja": "AIがホテル予約後の値下がりまで監視するInstinct",
+      "one_liner": "消費者側のエージェント化が企業の価格戦略に影響し得る。",
       "category": "実務",
-      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software"
-    },
-    {
-      "title_ja": "ミスミ社長、「AIレディー」でデジタルものづくり支援",
-      "one_liner": "部品調達DXを競争力の源泉とし、新基幹システムを導入。",
-      "category": "実務",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00677/110500216/"
+      "url": "https://ascii.jp/elem/000/004/461/4461232/?rss"
     },
     {
       "title_ja": "AIに見つかりやすい記事づくり（AIO）のコツ",
-      "one_liner": "SEOの知識がAI向け発信にも有効と解説。",
+      "one_liner": "SEOの知識を活かし、AIに読まれやすい記事を作る方法。",
       "category": "実務",
       "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03849/120400002/"
     },
     {
-      "title_ja": "不動産業界のAI活用による生産性向上",
-      "one_liner": "倒産が過去最多水準の街の不動産屋をAIはどう変えるか。",
+      "title_ja": "ミスミ社長、「AIレディー」でデジタルものづくり支援を推進",
+      "one_liner": "新基幹システムと人材育成でAI時代に備える。",
       "category": "実務",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004034/"
-    },
-    {
-      "title_ja": "AIがホテル予約後の値下がりも監視",
-      "one_liner": "エージェント「Instinct」が企業の価格戦略に影響し得る。",
-      "category": "業界",
-      "url": "https://ascii.jp/elem/000/004/461/4461232/?rss"
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00677/110500216/"
     },
     {
       "title_ja": "動画生成AI「Kling 4.5 Preview」の日本風アニメが話題",
-      "one_liner": "カメラワークとキャラの安定性が高評価。",
+      "one_liner": "カメラワークや動きの表現力に驚きの声。",
       "category": "ツール",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004038/"
     },
     {
-      "title_ja": "Meta、AIによるプライバシー脆弱性発見を検証",
-      "one_liner": "プライバシーコンプライアンスのテストにAIを活用。",
+      "title_ja": "Fujifilm、バイブコーディングで作られた非公式ファームウェアに警告",
+      "one_liner": "AIコーディングの普及で自作ファームが拡散している。",
+      "category": "業界",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software"
+    },
+    {
+      "title_ja": "Meta、AIによるプライバシー脆弱性発見の取り組みを公開",
+      "one_liner": "プライバシー要件の継続的テストにAIを活用する。",
       "category": "研究",
       "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/"
     },
     {
-      "title_ja": "YORISOI、AI時代の人材需給を分析",
-      "one_liner": "2026年の業種・職種別動向と2027年度見通しを公開。",
+      "title_ja": "Apple、Siri RecapとLive Rewindの提供を延期",
+      "one_liner": "iOS 27.3ではSiri AIが拡張される。",
+      "category": "ツール",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+    },
+    {
+      "title_ja": "Meta、書籍を大量スキャンしてAI学習を計画と出版社が主張",
+      "one_liner": "海賊版の懸念を避けるため紙の書籍を大量購入したとされる。",
       "category": "業界",
-      "url": "https://ascii.jp/elem/000/004/461/4461268/?rss"
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+    },
+    {
+      "title_ja": "Google、6,000万件のAI利用から得た3つの知見",
+      "one_liner": "AI & Economy ATLAS v2.0の分析結果を公開。",
+      "category": "研究",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
     },
     {
       "title_ja": "Recallnor、Claude Codeのセッションを30日超保持",
-      "one_liner": "Claude Codeの履歴保存を拡張するツール。",
+      "one_liner": "Claude Codeの履歴を長期保存するツール。",
       "category": "ツール",
       "url": "https://www.producthunt.com/products/recallnor"
-    },
-    {
-      "title_ja": "Unite MCP、広告作成とテストをClaude上で実現",
-      "one_liner": "MCP経由で勝てる広告を作り事前検証できる。",
-      "category": "ツール",
-      "url": "https://www.producthunt.com/products/unite-mcp"
     }
   ],
   "date": "20261215",
