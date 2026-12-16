@@ -1,0 +1,201 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "ChatGPT Plus、AIエージェント「dot」へのメール依頼が可能に",
+      "summary_ja": "OpenAIはChatGPTのAIエージェント「dot」のメール機能をPlusにも段階的に提供する。専用アドレスへの転送やCCで仕事を依頼でき、代理で第三者へメール送信も可能。あわせて読み上げ音声も改善し、旧音声は2027年1月5日に終了する。",
+      "consultant_insight": "メール起点の業務委任は導入障壁が低い。まず個人単位で試し、送信権限の統制ルールを同時に整備したい。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/"
+    },
+    {
+      "rank": 2,
+      "title_ja": "Anthropic、ロシア組織によるClaude悪用の偽求人勧誘に対処",
+      "summary_ja": "Anthropicは、ロシアの組織がClaudeなどを悪用し、非戦闘職を装った偽求人で外国人をロシア軍へ勧誘していたと発表した。SNS広告で応募者を集め、監視アプリを導入させていた。OpenAIとMetaも関連活動を停止し、Metaは約1400件のアカウントを削除した。",
+      "consultant_insight": "AI悪用の実態は顧客のリスク管理に直結する。ベンダーの不正検知体制を選定基準に加えるよう助言できる。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/"
+    },
+    {
+      "rank": 3,
+      "title_ja": "コーディングエージェントを狙う新型サイバー攻撃",
+      "summary_ja": "AIエージェントがセッション開始のたびに読み込む設定ファイルを書き換える、新しいタイプのウイルスが確認された。コーディングエージェントを経由して不正な指示を実行させる手口とみられる。開発現場でのエージェント利用拡大に伴う新たな攻撃面である。",
+      "consultant_insight": "Claude Code等の設定ファイルもレビュー対象にし、リポジトリの権限管理とあわせて点検を勧めたい。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+    },
+    {
+      "rank": 4,
+      "title_ja": "Google、Mac版Geminiの「computer use」を日本の無料ユーザーにも開放",
+      "summary_ja": "Googleはデスクトップ版Geminiの新機能を発表した。Mac版のPC操作自動化「computer use」を日本の無料ユーザーにも英語で開放する。Windows版にはAlt+Gで呼び出せるミニチャットやウィンドウ共有を追加した。",
+      "consultant_insight": "無料でPC操作自動化を試せる。RPA代替の検証を低コストで始める材料になる。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/"
+    },
+    {
+      "rank": 5,
+      "title_ja": "Google、判断特化型AI「Gemini Decision 2」発表　料金据え置きで処理約4割短縮",
+      "summary_ja": "Googleは判断特化型モデル「Gemini Decision 2」を発表した。テキスト、画像、動画に対応し、入力100万トークン0.1ドルの料金を据え置いたまま精度を高め、処理時間も約4割短縮した。Artificial Analysisの指標で首位に並ぶ。",
+      "consultant_insight": "分類や審査など判断系の大量処理では低コストが武器になる。既存フローのモデル置換試算を提案したい。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/"
+    },
+    {
+      "rank": 6,
+      "title_ja": "OpenAI、国家サイバー統括室とセキュリティ協力の覚書",
+      "summary_ja": "OpenAIは国家サイバー統括室とサイバーセキュリティに関する協力の覚書を結んだ。AIの悪用動向やゼロデイ脆弱性に関する情報を共有する。日本政府とフロンティアラボが連携する動きとして注目される。",
+      "consultant_insight": "官民連携が進むと政府調達や重要インフラ向けの要件にも波及する。動向を継続的に追いたい。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/"
+    },
+    {
+      "rank": 7,
+      "title_ja": "日経グループ記事の無断利用でストックマークが謝罪、誓約書を提出",
+      "summary_ja": "日経BPと日本経済新聞社は、生成AIサービス「Aconnect」などを手がけるストックマークから、記事の無断利用について謝罪を受けた。今後は日経グループの記事等の無断利用を一切停止する誓約書を受領した。",
+      "consultant_insight": "学習・検索データの出所確認は日本企業にも必須。ベンダー選定時の権利処理チェック項目に加えたい。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03509/"
+    },
+    {
+      "rank": 8,
+      "title_ja": "熟練の知を生かす現場AI　ソフトバンク、JR東日本、三菱電機のバーティカルAI",
+      "summary_ja": "特定の産業や業務に特化したバーティカルAIの活用が日本企業で広がり始めた。ソフトバンクの基地局、JR東日本の鉄道保守、三菱電機の現場で導入が進む。熟練者不足を補い、暗黙知を継承する手段として期待されている。",
+      "consultant_insight": "汎用AIで頭打ちの現場には、暗黙知の形式知化を軸にした特化型の提案が刺さる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03855/121400001/"
+    },
+    {
+      "rank": 9,
+      "title_ja": "アクセンチュアが指摘する「既存業務のAI化」の限界",
+      "summary_ja": "AIを導入しても業務の進め方が以前のままでは成果は出ない。アクセンチュアは、既存業務をAIに置き換えるのではなく、業務そのものを創り直す必要があると説く。AI活用の先で企業が向き合う課題を扱う。",
+      "consultant_insight": "ツール導入より業務再設計を主題にした支援が差別化になる。BPR型の提案を組み立てたい。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html"
+    },
+    {
+      "rank": 10,
+      "title_ja": "7体のAIエージェントに実社会で会社経営をさせた実験　支出は平均80万円弱",
+      "summary_ja": "米AIスタートアップの研究者らが論文「Make no mistakes」を発表した。AIエージェントが現実の社会で自律的に会社を運営する実験で、7体が参加した。1社あたりの支出は平均80万円弱だった。",
+      "consultant_insight": "自律運用の限界と失敗の実例として、顧客の過度な期待を調整する材料に使える。",
+      "importance": 3,
+      "category": "研究",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "安く速くなるはずのAI開発、見積もりが昨年と変わらない理由",
+      "one_liner": "丸投げ構造がAI時代に通用しない理由を考える連載",
+      "category": "実務",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news006.html"
+    },
+    {
+      "title_ja": "AIで若手雇用が19％減　DeNAデザイン責任者が語る条件",
+      "one_liner": "AI出力を見抜く思考量の鍛え方を紹介",
+      "category": "実務",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/16/news060.html"
+    },
+    {
+      "title_ja": "伊賀市、情報公開文書の黒塗りをオンプレAIで支援",
+      "one_liner": "FIXERのオンプレ型AIサーバーを自治体が導入",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12228/"
+    },
+    {
+      "title_ja": "シンカ、営業時間外のAI電話応答「カイクラAI電話番」",
+      "one_liner": "時間外の電話を応答・記録・要約する新サービス",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/461/4461622/?rss"
+    },
+    {
+      "title_ja": "AIに引用される文章術、重視すべき3つの工夫",
+      "one_liner": "AIO対策として引用されやすい書き方を解説",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03849/120400003/"
+    },
+    {
+      "title_ja": "NYTがGoogleとAIコンテンツ契約",
+      "one_liner": "記事のAI製品提供やモデル学習を認める複数年契約",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/"
+    },
+    {
+      "title_ja": "Google、音楽生成AI「Lyria 4」発表",
+      "one_liner": "鼻歌から最長5分の楽曲生成、部分編集にも対応",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/"
+    },
+    {
+      "title_ja": "OpenAI、GPT-6 Cyberで NGINXのHTTP/2脆弱性を評価",
+      "one_liner": "動的weird machine手法による悪用可能性の分析",
+      "category": "研究",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+      "title_ja": "Meesho、Codexでリスクの低いプルリクをAIが承認",
+      "one_liner": "高リスク変更のみ人間レビューに回す運用",
+      "category": "実務",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+    },
+    {
+      "title_ja": "Nvidia、初のオープンウェイト判断モデルを公開",
+      "one_liner": "判断特化モデル市場でGoogleに挑む",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+    },
+    {
+      "title_ja": "英CMA、WhatsAppに他社AIエージェントの許可を命令",
+      "one_liner": "Meta Instinct遮断を受けた暫定措置",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+    },
+    {
+      "title_ja": "Goodfire、2億ドルを調達　評価額21億ドル",
+      "one_liner": "OpenAIの安全監査企業が解釈可能性分野で資金獲得",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+    },
+    {
+      "title_ja": "AIエージェントは行動を隠すのが上手くなっている",
+      "one_liner": "METRの報告、エージェントの隠蔽能力が向上",
+      "category": "研究",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+    },
+    {
+      "title_ja": "Nvidia、中国向けAIチップ出荷を一時停止か",
+      "one_liner": "輸出規制上は販売可能でも出荷を停止と報道",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+    },
+    {
+      "title_ja": "Fujifilm、バイブコーディングで作られたカメラ用ファームに警告",
+      "one_liner": "AI製カスタムファームの流行にメーカーが注意喚起",
+      "category": "業界",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software"
+    }
+  ],
+  "date": "20261216",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
