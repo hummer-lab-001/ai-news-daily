@@ -1,0 +1,201 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "Google、サイバー防御特化AI「Gemini Titanium」発表　48時間で100件超のゼロデイ脆弱性を発見",
+      "summary_ja": "Googleは初の防御特化型フロンティアモデル「Gemini Titanium」を発表した。脆弱性の発見・検証・修正パッチ生成、マルウェア解析に対応する。\n先行テストでは48時間で100件超の未知の脆弱性を発見し、重要インフラ領域の研究者支援にも使われた。\n悪用を防ぐため提供先は審査済みの組織に限定される。",
+      "consultant_insight": "セキュリティ部門を持つ顧客には、審査制の提供枠への申請可否と、脆弱性対応フローへの組み込み準備を提案できる。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+ / TechCrunch / Google AI Blog",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/"
+    },
+    {
+      "rank": 2,
+      "title_ja": "DeNA「AIにオールイン」の実態　作業の95%をAIが担い、職種の壁が溶ける",
+      "summary_ja": "DeNAはAIにオールインを掲げ、自律型AI「Devin」を全社導入している。プロジェクト作業の95%をAIが担うケースも生まれた。\n営業・開発・デザインの境界が急速に溶け、職種を超えて領域が重なる現場が増えている。\nデザイン統括部長が、その中での組織編成のあり方を語る。",
+      "consultant_insight": "職種定義や評価制度の再設計まで含めたAI導入ロードマップを示す際の、国内の先行事例として使える。",
+      "importance": 5,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html"
+    },
+    {
+      "rank": 3,
+      "title_ja": "CognitionがZellicを買収、Devin陣営がサイバー領域を強化",
+      "summary_ja": "コーディングエージェントDevinを手がけるCognitionが、セキュリティ企業Zellicを買収した。\n約1カ月前にも別のサイバー関連企業を買収しており、2件目となる。\nコード生成から脆弱性対応までを一気通貫で提供する構えを強めている。",
+      "consultant_insight": "Devin導入済みの顧客には、今後のセキュリティ機能拡張を踏まえたツール選定と監査体制の見直しを促せる。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+    },
+    {
+      "rank": 4,
+      "title_ja": "エージェント安全性のCyera、10億ドル調達で評価額200億ドルに",
+      "summary_ja": "Cyeraは、企業がAIエージェントの挙動を監視・承認するためのソフトウェア基盤を提供している。\n今回10億ドルを調達し、評価額は200億ドルに達した。\nエージェント導入が進むなかで、統制ツールへの投資が急拡大していることを示す。",
+      "consultant_insight": "エージェント導入の提案には、監視・承認の統制レイヤーを予算とアーキテクチャに最初から組み込むよう助言したい。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    },
+    {
+      "rank": 5,
+      "title_ja": "米4州がAI大手を提訴、フロンティアAI開発の停止を求める",
+      "summary_ja": "4つの州司法長官が、OpenAI、Anthropic、Google、Meta、SpaceXなどを提訴した。\n新法に頼らず、過失や公衆迷惑など既存の法理を根拠に「極めて危険な活動」としてAI開発の停止を求めている。\n大手ラボへの規制リスクが、立法を待たずに現実化し始めている。",
+      "consultant_insight": "特定ベンダーへの依存リスクとして、マルチモデル構成や代替手段の確保を顧客と議論する材料になる。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "The Verge AI / TechCrunch",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+    },
+    {
+      "rank": 6,
+      "title_ja": "日経グループ記事の無断利用でストックマークが謝罪、利用停止を誓約",
+      "summary_ja": "日経BPと日本経済新聞社は、生成AIサービス「Aconnect」を手がけるストックマークから、記事の無断利用について謝罪を受けた。\n今後は日経グループの記事等の無断利用を一切停止する旨の誓約書も受領した。\n国内でも学習・参照データの権利処理が問われる局面に入った。",
+      "consultant_insight": "AIサービスの選定時に、学習データや参照コンテンツの権利処理を確認する調達チェック項目を追加すべきだ。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03509/"
+    },
+    {
+      "rank": 7,
+      "title_ja": "NYTがGoogleとAIコンテンツ契約　記事をAI製品に提供",
+      "summary_ja": "The New York Timesは、Googleとの提携を拡大し、AIコンテンツのライセンス契約を締結した。\n記事をGoogleのAI製品・サービスに提供する。\n報道によると、要約・抜粋のリアルタイム表示やモデル学習を認める複数年契約とされる。",
+      "consultant_insight": "コンテンツのライセンス取引が標準化しつつあり、自社データの対価付き提供も選択肢になると顧客に示せる。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/"
+    },
+    {
+      "rank": 8,
+      "title_ja": "病院内で使う国産の現場AI登場、機微データを海外に出さない",
+      "summary_ja": "病歴や資産など機微データを扱う領域で、特定業務に特化したバーティカルAIが広がり始めた。\n医療では内閣府のSIPにより国産医療AIモデルの開発が進む。\n院内サーバーで生成AIを動かし、データを海外に出さない事例も出てきた。",
+      "consultant_insight": "医療・金融など規制業界の顧客には、オンプレや国産モデルを前提にした構成案が有効だ。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03855/121500003/"
+    },
+    {
+      "rank": 9,
+      "title_ja": "AI活用の恩恵に差、経営層への信頼度に2倍超の開き　PwC調査",
+      "summary_ja": "PwCコンサルティングが日本を含む48の国・地域の約5万人を調査した。\nAIで恩恵を受ける少数層と、学習機会に恵まれない多数層とで分断が生じている。\n両者では経営層への信頼度や仕事へのモチベーションに2倍超の差があった。",
+      "consultant_insight": "ツール導入だけでなく、全社員へのリスキリング機会の公平な設計を、導入計画の必須項目として提案できる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12231/"
+    },
+    {
+      "rank": 10,
+      "title_ja": "なぜAIは数学の証明ができても生成コードは使えないのか　IDCが検証の重要性を提言",
+      "summary_ja": "IDCは、AIによる数学の未解決問題の解明を踏まえ、企業AI戦略における「検証」の重要性を説くブログを公開した。\n生成コードを無修正で採用している割合は2.6%にとどまる。\n企業が今取るべき5つの対策も提言している。",
+      "consultant_insight": "AIコード活用の効果試算では、レビュー・検証工数を織り込んだ現実的なROIを提示すべきだ。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news042.html"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "Google、音楽生成AI「Lyria 4」発表",
+      "one_liner": "鼻歌から最長5分の楽曲を生成、部分編集や歌詞翻訳にも対応",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/"
+    },
+    {
+      "title_ja": "AIに起業させた実験：7体のエージェントが会社経営",
+      "one_liner": "1社平均の支出は約80万円弱、自律経営の現実を検証した論文",
+      "category": "研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/"
+    },
+    {
+      "title_ja": "Okina 税務リサーチ正式版",
+      "one_liner": "専門書や公的資料を横断検索し、根拠を確認できる税務向けAI",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/461/4461213/?rss"
+    },
+    {
+      "title_ja": "「AIの高尾山問題」は日本の試金石",
+      "one_liner": "AIを使いこなす組織能力で後れを取る危険への警告",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00166/121400214/"
+    },
+    {
+      "title_ja": "Googleが学校向けにAI検索のオフを許可",
+      "one_liner": "FTCとの10億ドル和解を受け、AI機能の強制方針を撤回",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
+    {
+      "title_ja": "AdobeがPhotoshop/Lightroomで生成AIを無効化可能に",
+      "one_liner": "写真家らの不満を受け、生成塗りつぶし等を完全にオフにできる設定",
+      "category": "ツール",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    },
+    {
+      "title_ja": "Ramp、評価額780億ドルで30億ドル調達",
+      "one_liner": "半年で評価額がほぼ倍増、今年3度目の資金調達",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+    },
+    {
+      "title_ja": "OpenAIの安全監査企業Goodfireが2億ドル調達",
+      "one_liner": "評価額21億ドル、モデル解釈性の研究企業",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+    },
+    {
+      "title_ja": "Allstate、大規模障害はAI駆動のサイバー攻撃が原因と認める",
+      "one_liner": "影響範囲は調査中だが、重大な財務影響は見込まないとする",
+      "category": "実務",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    },
+    {
+      "title_ja": "OpenAI幹部「AIエージェントはもっとシンプルになるべき」",
+      "one_liner": "エージェント設計の方向性についてのインタビュー",
+      "category": "業界",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+    },
+    {
+      "title_ja": "Gemini Live 1とLive Duplex 1を発表",
+      "one_liner": "より自然な会話を目指す、Google DeepMindの音声対話モデル",
+      "category": "ツール",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    {
+      "title_ja": "Deutsche Telekom、OpenAIでリアルタイム通話翻訳",
+      "one_liner": "OpenAIモデルとCodexを活用し、電話の言語の壁を解消",
+      "category": "実務",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    },
+    {
+      "title_ja": "三井不動産と東北大、都内に半導体開発施設",
+      "one_liner": "半導体関連機器を40台以上設置、クリーンルームも備える",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/17/news044.html"
+    },
+    {
+      "title_ja": "AIOの基礎：情報を束ねる「sameAs」とは",
+      "one_liner": "AIに推されるため、散在する情報を統合する構造化手法",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03849/120400004/"
+    },
+    {
+      "title_ja": "Meta AIグラスで「Muse」が米国で利用可能に",
+      "one_liner": "連携アプリの利用や端末間の会話継続、独自ウェイクワードに対応",
+      "category": "ツール",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+    }
+  ],
+  "date": "20261217",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
