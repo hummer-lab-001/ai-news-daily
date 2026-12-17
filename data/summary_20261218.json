@@ -2,195 +2,195 @@
   "must_read": [
     {
       "rank": 1,
-      "title_ja": "「Claude for Outlook」正式提供、Excel・PowerPoint・Wordと合わせ4サービスで正式版がそろう",
-      "summary_ja": "AnthropicはClaude for Outlookを正式提供し、5月に正式公開したExcel、PowerPoint、Wordと合わせて4つのOffice系サービスで正式版がそろった。\nメールや資料作成、表計算といった日常業務のなかでClaudeを直接使えるようになる。\n日本企業で多いMicrosoft 365環境にも導入しやすくなる。",
-      "consultant_insight": "Microsoft 365中心の顧客に、Copilotとの比較検討を含めた導入PoCを提案しやすくなる。",
+      "title_ja": "Claude「クイック入力」β版:ほぼ全てのPCアプリに音声で文章入力、対面翻訳も",
+      "summary_ja": "デスクトップ版Claudeに、ほぼ全てのPCアプリやWebサイトで音声入力・文章編集ができるβ機能「クイック入力」が追加された。無料プランでも利用できる。\nスマホアプリには50言語対応の対面リアルタイム翻訳が加わった。音声入力は60言語、音声モードは50言語に拡大した。\n音声でタスクを起動したりメールを書いたりもでき、Claudeが業務入力の窓口になりつつある。",
+      "consultant_insight": "無料で全アプリに音声入力できる。議事録や日報、メール作成の効率化を顧客の現場で小規模に試す入口になる。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/"
+    },
+    {
+      "rank": 2,
+      "title_ja": "「Claude for Outlook」正式提供、Excel・PowerPoint・Wordと4サービスが出そろう",
+      "summary_ja": "AnthropicはClaude for Outlookを正式提供した。5月に正式公開したExcel、PowerPoint、Wordと合わせ、Microsoft 365の主要4アプリで正式版がそろった。\nメールの要約や返信案の作成など、日常業務の中核でClaudeを使える。\nMicrosoft 365中心の日本企業に導入しやすい環境が整った。",
+      "consultant_insight": "Microsoft 365利用企業にはCopilotとの比較検討材料になる。メール業務の効果測定を提案しやすい。",
       "importance": 5,
       "category": "ツール",
       "source_name": "ITmedia AI+",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/"
     },
     {
-      "rank": 2,
-      "title_ja": "AIエージェント開発が遅れる真の原因とは　Anthropicが顧客支援エンジニアの声を分析",
-      "summary_ja": "企業のAIエージェント開発が遅れる原因は、構築そのものの難しさではないとAnthropicは見ている。\n顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げたという。\nエージェント導入を進める際に、技術以外のどこを押さえるべきかを考える材料になる。",
-      "consultant_insight": "技術選定の前に、同じ阻害要因が顧客社内にないかを診断項目に加えると導入の遅れを防げる。",
-      "importance": 5,
+      "rank": 3,
+      "title_ja": "AIエージェント開発が遅れる真因は「構築の難しさ」ではない:Anthropicが指摘",
+      "summary_ja": "Anthropicで顧客の導入を支援するエンジニア15人のうち14人が、エージェント開発が遅れる原因として同じ問題を挙げた。\nそれはエージェント自体の構築が難しいことではなかった。\n導入を進める企業にとって、着手前に確認すべきボトルネックが示されている。",
+      "consultant_insight": "PoC前に、構築以外の阻害要因を診断する観点として使える。顧客の導入診断チェックリストに反映したい。",
+      "importance": 4,
       "category": "実務",
       "source_name": "ITmedia AI+",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html"
     },
     {
-      "rank": 3,
-      "title_ja": "Claudeが音声でのタスク実行・メール作成、ライブ翻訳に対応　デスクトップ版は他アプリへの音声入力も",
-      "summary_ja": "Claudeは音声でタスクを起動したりメールを書いたりできるようになった。\n他の人との会話をリアルタイムに翻訳する機能も加わった。\nデスクトップ版ではQuick Writeのベータ機能により、他のアプリやWebサイトにも話した内容をそのまま入力できる。",
-      "consultant_insight": "議事録作成や多言語対応の現場で、音声入力による業務効率化の検証テーマとして提案できる。",
-      "importance": 4,
-      "category": "ツール",
-      "source_name": "TechCrunch AI / The Verge AI",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
-    },
-    {
       "rank": 4,
-      "title_ja": "アドビ、Claude・Copilot・Museとの連携を拡大　Claudeでは画像の直接微調整も可能に",
-      "summary_ja": "アドビはMetaのMuse、Microsoft Copilot、AnthropicのClaudeとの連携を拡大した。\nAIアシスタント上から画像編集やPDFの作成・加工ができるようになる。\nClaudeでは対話のなかで直接の微調整もできる。",
-      "consultant_insight": "クリエイティブや資料作成の業務で、AIアシスタントを入口にした省力化を試せる。",
+      "title_ja": "ChatGPTに「PayPayプラグイン」、会話に合わせてクーポンを提案",
+      "summary_ja": "ChatGPT上でPayPayのプラグインが使えるようになった。「渋谷でランチ」と相談すると、周辺で使えるPayPayクーポンが表示される。\nPayPayアカウントと連携していれば、ワンタップでクーポンを獲得できる。\n会話型AIが購買導線になる日本発の事例だ。",
+      "consultant_insight": "小売や飲食の顧客に、対話型AI経由の集客という新チャネルを提案する材料になる。",
       "importance": 4,
-      "category": "ツール",
-      "source_name": "ASCII.jp AI",
-      "url": "https://ascii.jp/elem/000/004/461/4461945/?rss"
-    },
-    {
-      "rank": 5,
-      "title_ja": "ChatGPTに「PayPayプラグイン」　会話に合わせてクーポンを提案",
-      "summary_ja": "ChatGPTにPayPayプラグインが加わった。\n「渋谷でランチ」のような相談に応じて、周辺で使えるPayPayクーポンが表示される。\nPayPayアカウントと連携していれば、ワンタップで獲得できる。",
-      "consultant_insight": "小売・飲食の顧客には、会話型AI経由の集客という新たな販促チャネルとして提案できる。",
-      "importance": 4,
-      "category": "ツール",
+      "category": "実務",
       "source_name": "ITmedia AI+",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/"
     },
     {
-      "rank": 6,
-      "title_ja": "AIエージェントの責任と権限設計　金融の現場でも「責任は誰に」が未解決",
-      "summary_ja": "AIエージェントに社内システムやデータへのアクセスを許す際の権限設計と、責任の所在が論点になっている。\n米国では大手銀行が、エージェントに金銭を扱わせる際のリスクを顧客に警告している。\nIDCは、2029年に世界で10億を超えるAIエージェントが稼働すると予測している。",
-      "consultant_insight": "最小権限の原則、責任分界、非人間IDの管理をガバナンス設計の三本柱として提案できる。",
+      "rank": 5,
+      "title_ja": "Meta「Muse Video 2」「Muse Image 2」公開、音声付き動画を最大30秒生成",
+      "summary_ja": "Metaは動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIで提供を開始した。\n動画は4〜30秒の音声付きで、人物や画風の一貫性を保った長編制作にも対応する。\nAPI料金は動画が1秒0.08ドル。Museの音声モデルも開発者向けに提供される。",
+      "consultant_insight": "広告や社内動画制作の内製化コストを試算しやすくなる。著作権とブランド管理の運用ルールも合わせて提案したい。",
       "importance": 4,
-      "category": "実務",
-      "source_name": "ITmedia AI+ / The Verge AI",
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/"
+    },
+    {
+      "rank": 6,
+      "title_ja": "AIエージェントのID管理が限界に:2030年に大企業CISOの3分の1がブロックチェーン管理へ(IDC)",
+      "summary_ja": "IDCは、2030年までに大手企業CISOの3分の1がAIエージェントなどの非人間IDをブロックチェーン台帳で管理すると予測した。\n2029年には世界で10億超のエージェントが稼働する見込みだ。\n人のID管理でさえ追い付かない中、既存製品の不足点が整理されている。",
+      "consultant_insight": "エージェント導入時は、非人間IDの棚卸しと権限設計をセットで提案すると差別化できる。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html"
     },
     {
       "rank": 7,
-      "title_ja": "SmartHR「タレントマネジメントAI」提供開始　チャットで人材配置を支援",
-      "summary_ja": "SmartHRは、蓄積した人材情報をもとに人材配置の検討を支援する「タレントマネジメントAI」を提供開始した。\n管理職がチャットで質問すると、AIが適切な候補者を示す。\n従業員ごとの育成プランの素案も回答する。",
-      "consultant_insight": "人事データの整備状況が、AI活用の成否を左右する前提条件になる。",
+      "title_ja": "国が23兆円の官民投資を見込む「現場AI」、汎用AIと異なる3つの強み",
+      "summary_ja": "政府は特定業務に特化したバーティカルAI(現場AI)を、2027年度から本格的に後押しする。\n「人工知能基本計画」では日本のAI戦略の重点に据え、製造や医療など19の重点領域で目指す姿と施策案を示した。\n官民で約23兆円の投資が見込まれる。",
+      "consultant_insight": "補助金や政策の追い風を踏まえ、顧客の業界特化AIの企画を2027年度予算に間に合わせる提案ができる。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03855/121600004/"
+    },
+    {
+      "rank": 8,
+      "title_ja": "SmartHR「タレントマネジメントAI」提供開始、人材データから配置を支援",
+      "summary_ja": "SmartHRは、蓄積した人材情報を基に人材配置の検討などを支援する「タレントマネジメントAI」機能の提供を開始した。\n管理職がチャットで質問すると、AIが適切な候補者を提示する。\n従業員ごとの育成プランの素案も回答する。",
+      "consultant_insight": "人事データの整備状況が成否を分ける。AI導入前のデータ品質診断を提案したい。",
       "importance": 3,
       "category": "実務",
       "source_name": "日経クロステック AI",
       "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03513/"
     },
     {
-      "rank": 8,
-      "title_ja": "三菱UFJ「BizMO」、AIによる経営支援や更新系APIで先行2行を追撃",
-      "summary_ja": "三菱UFJ銀行は法人向けデジタル金融サービス「BizMO」を2027年1月26日に提供開始する。\n3メガバンクのなかでは最後発となる。\nAIによる企業経営支援や、更新系APIの提供といった機能拡充で追い上げる。",
-      "consultant_insight": "金融機関のAI・API戦略は、取引先企業の業務DXの前提条件にもなる。",
+      "rank": 9,
+      "title_ja": "中小企業のAI活用・開発内製化を支援、最大150億円規模の新ファンド「Alto」",
+      "summary_ja": "Alto株式会社は、AI活用やソフトウェア開発の内製化を通じて中小企業の成長を支援する「Alto 1号投資事業有限責任組合」を設立した。\nファーストクローズを完了し、最大150億円規模を目指す。\n中小企業へのAI実装を資金面から後押しする動きだ。",
+      "consultant_insight": "中小企業向けのAI内製化支援は新しい市場になる。ファンド投資先との連携余地も探れる。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/461/4461868/?rss"
+    },
+    {
+      "rank": 10,
+      "title_ja": "三菱UFJ「BizMO」2027年1月開始、AIによる企業経営支援や更新系APIも視野",
+      "summary_ja": "三菱UFJ銀行は法人向けデジタル金融サービス「BizMO」を2027年1月26日に提供開始すると発表した。\n3メガバンクの同種サービスでは最後発となる。\nAIによる企業経営支援や更新系APIの提供で、先行2行を追撃する。",
+      "consultant_insight": "金融機関のAI・API連携が進む。財務や経理業務の自動化を顧客に提案する好機になる。",
       "importance": 3,
       "category": "業界",
       "source_name": "日経クロステック AI",
       "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12238/"
-    },
-    {
-      "rank": 9,
-      "title_ja": "Mistral、中国勢に対抗するオープンウェイト小型モデル2種を公開",
-      "summary_ja": "仏Mistralは、性能と効率で中国勢に匹敵するオープンウェイトの小型モデルを2つ公開した。\n中国のオープンモデルが優勢な市場に対抗する狙いがある。\nオンプレミスや自社運用を検討する企業の選択肢が増える。",
-      "consultant_insight": "機密データを扱う顧客には、非中国系のオープンモデルを比較候補に加えられる。",
-      "importance": 3,
-      "category": "業界",
-      "source_name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-    },
-    {
-      "rank": 10,
-      "title_ja": "病院内で動かす国産の医療AI、機微データを海外に出さない",
-      "summary_ja": "病歴など機微なデータを扱う業務向けの、バーティカルAIが広がり始めた。\n医療分野では内閣府のSIPにより国産の医療AIモデルの開発が進んでいる。\n院内サーバーで生成AIを動かす事例も出てきた。",
-      "consultant_insight": "個人情報が壁になる業界では、オンプレミスの特化型AIが現実的な選択肢になる。",
-      "importance": 3,
-      "category": "実務",
-      "source_name": "日経クロステック AI",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03855/121500003/"
     }
   ],
   "digest": [
     {
-      "title_ja": "Meta「Muse Video 2」「Muse Image 2」公開",
-      "one_liner": "音声付き動画を最大30秒生成、APIは動画が1秒0.08ドル",
+      "title_ja": "Mistral、中国勢に対抗する小型オープンウェイト2モデルを公開",
+      "one_liner": "性能と効率で中国勢に並ぶ小型モデル2種",
       "category": "ツール",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/"
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
     },
     {
-      "title_ja": "Metaの Muse の音声モデルを開発者向けに提供",
-      "one_liner": "Museの音声対話を支えるモデルがアプリに組み込める",
-      "category": "ツール",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
-    },
-    {
-      "title_ja": "Adobe、生成AI機能を一括オフにする設定を追加",
-      "one_liner": "PhotoshopとLightroomで対応、報道写真家の要望に応えた",
-      "category": "ツール",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/"
-    },
-    {
-      "title_ja": "Lovable、ネイティブのiOS/Androidアプリ生成に対応",
-      "one_liner": "作成からテスト、ストア申請までを支援",
+      "title_ja": "Lovable、ネイティブiOS/Androidアプリの生成に対応",
+      "one_liner": "Web以外にストア申請までAIで支援",
       "category": "ツール",
       "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
     },
     {
-      "title_ja": "GPT-6.3 Astraが監視用途に使われバイラル化",
-      "one_liner": "PIN推測や読唇などの悪用例が話題に",
-      "category": "業界",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+      "title_ja": "MetaのスマートグラスにAIエージェント「Muse」",
+      "one_liner": "価格比較や予定登録を米国でβ提供",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/462/4462052/?rss"
     },
     {
-      "title_ja": "製造業の組込みソフトがAI攻撃の標的に",
-      "one_liner": "解析や悪用が短時間で可能になり、対策が急務",
+      "title_ja": "AdobeがPhotoshop/Lightroomに生成AI一括オフ設定",
+      "one_liner": "報道写真家の要望で生成AI機能を無効化可能",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/"
+    },
+    {
+      "title_ja": "AIエージェントの責任は誰が持つか、権限設計のポイント",
+      "one_liner": "社内システムへの権限付与と責任の考え方",
       "category": "実務",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html"
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html"
     },
     {
-      "title_ja": "ウェザーニューズ、AIで目先の豪雨を予測",
-      "one_liner": "スパコンの物理計算では間に合わない領域に挑む",
-      "category": "実務",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/"
-    },
-    {
-      "title_ja": "「AIの高尾山問題」は日本の試金石",
-      "one_liner": "AIを使いこなす組織能力で後れを取る危険を警告",
+      "title_ja": "AIエージェントが金銭を扱う際の責任は誰に?",
+      "one_liner": "米大手銀が顧客に注意喚起、法的責任は未整理",
       "category": "業界",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00166/121400214/"
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
     },
     {
-      "title_ja": "Meta、非構造化データの匿名化フレームワークを公開",
-      "one_liner": "学習やテストに使うデータの安全な加工手法",
+      "title_ja": "日本はAIデータセンターの置き場として勝てるか",
+      "one_liner": "半導体は有利、電力確保が課題",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html"
+    },
+    {
+      "title_ja": "Lutnick長官、密輸チップを無効化する仕組みを要求へ",
+      "one_liner": "輸出規制対象GPUに無効化ソフトを義務付け案",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    },
+    {
+      "title_ja": "TSMC、AI半導体設計支援でアナログ回路の生産性6倍",
+      "one_liner": "AIによる回路設計の基盤を提供",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/ne/18/00001/00705/"
+    },
+    {
+      "title_ja": "フィジカルAIの「データ工場」が日本で始動",
+      "one_liner": "学習データ収集・整理を代行し開発を効率化",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/ne/18/00162/00003/"
+    },
+    {
+      "title_ja": "KDDI、ローソンでフィジカルAIを鍛えロボ1000台へ",
+      "one_liner": "2030年度までに小売・物流へ1000台超を導入",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/ne/18/00162/00004/"
+    },
+    {
+      "title_ja": "LLMの事前学習が再加速、2027年は未知の領域へ",
+      "one_liner": "事後学習中心から事前学習の復権へ",
       "category": "研究",
-      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100111/121000193/"
+    },
+    {
+      "title_ja": "LLMのニューロン改変で「裏口」を仕込む新手法",
+      "one_liner": "合言葉で攻撃コマンドを生成させる脆弱性",
+      "category": "研究",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00682/121500223/"
+    },
+    {
+      "title_ja": "AIクローラーとは:AIO対策の前提知識",
+      "one_liner": "AI検索対策で押さえるべきクローラーを解説",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03849/120400005/"
     },
     {
       "title_ja": "Pocket、60万台を販売し業務自動化エージェントを準備",
-      "one_liner": "年間経常収益は2億ドルに倍増",
+      "one_liner": "年換算売上2億ドル、ソフトが3〜4割",
       "category": "業界",
       "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
-    },
-    {
-      "title_ja": "Apriel Agent Preview",
-      "one_liner": "企業向けエージェントの効率的なポストトレーニング手法",
-      "category": "研究",
-      "url": "https://arxiv.org/abs/2612.25636"
-    },
-    {
-      "title_ja": "Signalのウィテカー氏、AIが2年内に私的メッセージを終わらせると警告",
-      "one_liner": "OS統合型エージェントがプライバシーを脅かすと指摘",
-      "category": "業界",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
-    },
-    {
-      "title_ja": "Google Finance iOSアプリ登場",
-      "one_liner": "リアルタイム市場データとAIによる分析を提供",
-      "category": "ツール",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
-    },
-    {
-      "title_ja": "ローカルでDeepSeek-R1をOllamaで動かす手順",
-      "one_liner": "手元のPCにLLM環境を構築する方法を解説",
-      "category": "実務",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/063000557/120900007/"
-    },
-    {
-      "title_ja": "AIに推される土台づくり「sameAs」とは",
-      "one_liner": "AIO施策としてWeb上の散在情報を束ねる仕組みを解説",
-      "category": "実務",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03849/120400004/"
     }
   ],
   "date": "20261218",
