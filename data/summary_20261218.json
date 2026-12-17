@@ -1,0 +1,201 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "「Claude for Outlook」正式提供、Excel・PowerPoint・Wordと合わせ4サービスで正式版がそろう",
+      "summary_ja": "AnthropicはClaude for Outlookを正式提供し、5月に正式公開したExcel、PowerPoint、Wordと合わせて4つのOffice系サービスで正式版がそろった。\nメールや資料作成、表計算といった日常業務のなかでClaudeを直接使えるようになる。\n日本企業で多いMicrosoft 365環境にも導入しやすくなる。",
+      "consultant_insight": "Microsoft 365中心の顧客に、Copilotとの比較検討を含めた導入PoCを提案しやすくなる。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/"
+    },
+    {
+      "rank": 2,
+      "title_ja": "AIエージェント開発が遅れる真の原因とは　Anthropicが顧客支援エンジニアの声を分析",
+      "summary_ja": "企業のAIエージェント開発が遅れる原因は、構築そのものの難しさではないとAnthropicは見ている。\n顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げたという。\nエージェント導入を進める際に、技術以外のどこを押さえるべきかを考える材料になる。",
+      "consultant_insight": "技術選定の前に、同じ阻害要因が顧客社内にないかを診断項目に加えると導入の遅れを防げる。",
+      "importance": 5,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html"
+    },
+    {
+      "rank": 3,
+      "title_ja": "Claudeが音声でのタスク実行・メール作成、ライブ翻訳に対応　デスクトップ版は他アプリへの音声入力も",
+      "summary_ja": "Claudeは音声でタスクを起動したりメールを書いたりできるようになった。\n他の人との会話をリアルタイムに翻訳する機能も加わった。\nデスクトップ版ではQuick Writeのベータ機能により、他のアプリやWebサイトにも話した内容をそのまま入力できる。",
+      "consultant_insight": "議事録作成や多言語対応の現場で、音声入力による業務効率化の検証テーマとして提案できる。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "TechCrunch AI / The Verge AI",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+    },
+    {
+      "rank": 4,
+      "title_ja": "アドビ、Claude・Copilot・Museとの連携を拡大　Claudeでは画像の直接微調整も可能に",
+      "summary_ja": "アドビはMetaのMuse、Microsoft Copilot、AnthropicのClaudeとの連携を拡大した。\nAIアシスタント上から画像編集やPDFの作成・加工ができるようになる。\nClaudeでは対話のなかで直接の微調整もできる。",
+      "consultant_insight": "クリエイティブや資料作成の業務で、AIアシスタントを入口にした省力化を試せる。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/461/4461945/?rss"
+    },
+    {
+      "rank": 5,
+      "title_ja": "ChatGPTに「PayPayプラグイン」　会話に合わせてクーポンを提案",
+      "summary_ja": "ChatGPTにPayPayプラグインが加わった。\n「渋谷でランチ」のような相談に応じて、周辺で使えるPayPayクーポンが表示される。\nPayPayアカウントと連携していれば、ワンタップで獲得できる。",
+      "consultant_insight": "小売・飲食の顧客には、会話型AI経由の集客という新たな販促チャネルとして提案できる。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/"
+    },
+    {
+      "rank": 6,
+      "title_ja": "AIエージェントの責任と権限設計　金融の現場でも「責任は誰に」が未解決",
+      "summary_ja": "AIエージェントに社内システムやデータへのアクセスを許す際の権限設計と、責任の所在が論点になっている。\n米国では大手銀行が、エージェントに金銭を扱わせる際のリスクを顧客に警告している。\nIDCは、2029年に世界で10億を超えるAIエージェントが稼働すると予測している。",
+      "consultant_insight": "最小権限の原則、責任分界、非人間IDの管理をガバナンス設計の三本柱として提案できる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+ / The Verge AI",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html"
+    },
+    {
+      "rank": 7,
+      "title_ja": "SmartHR「タレントマネジメントAI」提供開始　チャットで人材配置を支援",
+      "summary_ja": "SmartHRは、蓄積した人材情報をもとに人材配置の検討を支援する「タレントマネジメントAI」を提供開始した。\n管理職がチャットで質問すると、AIが適切な候補者を示す。\n従業員ごとの育成プランの素案も回答する。",
+      "consultant_insight": "人事データの整備状況が、AI活用の成否を左右する前提条件になる。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03513/"
+    },
+    {
+      "rank": 8,
+      "title_ja": "三菱UFJ「BizMO」、AIによる経営支援や更新系APIで先行2行を追撃",
+      "summary_ja": "三菱UFJ銀行は法人向けデジタル金融サービス「BizMO」を2027年1月26日に提供開始する。\n3メガバンクのなかでは最後発となる。\nAIによる企業経営支援や、更新系APIの提供といった機能拡充で追い上げる。",
+      "consultant_insight": "金融機関のAI・API戦略は、取引先企業の業務DXの前提条件にもなる。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12238/"
+    },
+    {
+      "rank": 9,
+      "title_ja": "Mistral、中国勢に対抗するオープンウェイト小型モデル2種を公開",
+      "summary_ja": "仏Mistralは、性能と効率で中国勢に匹敵するオープンウェイトの小型モデルを2つ公開した。\n中国のオープンモデルが優勢な市場に対抗する狙いがある。\nオンプレミスや自社運用を検討する企業の選択肢が増える。",
+      "consultant_insight": "機密データを扱う顧客には、非中国系のオープンモデルを比較候補に加えられる。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "rank": 10,
+      "title_ja": "病院内で動かす国産の医療AI、機微データを海外に出さない",
+      "summary_ja": "病歴など機微なデータを扱う業務向けの、バーティカルAIが広がり始めた。\n医療分野では内閣府のSIPにより国産の医療AIモデルの開発が進んでいる。\n院内サーバーで生成AIを動かす事例も出てきた。",
+      "consultant_insight": "個人情報が壁になる業界では、オンプレミスの特化型AIが現実的な選択肢になる。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03855/121500003/"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "Meta「Muse Video 2」「Muse Image 2」公開",
+      "one_liner": "音声付き動画を最大30秒生成、APIは動画が1秒0.08ドル",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/"
+    },
+    {
+      "title_ja": "Metaの Muse の音声モデルを開発者向けに提供",
+      "one_liner": "Museの音声対話を支えるモデルがアプリに組み込める",
+      "category": "ツール",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+    },
+    {
+      "title_ja": "Adobe、生成AI機能を一括オフにする設定を追加",
+      "one_liner": "PhotoshopとLightroomで対応、報道写真家の要望に応えた",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/"
+    },
+    {
+      "title_ja": "Lovable、ネイティブのiOS/Androidアプリ生成に対応",
+      "one_liner": "作成からテスト、ストア申請までを支援",
+      "category": "ツール",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+    },
+    {
+      "title_ja": "GPT-6.3 Astraが監視用途に使われバイラル化",
+      "one_liner": "PIN推測や読唇などの悪用例が話題に",
+      "category": "業界",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+    },
+    {
+      "title_ja": "製造業の組込みソフトがAI攻撃の標的に",
+      "one_liner": "解析や悪用が短時間で可能になり、対策が急務",
+      "category": "実務",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html"
+    },
+    {
+      "title_ja": "ウェザーニューズ、AIで目先の豪雨を予測",
+      "one_liner": "スパコンの物理計算では間に合わない領域に挑む",
+      "category": "実務",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/"
+    },
+    {
+      "title_ja": "「AIの高尾山問題」は日本の試金石",
+      "one_liner": "AIを使いこなす組織能力で後れを取る危険を警告",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00166/121400214/"
+    },
+    {
+      "title_ja": "Meta、非構造化データの匿名化フレームワークを公開",
+      "one_liner": "学習やテストに使うデータの安全な加工手法",
+      "category": "研究",
+      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
+    },
+    {
+      "title_ja": "Pocket、60万台を販売し業務自動化エージェントを準備",
+      "one_liner": "年間経常収益は2億ドルに倍増",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+    },
+    {
+      "title_ja": "Apriel Agent Preview",
+      "one_liner": "企業向けエージェントの効率的なポストトレーニング手法",
+      "category": "研究",
+      "url": "https://arxiv.org/abs/2612.25636"
+    },
+    {
+      "title_ja": "Signalのウィテカー氏、AIが2年内に私的メッセージを終わらせると警告",
+      "one_liner": "OS統合型エージェントがプライバシーを脅かすと指摘",
+      "category": "業界",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+    },
+    {
+      "title_ja": "Google Finance iOSアプリ登場",
+      "one_liner": "リアルタイム市場データとAIによる分析を提供",
+      "category": "ツール",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+    },
+    {
+      "title_ja": "ローカルでDeepSeek-R1をOllamaで動かす手順",
+      "one_liner": "手元のPCにLLM環境を構築する方法を解説",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/063000557/120900007/"
+    },
+    {
+      "title_ja": "AIに推される土台づくり「sameAs」とは",
+      "one_liner": "AIO施策としてWeb上の散在情報を束ねる仕組みを解説",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03849/120400004/"
+    }
+  ],
+  "date": "20261218",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
