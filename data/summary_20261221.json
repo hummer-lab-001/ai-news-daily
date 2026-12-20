@@ -1,0 +1,196 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "Anthropic、次期Claude OpusでLLM事前学習研究を制限へ　社内研究用は対象外",
+      "summary_ja": "Anthropicは次期Claude Opusで、LLMの事前学習に関する研究への支援を制限し、公開モデルによる研究開発能力も抑える方針を発表した。社内研究用モデルは対象外とした。理由は安全確保と開発ペースの抑制だが、業界や米政府側から反競争的で集中化を招くとの批判も出ている。",
+      "consultant_insight": "モデル利用規約や用途制限が変わる前提で、自社のAI研究・開発用途がClaudeの制限対象に当たらないか事前に点検するよう顧客に助言したい。",
+      "importance": 5,
+      "category": "業界",
+      "source_name": "ITmedia AI+ / TechCrunch AI",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/"
+    },
+    {
+      "rank": 2,
+      "title_ja": "Google DeepMindの安全性研究責任者が退社、「AI版チェルノブイリ」を警告",
+      "summary_ja": "AIの内部動作解明チームを率いたニール・ナンダ氏がGoogle DeepMindを退社した。AIの高度化に安全性研究や推論過程の監視が追い付いていないと指摘し、業界全体の開発減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
+      "consultant_insight": "安全性への懸念が内部から出ている点は、顧客のAIガバナンス体制や人間による監視設計を見直す材料になる。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/"
+    },
+    {
+      "rank": 3,
+      "title_ja": "中国「豆包スマホ」、AIのアプリ操作代行を終了　150以上のアプリが拒否",
+      "summary_ja": "バイトダンスは豆包スマホの目玉だったAIによるアプリ操作代行を終了した。150以上のアプリが自動操作を拒否した背景には、広告ビジネスとの衝突があるとみられる。AIエージェントの利便性とアプリ事業者の利益の両立が課題として浮かぶ。",
+      "consultant_insight": "UI操作型エージェントは相手側の拒否に弱く、API連携や正式な許諾を前提に設計すべきだと顧客に伝えたい。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/462/4462556/?rss"
+    },
+    {
+      "rank": 4,
+      "title_ja": "韓国、国産AIを全国民に無料開放「AI for All」　電話やSMSでも利用可",
+      "summary_ja": "韓国政府は国産AIエージェントを無料で使える「AI for All」を開始した。電話、SMS、テレビ、カカオトークから利用でき、アプリ不要でスマホ操作に不慣れな人にも使える。AIの恩恵を広く行き渡らせる取り組みとして注目される。",
+      "consultant_insight": "高齢者や非デジタル層向けに、電話やメッセージなど既存チャネルでAIを提供する発想は、日本の顧客対応にも応用できる。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/462/4462555/?rss"
+    },
+    {
+      "rank": 5,
+      "title_ja": "OpenAI、数学のミレニアム懸賞問題をまた1つ解決と主張",
+      "summary_ja": "OpenAIは、世界最高峰の数学者でも解けなかった未解決問題を、ミレニアム懸賞問題の1つとして新たに解決したと主張した。AIの推論能力が高度な研究領域へ及んでいることを示す発表だが、検証はこれからである。",
+      "consultant_insight": "推論力の向上は専門業務への適用余地を広げる。ただし検証前の主張として、冷静に評価する姿勢を顧客に促したい。",
+      "importance": 3,
+      "category": "研究",
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
+    {
+      "rank": 6,
+      "title_ja": "FAA内部告発者「AI導入で管制官が混乱」　SMARTシステムの拙速な統合を批判",
+      "summary_ja": "米連邦航空局の管制官が、AIツール「SMART」の拙速な統合により同僚が混乱し不満を抱えていると告発した。安全が重視される現場では、現場の理解や教育を欠いたAI導入が問題を生むことを示す事例である。",
+      "consultant_insight": "重要インフラや現場業務では、導入前の教育、段階的展開、現場の合意形成が成否を分けると提案できる。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    },
+    {
+      "rank": 7,
+      "title_ja": "イクシス、スマホで使うAIコンクリート点検システム「GENBA-Doctor」提供開始",
+      "summary_ja": "イクシスは、スマートフォンを活用した小規模コンクリート点検向けAIシステム「GENBA-Doctor」の提供を始めた。現場特化型AIの一例で、建設・インフラ点検の省力化に役立つ。",
+      "consultant_insight": "建設・インフラ業の顧客には、専用機器不要のスマホ型AI点検が低コストな導入入口になる。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/ncr/18/00008/121000597/"
+    },
+    {
+      "rank": 8,
+      "title_ja": "コレカ、LINE常駐AIコンシェルジュ「コレボ」を工事会社向けクラウドに追加",
+      "summary_ja": "コレカは、工事会社向け経営管理クラウド「CORECA」に、LINEグループに常駐するAIコンシェルジュ「コレボ」を追加した。普段使うチャットに業務AIを組み込む形で、現場に定着しやすい。",
+      "consultant_insight": "新ツールを覚えさせるより、LINEなど既存の連絡手段にAIを置くほうが現場定着は進みやすい。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/ncr/18/00008/121000600/"
+    },
+    {
+      "rank": 9,
+      "title_ja": "Sanavia、AI活用や社内システムを最短1か月で形にする「エンスポット」開始",
+      "summary_ja": "Sanaviaは、エンジニアをスポットで依頼できるサービス「エンスポット」を開始した。社内システム開発やAI活用を最短1か月で形にする。内製化が難しい中小企業のPoC支援に使える。",
+      "consultant_insight": "人材不足の中小企業には、短期のスポット支援でPoCを素早く回す選択肢として紹介できる。",
+      "importance": 2,
+      "category": "実務",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/462/4462597/?rss"
+    },
+    {
+      "rank": 10,
+      "title_ja": "Morgen MCP、ClaudeやChatGPTへの依頼で1日の予定を計画",
+      "summary_ja": "Morgen MCPは、ClaudeやChatGPTに頼むだけで1日の予定を立てられるMCPサーバーである。チャットAIが外部のカレンダー系ツールと連携する流れを示す例で、業務の秘書的な利用に向く。",
+      "consultant_insight": "MCP対応ツールは、チャットAIを業務アプリの操作窓口にする具体例として顧客デモに使える。",
+      "importance": 2,
+      "category": "ツール",
+      "source_name": "Product Hunt AI",
+      "url": "https://www.producthunt.com/products/morgen"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "Timothée Chalamet、SNLの締めでAIガードレールを訴え",
+      "one_liner": "人気俳優がSNLでAI業界に規制を求める",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    },
+    {
+      "title_ja": "a16zのCasado氏、Westworld風の常設世界を構築",
+      "one_liner": "自宅をGrokbotに開放し、持続する仮想世界を開発",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+    },
+    {
+      "title_ja": "Suno、プロンプト不要の新機能「Spin」",
+      "one_liner": "曲を聴きながら選ぶだけで次の曲に反映",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/462/4462552/?rss"
+    },
+    {
+      "title_ja": "Fish Audio Realtime1-Mini公開",
+      "one_liner": "遅延77msのオープンウェイト全二重音声エージェント",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/fish-speech"
+    },
+    {
+      "title_ja": "ElevenLabs Voice Changer v2",
+      "one_liner": "感情とタイミングを保ったまま声を変換",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/elevenlabs"
+    },
+    {
+      "title_ja": "Hue",
+      "one_liner": "GmailやSlackの模擬環境でAIエージェントを試験",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/hue-5"
+    },
+    {
+      "title_ja": "ZizkaDB",
+      "one_liner": "AIエージェント向けオープンソースのコンプライアンスDB",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/zizka-ai"
+    },
+    {
+      "title_ja": "Tarry",
+      "one_liner": "自分のPC上でAIを動かすパーソナルアシスタント",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/tarry"
+    },
+    {
+      "title_ja": "Perch / Helmo",
+      "one_liner": "MacのノッチでコーディングAIエージェントを管理",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/perch-15"
+    },
+    {
+      "title_ja": "AIOTION WSS、国内提供開始",
+      "one_liner": "サブゲートが韓国製のワイヤロープ安全診断AIを提供",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/ncr/18/00008/121000598/"
+    },
+    {
+      "title_ja": "建設設計でのAIエージェント活用、読者投稿",
+      "one_liner": "小規模建設コンサルが数量計算や報告書に活用",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/ncr/18/00009/121000324/"
+    },
+    {
+      "title_ja": "Aureum",
+      "one_liner": "衛星と対話して地球上の動きを追跡するサービス",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/aureum-3"
+    },
+    {
+      "title_ja": "多ターン安全性のための敵対的セルフプレイ",
+      "one_liner": "長い対話での安全性を高める学習手法の研究",
+      "category": "研究",
+      "url": "https://arxiv.org/abs/2612.23707"
+    },
+    {
+      "title_ja": "Surround:疎な視点から360°動画を生成",
+      "one_liner": "カメラ制御可能な360度動画生成の研究",
+      "category": "研究",
+      "url": "https://arxiv.org/abs/2612.22924"
+    }
+  ],
+  "date": "20261221",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+    "Hacker News (AI): "
+  ]
+}
