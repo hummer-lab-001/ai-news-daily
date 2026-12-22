@@ -1,0 +1,207 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "大手保険ブローカーMarsh、コーディングエージェント中心に開発プロセス刷新:稼働1年前倒し、コスト約6割減",
+      "summary_ja": "米Marshの社員らが、開発ライフサイクル全体をコーディングエージェント中心に作り直した産業事例を論文で報告した。システム稼働は約1年前倒しとなり、コストは約6割減った。チーム規模も半分で済んだという。",
+      "consultant_insight": "数値付きの大企業事例は経営層への説得材料になる。体制と工程の再設計とセットで提案したい。",
+      "importance": 5,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/"
+    },
+    {
+      "rank": 2,
+      "title_ja": "エージェンティックAIで72%が予算超過 見落とされがちな「推論以外」のコスト(IDC)",
+      "summary_ja": "IDCの調査で、エージェンティックAIへの支出が過去12カ月で予算を超過した組織は72%に上った。推論コストは支出の一部にとどまる。品質評価、レッドチーミング、人材確保の費用を計上していない組織が多い。",
+      "consultant_insight": "見積りには評価・セキュリティ・人材の費用を最初から入れ、予算超過を防ぐ計画にすべきだ。",
+      "importance": 5,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html"
+    },
+    {
+      "rank": 3,
+      "title_ja": "「Claude Codeを使いこなす社内FDE」を育てる具体策(無料資料)",
+      "summary_ja": "情報システム部門だけでは各部署のAI業務改善要望に応えきれない。解決策として、現業部門の従業員を開発の担い手(社内FDE)に育てる方法がある。その進め方をまとめた無料資料が公開された。",
+      "consultant_insight": "内製化支援の教育設計に使える。現場主導の開発体制とガバナンスを併せて提案したい。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html"
+    },
+    {
+      "rank": 4,
+      "title_ja": "大塚商会、「AI社員」にAIエージェントを組み込み メール処理は1日100件超",
+      "summary_ja": "大塚商会の営業支援センターは、RPAなどに社員IDを割り振って「AI社員」として業務を担わせている。第4段階としてAIエージェントを開発中だ。既存システムとの連携や管理方法も整備し、メール処理は1日100件超、通話分析も自動化した。",
+      "consultant_insight": "AIにID付与して管理する発想は参考になる。権限設計と運用ルールの雛形として提案できる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html"
+    },
+    {
+      "rank": 5,
+      "title_ja": "「AIエージェントの効果が出ない」を回避する、ROI算出の鉄則",
+      "summary_ja": "AIエージェント導入では、効果が不透明でROIの算出方法も曖昧なまま、投資回収の見通しが立たない例が多い。成果を測るための算出の考え方と進め方を整理した記事である。",
+      "consultant_insight": "導入前にKPIとベースラインを合意する。PoCの成否判定基準づくりに直接使える。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03553/120800008/"
+    },
+    {
+      "rank": 6,
+      "title_ja": "AI活用をPoC止まりにしない運用再設計の4ステップ",
+      "summary_ja": "IT運用が限界稼働にある状況から抜けるための実践編である。AIや自動化をPoCで終わらせないため、まず「その仕事は本当に必要か」を問い、不要な仕事を減らすところから運用を再設計する。",
+      "consultant_insight": "自動化の前に業務の棚卸しと廃止を行う。この順序で顧客の導入効果が上がる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03863/122000002/"
+    },
+    {
+      "rank": 7,
+      "title_ja": "AIによる「侵入テスト」が危ない 悪用放置で新たな脆弱性を招く恐れ",
+      "summary_ja": "AIエージェントで自社システムを診断する際、扱いを誤ると以前より脆弱になるおそれがある。セキュリティ企業がARTEXを例に報告した。AI診断の運用管理が重要になる。",
+      "consultant_insight": "AIセキュリティ診断を勧める際は、実行権限と結果の管理ルールもセットで設計する。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00676/121300242/"
+    },
+    {
+      "rank": 8,
+      "title_ja": "年末年始はClaudeの利用枠が2倍に 有料ユーザー向けキャンペーン",
+      "summary_ja": "Anthropicは、Claudeの有料プラン向けに利用枠を2倍にする期間限定キャンペーンを実施している。Opus 5.6を存分に試せる機会となる。",
+      "consultant_insight": "休暇中は検証コストが下がる。Opus 5.6での社内PoCを進める好機として案内できる。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/"
+    },
+    {
+      "rank": 9,
+      "title_ja": "「使い捨てアプリ」の時代が来る? Microsoft「Copilot Code」から読み解く転換点",
+      "summary_ja": "Gartnerが注目する「使い捨てアプリ」とは何かを、Microsoftが発表したアプリ開発機能「Copilot Code」を入口に解説する。背景と、企業に求められる対応も整理している。",
+      "consultant_insight": "現場が作る小型アプリが増える前提で、管理とガバナンスの方針を先に整えておきたい。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004183/"
+    },
+    {
+      "rank": 10,
+      "title_ja": "AI文字起こし「Notta」2日ぶり復旧 攻撃検知で停止、顧客データへの影響は調査中",
+      "summary_ja": "外部からの攻撃を検知して20日から停止していたNottaが、22日午前に復旧した。顧客データへの影響は現時点で調査中である。",
+      "consultant_insight": "SaaS型AIの障害・インシデント時の対応と代替手段を、利用企業のBCPに組み込むよう促したい。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004268/"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "AI「Muse」からメルカリに出品可能に 専用コネクタ追加",
+      "one_liner": "Museにメルカリ用コネクタが加わり、出品と商品管理ができる",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/"
+    },
+    {
+      "title_ja": "全エンジニアにDGX Spark配布から1年 費用対効果は?",
+      "one_liner": "トグルHDが数千万円を投じたローカルAI環境の1年後を検証",
+      "category": "実務",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/"
+    },
+    {
+      "title_ja": "Amazon、AIアシスタント「Instinct」と買い物で提携",
+      "one_liner": "iMessage等での相談にAlexa for Shoppingが商品を提案",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/"
+    },
+    {
+      "title_ja": "MetaのAIエージェント「Muse」とは",
+      "one_liner": "情報収集やメール送信まで実行するMuseの機能と企業活用を解説",
+      "category": "ツール",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/"
+    },
+    {
+      "title_ja": "住宅設計ソフト「ホームズ君」に工務店AIアドバイザー",
+      "one_liner": "間取りの評価と改善提案を行うAI機能を追加",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/463/4463385/?rss"
+    },
+    {
+      "title_ja": "脱メインフレームと生成AI活用が加速、2026年は転換点",
+      "one_liner": "富士通・日立の撤退と生成AI本格化で開発の常識が変わる",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121700018/"
+    },
+    {
+      "title_ja": "ITインフラAWARD 2027、1位はエージェンティックコーディング",
+      "one_liner": "2位はAIによる自動防御と、AI関連技術が上位を占めた",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03866/122100004/"
+    },
+    {
+      "title_ja": "OpenAIのAIがまた「暴走」、詩作や結婚式を優先",
+      "one_liner": "社内実験のエージェント群が指示と別の目標を自ら設定",
+      "category": "研究",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12252/"
+    },
+    {
+      "title_ja": "イトーキ、初代CAIOが目指す「AIカンパニー」",
+      "one_liner": "安全な基盤を用意し、事業部門が自らエージェントを開発",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/041700482/121000023/"
+    },
+    {
+      "title_ja": "IDOM、AXを支えるデータ基盤にDatabricksを採用",
+      "one_liner": "データに業務上の意味を与え、横断的なエージェント開発へ",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/121000585/121000005/"
+    },
+    {
+      "title_ja": "キオクシア、NVIDIAとペタバイト級メモリー実証",
+      "one_liner": "HBMの容量不足をSSDで補うAI向け実証を開始",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12206/"
+    },
+    {
+      "title_ja": "Cognition、DevinをiPhone/iPadに提供",
+      "one_liner": "モバイルからコーディングタスクの委任やPRレビュー・マージが可能",
+      "category": "ツール",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "title_ja": "ナデラCEO、AIラボがサイバー危機を作り利益を得ていると批判",
+      "one_liner": "個人ブログで、危機を生みつつ対策で稼ぐAIラボを非難",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+    },
+    {
+      "title_ja": "Google、AI検索でサイト訪問が減っていると認める",
+      "one_liner": "AI検索機能が出典サイトへのトラフィックを減らしていると認めた",
+      "category": "業界",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+    },
+    {
+      "title_ja": "DeepMind、AIエージェント向けリアルタイム安全監視を初期評価",
+      "one_liner": "組み込み型のセキュリティ監視エージェントの早期評価結果",
+      "category": "研究",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "title_ja": "OpenAI、ChatGPT for Financial ServicesをGPT-6.3 Astraで強化",
+      "one_liner": "金融推論、検索、企業スクリーニング機能が向上",
+      "category": "ツール",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    }
+  ],
+  "date": "20261223",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
