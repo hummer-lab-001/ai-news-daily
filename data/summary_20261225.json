@@ -1,0 +1,207 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "Claude Code開発者が明かす「今の使い方」12選、1年前から大きく変化",
+      "summary_ja": "Claude Codeの開発担当ボリス・チェルニー氏が、自身の使い方12個をXで公開した。1年前とは使い方が大きく変わったと語っている。\n開発の最前線にいる本人のワークフローで、エージェント型コーディングの実践的な運用ヒントとして参考になる。\n社内展開時のベストプラクティス整備や研修内容の更新に使える一次情報である。",
+      "consultant_insight": "顧客の開発チーム向けClaude Code導入研修に、開発者本人の運用例を取り込める。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/"
+    },
+    {
+      "rank": 2,
+      "title_ja": "Things、ChatGPTとClaudeに対応 AIアシスタントからタスク管理が可能に",
+      "summary_ja": "人気タスク管理アプリ「Things」が、ChatGPTとClaudeの両方から操作できるようになった。\nAIアシスタントに頼むだけでToDoの作成、プロジェクト整理、スケジュール管理ができる。\nClaudeを含む外部AIからの連携が個人の生産性ツールにも広がっている。",
+      "consultant_insight": "個人タスク管理もAI連携が前提になりつつあり、社内ツール選定の評価軸にできる。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
+    {
+      "rank": 3,
+      "title_ja": "Statefold:Claude CodeやCodexを自分のプランのままクラウドで実行",
+      "summary_ja": "Product Huntに登場したStatefoldは、Claude CodeやCodexなどのコーディングエージェントを、既存の契約プランのままクラウド上で動かせるサービスである。\nローカル環境に縛られず並列で長時間タスクを回せる。\nコーディングエージェントのクラウド実行基盤が競合しつつある流れを示す。",
+      "consultant_insight": "エージェント実行環境の選択肢として、費用と統制の観点から比較検討を提案できる。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "Product Hunt AI",
+      "url": "https://www.producthunt.com/products/statefold-2"
+    },
+    {
+      "rank": 4,
+      "title_ja": "KDDIアイレット、新卒向けAI研修資料を公開「質問するだけのエンジニアに価値はない」",
+      "summary_ja": "KDDIグループのKDDIアイレットが、2026年4月実施の新卒向けAI研修資料を公式ブログで公開した。\n単にAIへ質問するだけでは価値が出ないという考え方が軸になっている。\n大手企業の実際の研修設計を参照できる貴重な公開事例である。",
+      "consultant_insight": "顧客の人材育成・AI研修のカリキュラム設計の叩き台として流用できる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/"
+    },
+    {
+      "rank": 5,
+      "title_ja": "矢崎総業に聞く、AI人材の確保とAIソリューション外販の考え方",
+      "summary_ja": "AI活用が成果に結びつかない理由として挙がるAI人材不足に対し、AIソリューションを外販する矢崎総業の丹下氏がその確保方法を語った。\n外販事業化まで進めた企業の人材戦略として具体的である。\n内製と外部活用のバランス設計の参考になる。",
+      "consultant_insight": "人材不足を訴える顧客に、育成・採用・外部活用の組み合わせ方を示せる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html"
+    },
+    {
+      "rank": 6,
+      "title_ja": "AIエージェント導入プロジェクトにIT部門を巻き込むべき理由",
+      "summary_ja": "AIエージェント導入は現場の思いつきで始まり、後から関係者を巻き込む例が多い。\n自然言語で扱えるため、知識のない現場担当者でも短期間でプロトタイプを作れてしまう背景がある。\nそのためガバナンスや運用面でIT部門の関与が欠かせないと解説する。",
+      "consultant_insight": "現場発PoCの野良エージェント化を防ぐ体制設計を、導入初期に提案できる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03553/120800010/"
+    },
+    {
+      "rank": 7,
+      "title_ja": "フィジカルAIが「どうせPoC止まり」と言われる理由と、導入を進める方法",
+      "summary_ja": "フィジカルAI導入では「PoCだけでは」「人件費の方が安い」といった疑問が出る。\nエヌビディア、日立製作所、日立ヴァンタラの担当者が、何から始め効果をどう示すかを議論した。\n成否はロボット単体ではなく周辺要素で決まるという指摘がある。",
+      "consultant_insight": "製造・物流顧客に、ROIの示し方とPoC脱出の条件整理を提案できる。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news011.html"
+    },
+    {
+      "rank": 8,
+      "title_ja": "NVIDIA、半導体設計検証を「5週間から1日未満」に短縮する自律型AI基盤",
+      "summary_ja": "NVIDIAが半導体設計にAIエージェントを活用し、GPU向けライブラリー群から必要なツールをエージェントが呼び出して実行する環境を整えた。\n設計検証が5週間から1日未満になるとしている。\n専門性の高い工程でのエージェント活用の具体例である。",
+      "consultant_insight": "専門ツール連携型エージェントの効果事例として、製造業顧客への説明に使える。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03836/121500009/"
+    },
+    {
+      "rank": 9,
+      "title_ja": "富士通、LLM変換技術「PHOTON」でサーバー構築時のGPUを10分の1に",
+      "summary_ja": "富士通が新しいAIアーキテクチャーおよびモデル変換技術「Fujitsu Kozuchi PHOTON」を発表した。\nLLMを変換することでサーバー構築時のGPU必要量を10分の1に抑えられるという。\nGPU調達難とコスト高への現実的な対応策となる。",
+      "consultant_insight": "オンプレ・自社LLM運用を検討する顧客のコスト試算に影響する動向として注視したい。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/121401545/"
+    },
+    {
+      "rank": 10,
+      "title_ja": "サム・アルトマン氏、AIの能力上限を設ける連邦機関の新設を提案",
+      "summary_ja": "OpenAIのアルトマンCEOが、最先端AIを監督する米連邦機関の新設をXで提案した。\n能力上限の設定、safety caseの提出義務、検査権限を持たせ、国際標準の策定も主導させたいとする。\n米国のAI規制の方向性を左右しうる動きである。",
+      "consultant_insight": "グローバル展開する顧客に、規制動向のウォッチ体制整備を促す材料になる。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "ルネサスとアトム、ヒューマノイド向け半導体を共同開発へ",
+      "one_liner": "基本合意を締結、半導体工場での活用も視野",
+      "category": "業界",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html"
+    },
+    {
+      "title_ja": "住友ゴム、米AI新興を買収しタイヤから車両全体の故障予知へ",
+      "one_liner": "製造業のAI系M&Aと事業拡張の事例",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/"
+    },
+    {
+      "title_ja": "手術ロボット市場に見るフィジカルAIのベンダーロックイン",
+      "one_liner": "売り切りからデータ・ソフト提供型への転換",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html"
+    },
+    {
+      "title_ja": "細田守監督「なぜAIの企画は面白くないのか」",
+      "one_liner": "自分の動機と結びつかないため空回りすると指摘",
+      "category": "実務",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html"
+    },
+    {
+      "title_ja": "Laboro.AIで進む、AI時代に人間同士が直接話す回帰",
+      "one_liner": "AIが資料や根回しを担い会話の価値が高まる",
+      "category": "実務",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html"
+    },
+    {
+      "title_ja": "清水建設の巡回ロボ「Robo Buddy Crew」",
+      "one_liner": "四足歩行AIロボが現場監督の巡回業務を代行",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00154/03013/"
+    },
+    {
+      "title_ja": "光電融合でAIデータセンターの電力削減へ",
+      "one_liner": "日本の部素材企業に商機、業界地図を整理",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03852/121600004/"
+    },
+    {
+      "title_ja": "情報処理技術者試験が2027年度に改定",
+      "one_liner": "AI時代のデジタルスキルは多能工へ",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121100008/"
+    },
+    {
+      "title_ja": "Weight-Space Programming、数学正答率が6倍に",
+      "one_liner": "AIの重みを直接編集する新手法が注目",
+      "category": "研究",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12249/"
+    },
+    {
+      "title_ja": "フロンティアラボ所属でないと最先端研究が難しいとの懸念",
+      "one_liner": "AnthropicやOpenAIへの研究資源集中を科学者が危惧",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00692/122400206/"
+    },
+    {
+      "title_ja": "NXP CEO「人型ロボ向け半導体は車載超え」",
+      "one_liner": "フィジカルAI向けプロセッサーに期待",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00134/122300471/"
+    },
+    {
+      "title_ja": "Perplexity Search API",
+      "one_liner": "100B超の文書基盤でAIエージェント向けに高速Web検索",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/perplexity-ai"
+    },
+    {
+      "title_ja": "Devin、iPhone/iPad版を提供",
+      "one_liner": "スマホからコーディングエージェントを開始・操作・マージ",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/devin-by-cognition"
+    },
+    {
+      "title_ja": "ChatGPT Dot for Meetings",
+      "one_liner": "次のアクションまで実行する会議アシスタント",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/openai"
+    },
+    {
+      "title_ja": "Meta社員、AI回答が出版社のトラフィックを奪うと認識",
+      "one_liner": "著作権訴訟の非公開資料で判明",
+      "category": "業界",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    },
+    {
+      "title_ja": "OpenAI、実験モデルEIM-1のテストをより制限的な条件で再開",
+      "one_liner": "セキュリティ事案で一時停止していた",
+      "category": "業界",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+    }
+  ],
+  "date": "20261225",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
