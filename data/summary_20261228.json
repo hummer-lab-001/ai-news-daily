@@ -1,130 +1,180 @@
 {
   "must_read": [
     {
-      "rank": 1,
-      "title_ja": "履歴書100通に1通「AIだけが読める文字」 20万件調査で判明した就活ハックの手口",
-      "summary_ja": "米UNCチャペルヒル校、デューク大、UCバークレーらの研究者がUSENIX Security 2026で、実世界のプロンプトインジェクション攻撃を計測した論文を発表した。\n履歴書約20万件を調べたところ、約100通に1通で、人間には見えずAIだけが読み取れる文字が埋め込まれていた。\nAIによる書類選考を悪用し、評価を不正に引き上げる手口が広がっていることを示す実証データである。",
-      "consultant_insight": "採用や審査などAI一次スクリーニングを導入済みの顧客には、不可視テキスト除去と人の最終確認を必須の対策として提案できる。",
+      "title_ja": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新",
+      "summary_ja": "Claude Enterpriseのモデル設定が1月5日に自動変更される。あわせてChatGPTの会議文字起こし機能や、Microsoft Copilotへの新モデル追加など、12月18〜24日の更新を重要度順に整理している。年末年始の情シスにとって確認事項が多い内容である。",
+      "consultant_insight": "顧客のClaude Enterprise管理者に、1月5日前に設定と業務影響を確認するよう促す。",
       "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/"
+    },
+    {
+      "title_ja": "AI主要3社の2026年モデル発表を総括:Mythos、Fable提供停止、Gemini巻き返し",
+      "summary_ja": "OpenAI、Anthropic、Googleは2026年に主要モデルを計40回発表した。Mythos発表、Fable 5の提供停止、開発減速を巡る騒動、Geminiの巻き返しなどを振り返り、2027年を展望する。モデル選定の判断材料になる。",
+      "consultant_insight": "モデルの提供停止リスクを踏まえ、特定モデルへの依存を避ける設計を顧客に提案する。",
+      "importance": 5,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/"
+    },
+    {
+      "title_ja": "九州電力、1.6万人のM365管理を自動化し管理工数75%削減",
+      "summary_ja": "九州電力は約1万6000人が使うMicrosoft 365で、申請や台帳管理の負荷に悩んでいた。管理を自動化した結果、利用申請への対応にかかる管理者の作業時間は月80時間から20時間に減った。Excel台帳と手作業からの脱却事例である。",
+      "consultant_insight": "AI導入の前段として、ガバナンス業務を自動化する効果を数値で示せる事例だ。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html"
+    },
+    {
+      "title_ja": "キリンビール、商談中にAIが答える購買分析へ転換",
+      "summary_ja": "キリンビールは、専門担当者へのSQL分析依頼に頼っていた営業現場を変えた。AIによる即時分析で、商談中にデータを提案へ生かせるようにした。データ活用が提案の現場で使われるようになった事例である。",
+      "consultant_insight": "分析を依頼する運用から現場で直接問い合わせる運用へ変える、BI×AIの典型事例として使える。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/"
+    },
+    {
+      "title_ja": "電算、ふるさと納税「あとふる」でMCP対応 外部AIから機能を呼び出し可能に",
+      "summary_ja": "後納型ふるさと納税サービス「あとふる」を手掛ける電算がMCPに対応した。外部のAIアシスタントから機能を呼び出せる。ユーザーがサイトを訪れずAI経由で利用する「サイト離れ」への備えという位置づけである。",
+      "consultant_insight": "自社サービスのMCP対応は、AIエージェント経由の新しい集客チャネル対策として提案できる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/"
+    },
+    {
+      "title_ja": "電通、2万2600人の問い合わせ先をTeamsに集約",
+      "summary_ja": "電通グループは約2万2600人の社内問い合わせ先をMicrosoft Teamsに集約した。単なる窓口一元化とは異なる運用を取り入れている。部門ごとに分かれた窓口を探す手間を減らす取り組みである。",
+      "consultant_insight": "社内ヘルプデスクAI導入の前提となる窓口設計の参考事例になる。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004435/"
+    },
+    {
+      "title_ja": "日立がSakana AIと提携 フィジカルAIの停止リスクに備える",
+      "summary_ja": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃は設備停止につながる恐れがある。日立製作所はSakana AIとの提携で重要インフラを守る戦略を進める。フィジカルAI時代のセキュリティの考え方を示している。",
+      "consultant_insight": "製造・インフラ顧客には、AI活用と並行して停止リスク対策の検討を促す材料になる。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html"
+    },
+    {
+      "title_ja": "Google、Geminiの暗号解読への悪用を禁止 最新モデルに専用安全対策",
+      "summary_ja": "Google DeepMindは、広く使われている暗号技術の安全性を下げる目的でのGemini利用を明示的に禁止した。最新モデルには専用の安全対策を導入済みだ。耐量子暗号への移行や学習などの正当な利用は維持する。",
+      "consultant_insight": "利用規約の変化として押さえ、セキュリティ部門の顧客にはPQC対応の話題につなげる。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/"
+    },
+    {
+      "title_ja": "履歴書100通に1通「AIだけが読める文字」 プロンプトインジェクション実態調査",
+      "summary_ja": "米大学の研究者らが20万件の履歴書を調べ、100通に1通でAIだけが読める隠し文字が見つかったと報告した。USENIX Security 2026で発表された論文で、就活ハックの実態を示している。採用AIの信頼性に関わる。",
+      "consultant_insight": "AI採用審査を導入する顧客には、入力文書へのインジェクション対策を必須要件として伝える。",
+      "importance": 3,
       "category": "研究",
       "source_name": "ITmedia AI+",
       "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/"
     },
     {
-      "rank": 2,
-      "title_ja": "電通、社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提で再構築",
-      "summary_ja": "電通はITサービスデスクだけで月約3000件の問い合わせを抱え、既存ツールのライセンス費用と有人対応の人件費が増大していた。\nIT、経理、法務、総務の相談をMicrosoft Teamsで受け付け、AIが一次対応する体制に一本化した。\n約2.2万人規模で窓口をAI前提に再設計した事例である。",
-      "consultant_insight": "部門横断のAI問い合わせ窓口は、既存チャットツールに載せる設計が定着しやすい。費用と人件費の削減根拠として顧客に示せる。",
-      "importance": 5,
-      "category": "実務",
-      "source_name": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html"
-    },
-    {
-      "rank": 3,
-      "title_ja": "国の補助金3つの採択15,934件を調査 AIの語を含む事業計画は7.6%、用途は事務・管理が最多",
-      "summary_ja": "国の補助金3制度の採択15,934件を調査したところ、事業計画名にAIの語があるのは1,213件（7.6%）だった。\nAIの使い道は事務・管理が最も多い。\n東京都は24.5%で、東京都以外の4.9倍と地域差が大きい。",
-      "consultant_insight": "地方企業はAI補助金活用の余地が大きい。事務・管理領域を軸にした申請支援を提案できる。",
-      "importance": 4,
-      "category": "業界",
-      "source_name": "ASCII.jp AI",
-      "url": "https://ascii.jp/elem/000/004/464/4464696/?rss"
-    },
-    {
-      "rank": 4,
-      "title_ja": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
-      "summary_ja": "世界で約11万人を抱える富士通の時田隆仁社長が、フィジカルAIの最前線に立つ同社の戦略を語った。\nNVIDIAと組み、ロボットや機器を動かす“脳”の開発に取り組む。\n変革の道のりは「まだ5合目」とし、AI時代の日本の勝ち方と次の成長戦略を示した。",
-      "consultant_insight": "製造・物流など現場を持つ顧客には、フィジカルAIの中期ロードマップ策定を提案する材料になる。",
-      "importance": 4,
+      "title_ja": "AMD元幹部の新興AI企業CEO「日本にはAIのヒーローが必要」 ソブリンAIに挑む",
+      "summary_ja": "AMD元幹部が立ち上げたAI新興企業が、日本が主権を持つソブリンAIに挑んでいる。創業者のデビット・ベネットCEOは日本にAIのヒーローが必要だと語る。同社の戦略を取材した記事である。",
+      "consultant_insight": "公共・金融顧客のデータ主権要件に応える選択肢の一つとして把握しておく。",
+      "importance": 3,
       "category": "業界",
       "source_name": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html"
-    },
-    {
-      "rank": 5,
-      "title_ja": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
-      "summary_ja": "NVIDIAのジェンスン・フアンCEOも「稀有な存在」と認めた、日立独自の強みを阿部淳副社長が語った。\nIT、OT、プロダクトを併せ持つ点が差別化要因になる。\n約20兆円市場を見据え、現場の暗黙知を継承する変革を描く。",
-      "consultant_insight": "熟練技能の継承課題を抱える顧客に、現場データ化とフィジカルAIを組み合わせた構想を提案できる。",
-      "importance": 4,
-      "category": "業界",
-      "source_name": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html"
-    },
-    {
-      "rank": 6,
-      "title_ja": "アジア太平洋、2026年末にサイバー警戒高まる AI支援の攻撃が中国決済分野を直撃",
-      "summary_ja": "アジアは2026年末、高いサイバー警戒状態にある。\nAIが関与した疑いのある攻撃が中国の決済分野を襲った。\nさらに相次ぐ情報漏えいで、数百万人規模に影響が出ている。",
-      "consultant_insight": "AI悪用攻撃を前提に、顧客のインシデント対応と情報漏えい対策の見直しを促す根拠になる。",
-      "importance": 4,
-      "category": "業界",
-      "source_name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
-    },
-    {
-      "rank": 7,
-      "title_ja": "北朝鮮の暗号資産ハッキングはAIとソーシャルエンジニアリングで強化されていると報道",
-      "summary_ja": "秋にBinanceが数日間出金を停止する原因となった63億ドル規模のハッキングの前から、北朝鮮のハッカーが侵入していたと報じられた。\nAIとソーシャルエンジニアリングを組み合わせた手口が使われているという。\n攻撃の高度化と、人を狙う攻撃の深刻さを示す。",
-      "consultant_insight": "技術対策に加え、従業員向けのなりすまし対策訓練を顧客のAIセキュリティ施策に組み込むよう勧められる。",
-      "importance": 3,
-      "category": "業界",
-      "source_name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
-    },
-    {
-      "rank": 8,
-      "title_ja": "GoogleDeepMind、Gemini向けに暗号解読への専用セーフガードを導入",
-      "summary_ja": "Google DeepMindが、Geminiに対する暗号解読(cryptanalysis)悪用を防ぐ専用の安全対策を公表した。\n高度化するモデルの能力が悪用されるリスクへの対応である。\n詳細は公式ブログで確認できる。",
-      "consultant_insight": "ベンダー選定では、モデル提供側の悪用対策の厚さをガバナンス評価項目に加えるとよい。",
-      "importance": 3,
-      "category": "ツール",
-      "source_name": "Google DeepMind",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-    },
-    {
-      "rank": 9,
-      "title_ja": "Canva Dream Lab 登場 画像・動画・音声に対応するAIスタジオを刷新",
-      "summary_ja": "Canvaが画像、動画、音声を扱うAIスタジオを作り直し、Dream Labとして公開した。\nProduct Huntで紹介されている。\n制作ツール内でマルチモーダル生成を完結できる方向性を示す。",
-      "consultant_insight": "マーケ・広報部門の内製クリエイティブ支援として、導入候補に挙げやすい。",
-      "importance": 3,
-      "category": "ツール",
-      "source_name": "Product Hunt AI",
-      "url": "https://www.producthunt.com/products/canva"
-    },
-    {
-      "rank": 10,
-      "title_ja": "ElevenLabs Voice Design v4 テキスト説明からリアルな音声を生成",
-      "summary_ja": "ElevenLabsが、簡単なテキスト説明から現実的なAI音声を作れるVoice Design v4を公開した。\n声の設計を言葉で指定できる。\nナレーションや音声応対などへの応用が見込まれる。",
-      "consultant_insight": "コールセンターや研修動画の音声コンテンツ内製化を検討する顧客に紹介できる。",
-      "importance": 3,
-      "category": "ツール",
-      "source_name": "Product Hunt AI",
-      "url": "https://www.producthunt.com/products/elevenlabs"
+      "url": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html"
     }
   ],
   "digest": [
     {
-      "title_ja": "T3 Code v0.1.18",
-      "one_liner": "複数のコーディングエージェントを1つのOSSアプリで実行",
+      "title_ja": "「SIerは衰退する」「富士通でCopilot利用率9割超」 2026年AI記事ランキング",
+      "one_liner": "AIがエンジニアの仕事とキャリアに与える影響の注目記事10本",
+      "category": "業界",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html"
+    },
+    {
+      "title_ja": "年末年始に学ぶAI無料資料・教材まとめ2026年版",
+      "one_liner": "企業・団体が公開した無料のAI資料や動画12点",
+      "category": "実務",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/"
+    },
+    {
+      "title_ja": "九州電力、M365の管理疲れに対処し管理工数75%減",
+      "one_liner": "TeamsやSharePointの申請・承認・権限管理を効率化",
+      "category": "実務",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004431/"
+    },
+    {
+      "title_ja": "Google DeepMind、Geminiの暗号解読対策を公式解説",
+      "one_liner": "専用の安全対策に関する公式ブログ",
       "category": "ツール",
-      "url": "https://www.producthunt.com/products/t3-code"
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "title_ja": "2026年のIT論争を振り返る",
+      "one_liner": "情シスやエンジニアを騒がせた人気記事10本",
+      "category": "業界",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004357/"
+    },
+    {
+      "title_ja": "Claude Opus 5.6で2Dイラストから3Dキャラを制作",
+      "one_liner": "3Dアニメ制作の変化を探る体験記事",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/464/4464708/?rss"
+    },
+    {
+      "title_ja": "アジア太平洋、2026年末はサイバー警戒が高まる",
+      "one_liner": "中国の決済分野でAI支援が疑われる攻撃が発生",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+      "title_ja": "トランプ氏、半導体輸出規制法案に警告",
+      "one_liner": "成立すれば台湾攻撃が不可避になると共和党に警告",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+      "title_ja": "Google Flow Agent",
+      "one_liner": "1回のチャットで音声・音楽付きの60秒動画を作成",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/google-flow"
+    },
+    {
+      "title_ja": "Canva Dream Lab",
+      "one_liner": "画像・動画・音声に対応して再構築されたAIスタジオ",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/canva"
+    },
+    {
+      "title_ja": "ElevenLabs Voice Design v4",
+      "one_liner": "テキスト説明からリアルなAI音声を生成",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/elevenlabs"
     },
     {
       "title_ja": "Tencent Hy4.1-flash",
-      "one_liner": "220B規模・100万コンテキスト・視覚対応の低コストモデル",
+      "one_liner": "220B規模・100万トークン文脈・画像対応の低コストモデル",
       "category": "ツール",
       "url": "https://www.producthunt.com/products/hunyuan-a13b"
     },
     {
-      "title_ja": "ThinkRail",
-      "one_liner": "使うほど賢くなるエージェント型IDE",
+      "title_ja": "T3 Code v0.1.18",
+      "one_liner": "複数のコーディングエージェントを1つのOSSアプリで運用",
       "category": "ツール",
-      "url": "https://www.producthunt.com/products/thinkrail"
+      "url": "https://www.producthunt.com/products/t3-code"
     },
     {
-      "title_ja": "Reverse API Engineer",
-      "one_liner": "Webサイトを型付きAPIクライアントに変換",
+      "title_ja": "Loglane",
+      "one_liner": "人間とエージェント向けの無料OSSオブザーバビリティ",
       "category": "ツール",
-      "url": "https://www.producthunt.com/products/reverse-api-engineer"
+      "url": "https://www.producthunt.com/products/polylane"
     },
     {
       "title_ja": "Juggler",
@@ -137,42 +187,6 @@
       "one_liner": "複雑なタスク向けのAIコーディングエンジン",
       "category": "ツール",
       "url": "https://github.com/plandex-ai/plandex"
-    },
-    {
-      "title_ja": "Git for LLMs",
-      "one_liner": "LLMのコンテキストを管理するインターフェース",
-      "category": "ツール",
-      "url": "https://twigg.ai"
-    },
-    {
-      "title_ja": "Expanse (YC P26)",
-      "one_liner": "遊休GPU容量を活用するサービスがLaunch HNに登場",
-      "category": "業界",
-      "url": "https://news.ycombinator.com/item?id=48356312"
-    },
-    {
-      "title_ja": "キオクシア取材記事まとめ",
-      "one_liner": "AI需要で急成長した旧東芝メモリの2026年を総括",
-      "category": "業界",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html"
-    },
-    {
-      "title_ja": "Learning Loop Lab",
-      "one_liner": "動く図解で説明するAI学習ツール",
-      "category": "ツール",
-      "url": "https://www.producthunt.com/products/learning-loop-lab"
-    },
-    {
-      "title_ja": "Knowledge Distillation as Conditional Generation",
-      "one_liner": "知識蒸留を条件付き生成として捉え直す研究",
-      "category": "研究",
-      "url": "https://arxiv.org/abs/2507.14503"
-    },
-    {
-      "title_ja": "Adaptive Gradient Descent Breaks the Silver Rate",
-      "one_liner": "適応的勾配降下法の収束速度に関する理論研究",
-      "category": "研究",
-      "url": "https://arxiv.org/abs/2612.38130"
     }
   ],
   "date": "20261228",
