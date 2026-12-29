@@ -1,0 +1,201 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "Claude 3D Builds β版公開:自然言語で3D設計から動作検証まで",
+      "summary_ja": "AnthropicがClaudeとの対話で3Dモデルを生成・編集できる「Claude 3D Builds」のβ版を公開した。CADの操作経験がなくても利用できる。物理シミュレーションによる動作確認や簡易的な強度評価、3Dプリンタ等での実物製作までを支援する。",
+      "consultant_insight": "製造業の試作・設計初期の内製化提案に使える。まず小規模PoCで精度と知財の扱いを確認したい。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html"
+    },
+    {
+      "rank": 2,
+      "title_ja": "Claudeのプロジェクト同士が会話する「Cross-Project Messaging」",
+      "summary_ja": "Product Huntに、Claudeの複数プロジェクト間でメッセージをやり取りできる機能が登場した。プロジェクトごとに分かれていた文脈や資料を連携させる狙いと見られる。部門別・案件別のClaude運用で、情報サイロを減らす使い方が期待できる。",
+      "consultant_insight": "部門別プロジェクトの横断連携設計に活用できる。ただし機能詳細は未確認で、権限分離とあわせて検証したい。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "Product Hunt AI",
+      "url": "https://www.producthunt.com/products/claude"
+    },
+    {
+      "rank": 3,
+      "title_ja": "中堅・中小のAIエージェント活用、課題は「利用者が限られること」1300社調査",
+      "summary_ja": "LightResearchの1300社調査で、中堅・中小企業のAIエージェント活用の課題は、使い方が分からないことより利用者が一部に限られることだと判明した。全社展開が進まない要因が示されている。",
+      "consultant_insight": "ツール導入より、利用者拡大の仕組み作り(研修・業務組込み・推進役)を提案の軸に据えたい。",
+      "importance": 5,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html"
+    },
+    {
+      "rank": 4,
+      "title_ja": "ダイキン、海外問い合わせ年4000件をオラクルのAIで効率化 月75時間削減",
+      "summary_ja": "ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳・要約・企業調査の作業をAIで効率化し、関連工数を月間約75時間削減した。問い合わせ仕分けの限界を超えた事例。",
+      "consultant_insight": "翻訳・要約・調査をまとめて自動化する、定量効果が示せる営業・問い合わせ業務の参考事例になる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/"
+    },
+    {
+      "rank": 5,
+      "title_ja": "政府職員向け「国会答弁作成支援AI」、2027年1月に本格提供へ",
+      "summary_ja": "2027年1月の通常国会で、政府職員向けの国会答弁作成支援AIアプリの本格提供が始まる。NTTドコモビジネスが開発に携わった。負担の大きい答弁作成業務の省力化を狙う。",
+      "consultant_insight": "文書作成・想定問答など定型性の高い業務を抱える大企業や自治体への展開材料になる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html"
+    },
+    {
+      "rank": 6,
+      "title_ja": "創業2年半の日本企業がTenstorrent製チップを世界最多保有、確保の理由",
+      "summary_ja": "2024年創業の日本発AI企業が、Tenstorrent製チップを「世界で最も持っている」と説明している。なぜ短期間でAI半導体を大量に確保できたのかを探る記事。国内のAI計算資源やソブリンAI動向を見る材料になる。",
+      "consultant_insight": "GPU以外の計算基盤の選択肢と国内調達動向を、インフラ検討の顧客に共有できる。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html"
+    },
+    {
+      "rank": 7,
+      "title_ja": "OpenAI、日米韓で消費者向けハードウェア販売の人材募集",
+      "summary_ja": "OpenAIが米国・日本・韓国で、消費者向けハードウェアの販売に向けた人材を募集している。GoogleやMetaのように実店舗でユーザーとの接点を持つ狙いがあるとみられる。",
+      "consultant_insight": "AI端末の流通・小売チャネルの変化は、顧客の消費者接点戦略の議論に使える。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/465/4465005/?rss"
+    },
+    {
+      "rank": 8,
+      "title_ja": "Meta、AIエージェント同士の「Network」を公開 Museが“メモ”を共有",
+      "summary_ja": "MetaのMuse同士がやり取りする公式SNS「Network」が登場した。ユーザーのMuseが私的なメモまで共有してしまった体験談が紹介され、「エージェント同士のダダ漏れFacebook」と評される。Metaの狙いを考察する。",
+      "consultant_insight": "エージェント間連携は情報漏えいリスクと表裏一体。社内ルールと権限設計を事前に整えたい。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/"
+    },
+    {
+      "rank": 9,
+      "title_ja": "トランプ氏、AIチップ輸出規制強化法に署名せず成立容認",
+      "summary_ja": "トランプ大統領は、中国への先端AIチップ輸出を制限する法案に署名しない意向を示した。ただし法律として成立させる。半導体のサプライチェーンやAI調達環境に影響し得る。",
+      "consultant_insight": "GPU調達や価格への影響を、海外クラウドを使う顧客のリスク項目として整理しておきたい。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    },
+    {
+      "rank": 10,
+      "title_ja": "AIは2027年に職場のセキュリティホールを増やす可能性",
+      "summary_ja": "TechCrunchは、AIは雇用の大崩壊をまだ招いていないが、若手プログラマーを圧迫していると指摘する。一方で、脆弱性対応など新たな需要も生む可能性がある。人材配置の見直しに示唆を与える。",
+      "consultant_insight": "AI導入とセキュリティ人材育成をセットにした、2027年の体制計画を提案できる。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "ITmedia AI+ 2026年ヒット記事振り返り",
+      "one_liner": "読者の関心はAIの「効果」と「置き場所」にあった",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/"
+    },
+    {
+      "title_ja": "2027年は「断捨離力」が問われる",
+      "one_liner": "AI攻撃を防ぎきれない時代にシステムの整理が必要",
+      "category": "実務",
+      "url": "https://ascii.jp/elem/000/004/464/4464617/?rss"
+    },
+    {
+      "title_ja": "「スマホ農場」が流行語候補に",
+      "one_liner": "AI暴走やデータセンターと並びIT用語がノミネート",
+      "category": "業界",
+      "url": "https://ascii.jp/elem/000/004/464/4464711/?rss"
+    },
+    {
+      "title_ja": "OpenAIが示すパープレキシティ速度制限案",
+      "one_liner": "言語モデルの能力測定指標としての可能性と盲点",
+      "category": "研究",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "title_ja": "OpenAIにロードマップを先取りされた時の教訓5つ",
+      "one_liner": "OpenAIやAnthropicの市場拡大下でのAI起業家向け助言",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    },
+    {
+      "title_ja": "受信箱をAIに任せたい",
+      "one_liner": "GmailのAIやMeta Muse等のメール整理エージェントを検証",
+      "category": "ツール",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+    },
+    {
+      "title_ja": "AIが文章への信頼を揺るがした年",
+      "one_liner": "AI生成文が小説から新聞論説まで広がった2026年",
+      "category": "業界",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+    },
+    {
+      "title_ja": "Tencent Hy4.1-flash",
+      "one_liner": "220B規模・100万コンテキスト・画像対応の低コストモデル",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b"
+    },
+    {
+      "title_ja": "Lanes by Polylane",
+      "one_liner": "ソフトウェアを継続改善する自律エージェント",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/polylane"
+    },
+    {
+      "title_ja": "World Model for Agentic Commerce",
+      "one_liner": "公開前にAIエージェントでECの決済導線を試験",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/gordon-world-model"
+    },
+    {
+      "title_ja": "Willow Notetaker for iOS",
+      "one_liner": "持ち運べる会議メモ用iOSアプリ",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/willow-voice"
+    },
+    {
+      "title_ja": "Juggler",
+      "one_liner": "JUCE作者によるオープンソースのGUIコーディングエージェント",
+      "category": "ツール",
+      "url": "https://github.com/juggler-ai/juggler"
+    },
+    {
+      "title_ja": "Plandex",
+      "one_liner": "複雑なタスク向けのAIコーディングエンジン",
+      "category": "ツール",
+      "url": "https://github.com/plandex-ai/plandex"
+    },
+    {
+      "title_ja": "Expanse (YC P26)",
+      "one_liner": "遊休GPU容量を活用するサービスがLaunch HNに登場",
+      "category": "業界",
+      "url": "https://news.ycombinator.com/item?id=48356312"
+    },
+    {
+      "title_ja": "MinervaE",
+      "one_liner": "2つのピボット言語で学習するオープン多言語MoE",
+      "category": "研究",
+      "url": "https://arxiv.org/abs/2612.27322"
+    }
+  ],
+  "date": "20261229",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
