@@ -15,12 +15,14 @@ add_company_note.py
 import json
 import os
 import sys
+import time
 
 from company_note import COMPANY_NAME, add_note
 
 TITLE_HEAD = "【AIニュース】"
 MAX_PER_RUN = 150  # 1本の書き換えで50。1日の枠 10,000 のうち 7,500 までにする
 KEEP = ("title", "categoryId", "tags", "defaultLanguage", "defaultAudioLanguage")
+WAITS = (0, 3, 5, 10, 20)  # 読み直すまでの秒
 BACKUP_PATH = "output/description_backup.json"
 
 
@@ -74,6 +76,27 @@ def make_body(video, new_description):
     return {"id": video["id"], "snippet": snippet}
 
 
+def differences(before, after):
+    """直した後に違っている項目の名前。タグの並び順だけの違いは数えない"""
+    def value(s, k):
+        return sorted(s.get(k) or []) if k == "tags" else s.get(k)
+    bad = [k for k in KEEP if value(before, k) != value(after, k)]
+    if COMPANY_NAME not in after.get("description", ""):
+        bad.append("description")
+    return bad
+
+
+def confirm(youtube, video):
+    # 書き換えた直後は、YouTube が前の値を返す事があるので、間を置いて読み直す
+    for wait in WAITS:
+        time.sleep(wait)
+        items = read_videos(youtube, [video["id"]])
+        bad = differences(video["snippet"], items[0]["snippet"]) if items else ["動画が読めない"]
+        if not bad:
+            return
+    raise RuntimeError("読み直したら、違っている項目があります: " + ", ".join(bad))
+
+
 def main(youtube=None):
     mode = os.environ.get("MODE", "check")
     if mode not in ("check", "one", "all"):
@@ -105,10 +128,7 @@ def main(youtube=None):
         url = f"https://youtube.com/watch?v={video['id']}"
         try:
             youtube.videos().update(part="snippet", body=make_body(video, new)).execute()
-            after = read_videos(youtube, [video["id"]])[0]["snippet"]
-            same = all(after.get(k) == video["snippet"].get(k) for k in KEEP)
-            if COMPANY_NAME not in after.get("description", "") or not same:
-                raise RuntimeError("読み直したら、思った形になっていません")
+            confirm(youtube, video)
             done += 1
             print(f"  OK {url}")
         except Exception as e:

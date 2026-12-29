@@ -66,3 +66,37 @@ def test_modes(tmp_path, monkeypatch):
 def test_stops_on_failure(tmp_path, monkeypatch):
     import pytest
     with pytest.raises(SystemExit): run(Fake([video(1), video(2)], fail=True), "all", tmp_path, monkeypatch)
+
+
+class Slow(Fake):
+    """書き換えた直後の2回は前の値を返し、タグは並べ替えて返す"""
+    stale = None
+    def list(self, part, id=None, **kw):
+        if id and self.stale and self.stale[1] > 0:
+            old, n = self.stale; self.stale = (old, n - 1)
+            return Call(lambda: {"items": [copy.deepcopy(old)]})
+        return super().list(part, id=id, **kw)
+    def update(self, part, body):
+        def go():
+            old = copy.deepcopy(self.vs[body["id"]])
+            Fake.update(self, part, body).execute()
+            self.vs[body["id"]]["snippet"]["tags"] = sorted(body["snippet"]["tags"])
+            self.stale = (old, 2)
+        return Call(go)
+
+
+def test_waits_for_youtube(tmp_path, monkeypatch):
+    m.time.sleep = lambda s: None
+    v = video(1); v["snippet"]["tags"] = ["B", "A"]
+    f = Slow([v]); run(f, "one", tmp_path, monkeypatch); assert f.updates == 1
+
+
+def test_still_catches_real_loss(tmp_path, monkeypatch):
+    import pytest
+    m.time.sleep = lambda s: None
+    class Lose(Fake):
+        def update(self, part, body):
+            body["snippet"].pop("tags"); return super().update(part, body)
+    f = Lose([video(1), video(2)])
+    with pytest.raises(SystemExit): run(f, "all", tmp_path, monkeypatch)
+    assert f.updates == 1
