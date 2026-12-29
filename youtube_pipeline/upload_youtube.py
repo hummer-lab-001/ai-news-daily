@@ -19,6 +19,8 @@ import sys
 import json
 from datetime import datetime
 
+from company_note import COMPANY_NOTE, add_note
+
 
 def get_credentials():
     """環境変数から OAuth2 認証情報を構築する"""
@@ -228,9 +230,11 @@ def main() -> None:
         description_parts.append("■ 本日のニュース内容")
         description_parts.append("")
         # YouTube 説明文は5000文字制限
-        description_parts.append(news_body[:3000])
+        # 会社の紹介文を足した分だけ本文を短くして、全体の長さを今までと同じにする
+        description_parts.append(news_body[:3000 - len(COMPANY_NOTE) - 2])
 
     description = "\n".join(description_parts)
+    description = add_note(description) or description
 
     # 認証 → アップロード
     print(f"[YouTube] 認証中...")

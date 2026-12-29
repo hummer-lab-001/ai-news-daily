@@ -1,0 +1,43 @@
+name: 過去の動画の説明文に会社の紹介を足す
+
+# 手で動かした時だけ動く。毎朝の投稿（daily.yml）とは別の物
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'check＝数えるだけ / one＝1本だけ直す / all＝全部直す'
+        type: choice
+        options: [check, one, all]
+        default: check
+
+concurrency:
+  group: add-company-note
+  cancel-in-progress: false
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install "google-api-python-client>=2.100.0" "google-auth>=2.23.0" "google-auth-httplib2>=0.1.1"
+      - name: 説明文に足す
+        env:
+          MODE: ${{ inputs.mode }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: python youtube_pipeline/add_company_note.py
+      - name: 直す前の説明文を残す
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: description-backup
+          path: output/description_backup.json
+          if-no-files-found: ignore
+          retention-days: 90
