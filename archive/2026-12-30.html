@@ -57,7 +57,7 @@
     <div class="max-w-2xl mx-auto px-4 py-3 flex items-center justify-between">
       <div>
         <h1 class="text-lg font-bold leading-tight">📰 今日のAIニュース</h1>
-        <p class="text-blue-200 text-xs mt-0.5">2026年12月30日 &nbsp;|&nbsp; 最終更新: 06:46 JST</p>
+        <p class="text-blue-200 text-xs mt-0.5">2026年12月30日 &nbsp;|&nbsp; 最終更新: 10:14 JST</p>
       </div>
       <button
         onclick="document.documentElement.classList.toggle('dark'); localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light')"
@@ -81,6 +81,37 @@
           <div class="flex items-start justify-between gap-2 mb-1">
             <div class="flex items-center gap-2 flex-wrap">
               <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#1</span>
+              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
+            </div>
+            <span class="text-sm whitespace-nowrap">
+              <span class="text-red-500 font-bold">★★★★★</span><span class="text-gray-300"></span>
+            </span>
+          </div>
+
+          <h3 class="font-bold text-base leading-snug mb-2">
+            <a href="https://www.itmedia.co.jp/news/article/2612/30/2000004477/" target="_blank" rel="noopener noreferrer"
+               class="hover:underline text-blue-700 dark:text-blue-400">
+              Google「Gemini 4」2モデルのコードが流出、テスト環境への不正侵入が原因
+            </a>
+          </h3>
+
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">Googleは「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが外部に流出したと公表した。
+攻撃者は12月24〜25日に従業員の認証情報に関わる脆弱性を悪用し、独立したクラウドテスト環境へ侵入した。
+モデルの重みが含まれるかは不明。顧客データや一般サービスへの影響は確認されていないとされる。</p>
+
+          
+          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
+            💼 <strong>実務ポイント:</strong> ベンダー側の開発環境も攻撃対象になる。顧客にはAIベンダーのセキュリティ体制と事故時の通知条項を確認するよう促したい。
+          </div>
+          
+
+          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
+        </article>
+        
+        <article class="border-l-4 rounded-lg p-4 shadow-sm border-red-500 bg-red-50 dark:bg-gray-800 dark:border-opacity-60">
+          <div class="flex items-start justify-between gap-2 mb-1">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#2</span>
               <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
             </div>
             <span class="text-sm whitespace-nowrap">
@@ -91,55 +122,28 @@
           <h3 class="font-bold text-base leading-snug mb-2">
             <a href="https://www.itmedia.co.jp/news/article/2612/29/2000004472/" target="_blank" rel="noopener noreferrer"
                class="hover:underline text-blue-700 dark:text-blue-400">
-              Anthropic、Claudeデスクトップアプリの未公表な端末情報収集モジュールを削除
+              Anthropic、Claudeデスクトップアプリの未公表の端末情報収集モジュールを削除
             </a>
           </h3>
 
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">Anthropicは、Claudeデスクトップアプリが事前説明なしに端末情報を収集する不正利用防止テストを終了した。外部開発者の指摘を受け、関連コードを削除したバージョン20.3155.2を配信した。対象は個人向けプラン利用者の10%未満で、同社はコードが必要範囲を超えていたと認めている。</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">AnthropicはClaudeデスクトップアプリで、事前説明なしに端末情報を収集していた不正利用防止テストを終了した。
+外部開発者の指摘を受け、関連コードを削除したバージョン20.3155.2を配信した。対象は個人向けプラン利用者の10%未満。
+同社はコードが必要範囲を超えていたと認めている。</p>
 
           
           <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 顧客のAIアプリ導入審査では、端末情報収集の有無とアップデート時の挙動確認を必須項目に加えるべき。
+            💼 <strong>実務ポイント:</strong> 法人利用では端末側の挙動や送信データの監査も必要になる。導入時のチェックリストにクライアントアプリの通信確認を加えたい。
           </div>
           
 
-          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+ / The Verge AI</p>
-        </article>
-        
-        <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
-          <div class="flex items-start justify-between gap-2 mb-1">
-            <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#2</span>
-              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
-            </div>
-            <span class="text-sm whitespace-nowrap">
-              <span class="text-orange-400 font-bold">★★★★</span><span class="text-gray-300">☆</span>
-            </span>
-          </div>
-
-          <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://ascii.jp/elem/000/004/465/4465014/?rss" target="_blank" rel="noopener noreferrer"
-               class="hover:underline text-blue-700 dark:text-blue-400">
-              Mistral AIのエージェント「Vibe」作業環境で不正アクセス、ソースコードや会話履歴流出の可能性
-            </a>
-          </h3>
-
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">Mistral AIのAIエージェント「Vibe」の一部の作業環境が不正アクセスを受け、ソースコードや会話履歴が流出した可能性がある。AIエージェントに与える権限の範囲と、開発企業の情報公開のあり方が問われている。</p>
-
-          
-          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> エージェント導入時は最小権限の原則と、ベンダーのインシデント開示体制の確認を契約要件にすることを提案できる。
-          </div>
-          
-
-          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ASCII.jp AI</p>
+          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+ / The Verge</p>
         </article>
         
         <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
           <div class="flex items-start justify-between gap-2 mb-1">
             <div class="flex items-center gap-2 flex-wrap">
               <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#3</span>
-              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-gray-100 text-gray-800">研究</span>
+              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
             </div>
             <span class="text-sm whitespace-nowrap">
               <span class="text-orange-400 font-bold">★★★★</span><span class="text-gray-300">☆</span>
@@ -147,21 +151,23 @@
           </div>
 
           <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://www.itmedia.co.jp/news/article/2612/29/2000004459/" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.producthunt.com/products/claude" target="_blank" rel="noopener noreferrer"
                class="hover:underline text-blue-700 dark:text-blue-400">
-              Alibabaら、AIに200万円でネットショップを1年運営させる「E-Commerce Bench」を発表
+              Claudeに「Saved Logins」、ウェブサイトへのサインインを任せて作業継続
             </a>
           </h3>
 
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">AlibabaのQwenチームや香港科技大学らが、LLMエージェントに1年間のネットショップ運営を任せるシミュレーション論文を発表した。資産が14倍になった例もある。長期の自律的な事業運営能力を測る新しい評価の枠組みとして注目される。</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">Product HuntでClaudeの新機能「Saved Logins」が紹介された。Claudeがウェブサイトへログインして作業を続けられる。
+ブラウザ操作型エージェントの実用性が上がり、ログイン後の業務自動化に対応しやすくなる。
+一方で、認証情報や権限をAIに預けるリスク管理が重要になる。</p>
 
           
           <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 長期自律運用の評価軸として、エージェントの業務適性を検証するPoC設計の参考になる。
+            💼 <strong>実務ポイント:</strong> 定型Web業務の自動化には有望。権限の範囲、ログ取得、専用アカウント運用をセットで設計して提案したい。
           </div>
           
 
-          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
+          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: Product Hunt AI</p>
         </article>
         
         <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
@@ -176,17 +182,19 @@
           </div>
 
           <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://ascii.jp/elem/000/004/465/4465007/?rss" target="_blank" rel="noopener noreferrer"
+            <a href="https://ascii.jp/elem/000/004/465/4465014/?rss" target="_blank" rel="noopener noreferrer"
                class="hover:underline text-blue-700 dark:text-blue-400">
-              中国で初の包括的AI法草案が審議入り、安全確保義務と法的責任を明確化
+              Mistral AIのエージェント「Vibe」の作業環境に不正アクセス、ソースや会話履歴流出の恐れ
             </a>
           </h3>
 
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">中国で初の包括的なAI法の草案が審議入りした。安全確保の義務を怠った場合の法的責任を明確にする内容となっている。AIが社会インフラ化する中、日本でも国主導で安全性を高める仕組みが必要ではないかと論じられている。</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">Mistral AIのAIエージェント「Vibe」の一部の作業環境が不正アクセスを受けた。
+ソースコードや会話履歴が流出した可能性がある。
+AIエージェントに権限を与えるリスクと、開発企業の情報公開のあり方が問われている。</p>
 
           
           <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 中国市場に関わる顧客には規制動向を共有し、自社のAIガバナンス整備を前倒しで促したい。
+            💼 <strong>実務ポイント:</strong> Gemini 4の流出とあわせ、AIベンダーの事故が続いている。ベンダー分散と最小権限設計を顧客に勧めたい。
           </div>
           
 
@@ -197,7 +205,7 @@
           <div class="flex items-start justify-between gap-2 mb-1">
             <div class="flex items-center gap-2 flex-wrap">
               <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#5</span>
-              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
+              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
             </div>
             <span class="text-sm whitespace-nowrap">
               <span class="text-orange-400 font-bold">★★★★</span><span class="text-gray-300">☆</span>
@@ -205,17 +213,112 @@
           </div>
 
           <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/" target="_blank" rel="noopener noreferrer"
+            <a href="https://kn.itmedia.co.jp/kn/article/2612/30/2000004447/" target="_blank" rel="noopener noreferrer"
                class="hover:underline text-blue-700 dark:text-blue-400">
-              2027年のAIは「使うのは安く、作るのは高く」:投資家・創業者の予測
+              DMM、115モデル対応の生成AIゲートウェイにガードレール追加、費用と情報を一元管理
             </a>
           </h3>
 
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">AI投資家や創業者は2027年について、知能の利用コストが下がる一方、インフラの統合が進み、フロンティアラボの価格決定力に圧力がかかると予測している。構築側のコストは上昇し、市場構造が変わるとみられる。</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">生成AIの利用が部署ごとに広がり、利用料の内訳やデータ送信先を把握しきれない企業が増えている。
+DMMは115モデルに対応する共通ゲートウェイにガードレール機能を追加した。
+費用管理と情報統制を一元化し、使い放題のリスクに対処する。</p>
 
           
           <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 利用単価低下を前提に、特定ベンダーに縛られない設計と予算計画を顧客に提案できる。
+            💼 <strong>実務ポイント:</strong> AIゲートウェイによるコスト可視化とガバナンスは、全社展開フェーズの顧客に提案しやすい具体策になる。
+          </div>
+          
+
+          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
+        </article>
+        
+        <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
+          <div class="flex items-start justify-between gap-2 mb-1">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#6</span>
+              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
+            </div>
+            <span class="text-sm whitespace-nowrap">
+              <span class="text-orange-400 font-bold">★★★★</span><span class="text-gray-300">☆</span>
+            </span>
+          </div>
+
+          <h3 class="font-bold text-base leading-snug mb-2">
+            <a href="https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/" target="_blank" rel="noopener noreferrer"
+               class="hover:underline text-blue-700 dark:text-blue-400">
+              AIに任せた業務を誰が監視するのか、エージェント時代の企業セキュリティ
+            </a>
+          </h3>
+
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">AIエージェントが支払いや設定変更まで実行する時代になりつつある。
+企業はその判断や操作をどう管理・監査するかが新たな課題になっている。
+日経クロステックも、2030年に向けて人間の「采配力」が問われると指摘している。</p>
+
+          
+          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
+            💼 <strong>実務ポイント:</strong> エージェントの権限設計・承認フロー・監査ログの整備を、導入支援の標準メニューに組み込みたい。
+          </div>
+          
+
+          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+ / 日経クロステック</p>
+        </article>
+        
+        <article class="border-l-4 rounded-lg p-4 shadow-sm border-orange-400 bg-orange-50 dark:bg-gray-800 dark:border-opacity-60">
+          <div class="flex items-start justify-between gap-2 mb-1">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#7</span>
+              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
+            </div>
+            <span class="text-sm whitespace-nowrap">
+              <span class="text-orange-400 font-bold">★★★★</span><span class="text-gray-300">☆</span>
+            </span>
+          </div>
+
+          <h3 class="font-bold text-base leading-snug mb-2">
+            <a href="https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html" target="_blank" rel="noopener noreferrer"
+               class="hover:underline text-blue-700 dark:text-blue-400">
+              「M365 Copilot」は元が取れるのか、2026年の大企業AI活用記事ランキング
+            </a>
+          </h3>
+
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">ITmedia エンタープライズで2026年に読まれた大企業のAI活用記事トップ10をまとめた。
+生成AIの費用対効果の説明方法や、AIエージェントに何を任せるかが主な関心事だった。
+AI前提で業務プロセスや組織を見直す企業の動きが振り返られている。</p>
+
+          
+          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
+            💼 <strong>実務ポイント:</strong> ROI説明が大企業の最大の関心事。効果測定の指標設計を先に提示すると、稟議が通りやすくなる。
+          </div>
+          
+
+          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
+        </article>
+        
+        <article class="border-l-4 rounded-lg p-4 shadow-sm border-yellow-400 bg-yellow-50 dark:bg-gray-800 dark:border-opacity-60">
+          <div class="flex items-start justify-between gap-2 mb-1">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#8</span>
+              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
+            </div>
+            <span class="text-sm whitespace-nowrap">
+              <span class="text-yellow-500 font-bold">★★★</span><span class="text-gray-300">☆☆</span>
+            </span>
+          </div>
+
+          <h3 class="font-bold text-base leading-snug mb-2">
+            <a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/" target="_blank" rel="noopener noreferrer"
+               class="hover:underline text-blue-700 dark:text-blue-400">
+              AIは今後、使うのは安く、作るのは高くなる:2027年の予測
+            </a>
+          </h3>
+
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">投資家や創業者は、2027年にAIの利用コストが下がると予測している。
+一方でインフラの集約が進み、モデル開発コストは上がる見通し。
+フロンティアラボの価格決定力にも圧力がかかるとみられる。</p>
+
+          
+          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
+            💼 <strong>実務ポイント:</strong> 利用単価の低下を前提に、AI活用の採算計画や契約年数を見直す材料になる。
           </div>
           
 
@@ -225,123 +328,7 @@
         <article class="border-l-4 rounded-lg p-4 shadow-sm border-yellow-400 bg-yellow-50 dark:bg-gray-800 dark:border-opacity-60">
           <div class="flex items-start justify-between gap-2 mb-1">
             <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#6</span>
-              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-gray-100 text-gray-800">研究</span>
-            </div>
-            <span class="text-sm whitespace-nowrap">
-              <span class="text-yellow-500 font-bold">★★★</span><span class="text-gray-300">☆☆</span>
-            </span>
-          </div>
-
-          <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://arxiv.org/abs/2612.45073" target="_blank" rel="noopener noreferrer"
-               class="hover:underline text-blue-700 dark:text-blue-400">
-              中国製と米国製のオープンウェイトLLMを5モデルずつ比較、本番利用に耐えるか検証
-            </a>
-          </h3>
-
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">中国製と米国製のオープンウェイト言語モデルを5つずつ統制条件下で比較し、本番環境で信頼できるかを検証した論文。モデル選定時の安全性や信頼性の判断材料になる。</p>
-
-          
-          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> オープンモデル採用時の地政学・信頼性リスク評価の観点として顧客説明に使える。
-          </div>
-          
-
-          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: Hugging Face Daily Papers</p>
-        </article>
-        
-        <article class="border-l-4 rounded-lg p-4 shadow-sm border-yellow-400 bg-yellow-50 dark:bg-gray-800 dark:border-opacity-60">
-          <div class="flex items-start justify-between gap-2 mb-1">
-            <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#7</span>
-              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
-            </div>
-            <span class="text-sm whitespace-nowrap">
-              <span class="text-yellow-500 font-bold">★★★</span><span class="text-gray-300">☆☆</span>
-            </span>
-          </div>
-
-          <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://www.producthunt.com/products/nvidia" target="_blank" rel="noopener noreferrer"
-               class="hover:underline text-blue-700 dark:text-blue-400">
-              NVIDIA、セキュアなPC自動操作向けオープンソースエージェント「NOCA」を公開
-            </a>
-          </h3>
-
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">NVIDIAが、コンピュータ操作を安全に自動化するオープンソースのAIエージェント「NVIDIA Open Computer Agent(NOCA)」をProduct Huntで公開した。社内RPA的な業務自動化への応用が期待される。</p>
-
-          
-          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 機密性の高い顧客向けに、自社運用可能なエージェント基盤の選択肢として検討できる。
-          </div>
-          
-
-          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: Product Hunt AI</p>
-        </article>
-        
-        <article class="border-l-4 rounded-lg p-4 shadow-sm border-yellow-400 bg-yellow-50 dark:bg-gray-800 dark:border-opacity-60">
-          <div class="flex items-start justify-between gap-2 mb-1">
-            <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#8</span>
-              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
-            </div>
-            <span class="text-sm whitespace-nowrap">
-              <span class="text-yellow-500 font-bold">★★★</span><span class="text-gray-300">☆☆</span>
-            </span>
-          </div>
-
-          <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://www.producthunt.com/products/latte" target="_blank" rel="noopener noreferrer"
-               class="hover:underline text-blue-700 dark:text-blue-400">
-              Claude Codeを夜間実行できる「Latte」、ノートPCを閉じても作業継続
-            </a>
-          </h3>
-
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">Claude Codeのタスクをキューに積み、ノートPCを閉じて就寝しても処理を続けられるツール「Latte」が登場した。長時間のコーディングエージェント運用を非同期化する用途に向く。</p>
-
-          
-          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 開発チームの生産性向上策として、非同期エージェント運用の試行を提案できる。
-          </div>
-          
-
-          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: Product Hunt AI</p>
-        </article>
-        
-        <article class="border-l-4 rounded-lg p-4 shadow-sm border-yellow-400 bg-yellow-50 dark:bg-gray-800 dark:border-opacity-60">
-          <div class="flex items-start justify-between gap-2 mb-1">
-            <div class="flex items-center gap-2 flex-wrap">
               <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#9</span>
-              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
-            </div>
-            <span class="text-sm whitespace-nowrap">
-              <span class="text-yellow-500 font-bold">★★★</span><span class="text-gray-300">☆☆</span>
-            </span>
-          </div>
-
-          <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://www.producthunt.com/products/perplexity-ai" target="_blank" rel="noopener noreferrer"
-               class="hover:underline text-blue-700 dark:text-blue-400">
-              Perplexity、1回の処理で脅威をスコア化する高速セキュリティモデル「Guardian 1 Decider」
-            </a>
-          </h3>
-
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">Perplexityが、一度の処理で脅威を判定してスコアを出す高速なセキュリティモデル「Guardian 1 Decider」を公開した。AIエージェントの入力検査やプロンプトインジェクション対策への活用が見込まれる。</p>
-
-          
-          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> エージェント運用のガードレール層として、導入候補に加えられる。
-          </div>
-          
-
-          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: Product Hunt AI</p>
-        </article>
-        
-        <article class="border-l-4 rounded-lg p-4 shadow-sm border-yellow-400 bg-yellow-50 dark:bg-gray-800 dark:border-opacity-60">
-          <div class="flex items-start justify-between gap-2 mb-1">
-            <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#10</span>
               <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
             </div>
             <span class="text-sm whitespace-nowrap">
@@ -350,21 +337,54 @@
           </div>
 
           <h3 class="font-bold text-base leading-snug mb-2">
-            <a href="https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.itmedia.co.jp/business/articles/2612/30/news007.html" target="_blank" rel="noopener noreferrer"
                class="hover:underline text-blue-700 dark:text-blue-400">
-              PlayStation、数か月にわたり個人データをAI学習に利用していた可能性
+              富士通が描く「空間を理解するフィジカルAI」、人に応じて振る舞うロボット
             </a>
           </h3>
 
-          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">ソニーがPlayStationアカウントから自動収集した個人データを、通知前から数か月間AIシステムの学習に使っていた可能性があると報じられた。ポリシー更新と実運用のずれが問題視されている。</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">フィジカルAIへの関心が急速に高まっている。
+富士通の時田社長は、人に応じて振る舞う技術をあらゆる産業に展開することが重要だと述べた。
+フィジカルAIが直面する本質的な課題と同社の展望が解説されている。</p>
 
           
           <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
-            💼 <strong>実務ポイント:</strong> 顧客サービスの利用規約更新とAI学習利用の整合性を点検する好例として共有できる。
+            💼 <strong>実務ポイント:</strong> 製造・物流の顧客には、フィジカルAIの検討をPoC段階から始める価値がある。
           </div>
           
 
-          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: The Verge AI</p>
+          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
+        </article>
+        
+        <article class="border-l-4 rounded-lg p-4 shadow-sm border-yellow-400 bg-yellow-50 dark:bg-gray-800 dark:border-opacity-60">
+          <div class="flex items-start justify-between gap-2 mb-1">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-gray-400 dark:text-gray-500 text-sm font-mono">#10</span>
+              <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-gray-100 text-gray-800">研究</span>
+            </div>
+            <span class="text-sm whitespace-nowrap">
+              <span class="text-yellow-500 font-bold">★★★</span><span class="text-gray-300">☆☆</span>
+            </span>
+          </div>
+
+          <h3 class="font-bold text-base leading-snug mb-2">
+            <a href="https://www.itmedia.co.jp/news/article/2612/29/2000004459/" target="_blank" rel="noopener noreferrer"
+               class="hover:underline text-blue-700 dark:text-blue-400">
+              AIに200万円を渡してネットショップを1年運営、Alibabaらが評価ベンチを発表
+            </a>
+          </h3>
+
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line mb-2">AlibabaのQwenチームや香港科技大学らが論文「E-Commerce Bench」を発表した。
+LLMエージェントに1年間のネットショップ運営をシミュレーションさせ、長期の自律的な事業運営能力を評価する。
+資産が14倍になった例もある。</p>
+
+          
+          <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded p-2 text-xs text-amber-800 dark:text-amber-300">
+            💼 <strong>実務ポイント:</strong> 長期自律運用の評価軸として参考になる。エージェントに任せる範囲の線引きを議論する素材に使える。
+          </div>
+          
+
+          <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">出典: ITmedia AI+</p>
         </article>
         
       </div>
@@ -382,27 +402,14 @@
       <ul class="divide-y divide-gray-200 dark:divide-gray-700 bg-white dark:bg-gray-800 rounded-lg shadow-sm overflow-hidden">
         
         <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
           <div class="min-w-0">
-            <a href="https://ascii.jp/elem/000/004/465/4465119/?rss" target="_blank" rel="noopener noreferrer"
+            <a href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              ChatSense、パワポ内の図表再利用を強化
+              Meta AI責任者ワン氏の非公開発言が流出
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">スライド生成AIが既存資料の図表を再利用しやすくなった</p>
-            
-          </div>
-        </li>
-        
-        <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">実務</span>
-          <div class="min-w-0">
-            <a href="https://ascii.jp/elem/000/004/465/4465121/?rss" target="_blank" rel="noopener noreferrer"
-               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              AI検索対策の海外事例100件の白書を無料公開
-            </a>
-            
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">AI検索最適化の海外事例をまとめた白書</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Metaが語る楽観論と私的発言の落差を報じた</p>
             
           </div>
         </li>
@@ -410,64 +417,12 @@
         <li class="px-4 py-3 flex items-start gap-3">
           <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
           <div class="min-w-0">
-            <a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              Googleの2026年主要発表60件まとめ
+              PlayStationが個人データをAI学習に利用か
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Googleの年間発表を総覧できる振り返り記事</p>
-            
-          </div>
-        </li>
-        
-        <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
-          <div class="min-w-0">
-            <a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/" target="_blank" rel="noopener noreferrer"
-               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              Googleの2026年12月AI発表まとめ
-            </a>
-            
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Gemini Titanium、Nano Banana 3、Lyria 4などを紹介</p>
-            
-          </div>
-        </li>
-        
-        <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
-          <div class="min-w-0">
-            <a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" target="_blank" rel="noopener noreferrer"
-               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              XPeng CEO「ヒューマノイドは自動車より儲かる」
-            </a>
-            
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">ロボット事業が車事業の利益を上回ると予測</p>
-            
-          </div>
-        </li>
-        
-        <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
-          <div class="min-w-0">
-            <a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/" target="_blank" rel="noopener noreferrer"
-               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              NVIDIAの主要スタートアップ投資を整理
-            </a>
-            
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">2023年以降100社超に投資、主要案件を一覧化</p>
-            
-          </div>
-        </li>
-        
-        <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
-          <div class="min-w-0">
-            <a href="https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers" target="_blank" rel="noopener noreferrer"
-               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              米議会、2027年のBig Tech・AI規制方針
-            </a>
-            
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">民主党が1月から着手するAI・データセンター政策の解説</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Sonyが自動収集データをAI学習に使っていた可能性</p>
             
           </div>
         </li>
@@ -477,10 +432,36 @@
           <div class="min-w-0">
             <a href="https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              Claudeのオフィススイートは「職場のAIスロップ化」への一歩か
+              Claudeのオフィススイート(Docs/Slides)への論評
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Claudeの文書・スライド機能への批判的論評</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">職場でのAI生成物の氾濫を懸念する論考</p>
+            
+          </div>
+        </li>
+        
+        <li class="px-4 py-3 flex items-start gap-3">
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
+          <div class="min-w-0">
+            <a href="https://www.producthunt.com/products/latte" target="_blank" rel="noopener noreferrer"
+               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
+              Latte:Claude Codeにタスクを積んで就寝
+            </a>
+            
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">ノートPCを閉じても夜間にClaude Codeを実行</p>
+            
+          </div>
+        </li>
+        
+        <li class="px-4 py-3 flex items-start gap-3">
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
+          <div class="min-w-0">
+            <a href="https://www.producthunt.com/products/clipstyles" target="_blank" rel="noopener noreferrer"
+               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
+              ClipStyles:Claude向け動画編集
+            </a>
+            
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Claudeからリール動画を完成まで作る編集ツール</p>
             
           </div>
         </li>
@@ -490,10 +471,36 @@
           <div class="min-w-0">
             <a href="https://www.producthunt.com/products/roque" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              Roque、複数AIエージェントで共有メモリとワークスペース
+              Roque:複数AIエージェントの共有メモリ
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">エージェント間の文脈共有を一元化するツール</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">全エージェントが使う単一ワークスペースと共有メモリ</p>
+            
+          </div>
+        </li>
+        
+        <li class="px-4 py-3 flex items-start gap-3">
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
+          <div class="min-w-0">
+            <a href="https://www.producthunt.com/products/neuralis" target="_blank" rel="noopener noreferrer"
+               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
+              Neuralis:チーム向けセルフホストAI OS
+            </a>
+            
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">チームとエージェント向けの自社運用型AI基盤</p>
+            
+          </div>
+        </li>
+        
+        <li class="px-4 py-3 flex items-start gap-3">
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
+          <div class="min-w-0">
+            <a href="https://www.producthunt.com/products/step-3-5-flash" target="_blank" rel="noopener noreferrer"
+               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
+              StepFunのコーディングエージェント「Step Code」
+            </a>
+            
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">長時間タスク向けのコーディングエージェント</p>
             
           </div>
         </li>
@@ -503,62 +510,10 @@
           <div class="min-w-0">
             <a href="https://www.producthunt.com/products/invofox" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              Invofox、抽出値の出所を追跡できる機能
+              Invofox:抽出値の出典を可視化
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">帳票抽出の根拠を可視化し検証しやすくする</p>
-            
-          </div>
-        </li>
-        
-        <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
-          <div class="min-w-0">
-            <a href="https://www.producthunt.com/products/telegram-messenger" target="_blank" rel="noopener noreferrer"
-               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              Telegram、35MBのオフライン音声認識「TinyASR」
-            </a>
-            
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">75言語対応の軽量モデルで端末内文字起こし</p>
-            
-          </div>
-        </li>
-        
-        <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
-          <div class="min-w-0">
-            <a href="https://github.com/juggler-ai/juggler" target="_blank" rel="noopener noreferrer"
-               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              オープンソースGUIコーディングエージェント「Juggler」
-            </a>
-            
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">JUCE作者が公開したコーディングエージェント</p>
-            
-          </div>
-        </li>
-        
-        <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
-          <div class="min-w-0">
-            <a href="https://github.com/plandex-ai/plandex" target="_blank" rel="noopener noreferrer"
-               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              複雑タスク向けAIコーディングエンジン「Plandex」
-            </a>
-            
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">大規模な変更を計画的に進めるOSSツール</p>
-            
-          </div>
-        </li>
-        
-        <li class="px-4 py-3 flex items-start gap-3">
-          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
-          <div class="min-w-0">
-            <a href="https://news.ycombinator.com/item?id=48356312" target="_blank" rel="noopener noreferrer"
-               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              Expanse、余剰GPU容量を活用するYC発サービス
-            </a>
-            
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">遊休GPUの有効活用を狙うスタートアップ</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">文書抽出結果の根拠箇所を追跡できる機能</p>
             
           </div>
         </li>
@@ -566,12 +521,77 @@
         <li class="px-4 py-3 flex items-start gap-3">
           <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-gray-100 text-gray-800">研究</span>
           <div class="min-w-0">
-            <a href="https://arxiv.org/abs/2612.21216" target="_blank" rel="noopener noreferrer"
+            <a href="https://arxiv.org/abs/2612.45073" target="_blank" rel="noopener noreferrer"
                class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
-              LLMの敵対的挙動の隠蔽と持続性に関する研究
+              中国製と米国製オープンウェイトモデルの本番信頼性比較
             </a>
             
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">学習後も残る敵対的挙動の安全性リスクを分析</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">中国5モデルと米国5モデルを統制条件で比較した論文</p>
+            
+          </div>
+        </li>
+        
+        <li class="px-4 py-3 flex items-start gap-3">
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
+          <div class="min-w-0">
+            <a href="https://ascii.jp/elem/000/004/465/4465007/?rss" target="_blank" rel="noopener noreferrer"
+               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
+              中国で初の包括的AI法案が審議入り
+            </a>
+            
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">安全義務違反の法的責任を明確化、日本の課題を考察</p>
+            
+          </div>
+        </li>
+        
+        <li class="px-4 py-3 flex items-start gap-3">
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
+          <div class="min-w-0">
+            <a href="https://www.itmedia.co.jp/business/articles/2612/30/news017.html" target="_blank" rel="noopener noreferrer"
+               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
+              半導体企業が語るAI特需の裏側
+            </a>
+            
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">東京エレクトロン、富士通らが供給不足や投資減速論に言及</p>
+            
+          </div>
+        </li>
+        
+        <li class="px-4 py-3 flex items-start gap-3">
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
+          <div class="min-w-0">
+            <a href="https://www.itmedia.co.jp/business/articles/2612/30/news001.html" target="_blank" rel="noopener noreferrer"
+               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
+              2027年の技術トレンド10選
+            </a>
+            
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">OpenAI出資の米投資家が半導体・防衛・宇宙を解説</p>
+            
+          </div>
+        </li>
+        
+        <li class="px-4 py-3 flex items-start gap-3">
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">業界</span>
+          <div class="min-w-0">
+            <a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" target="_blank" rel="noopener noreferrer"
+               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
+              XPeng CEO、ヒューマノイドは自動車より儲かる可能性
+            </a>
+            
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">ロボット事業の収益性に強気の見通し</p>
+            
+          </div>
+        </li>
+        
+        <li class="px-4 py-3 flex items-start gap-3">
+          <span class="mt-0.5 shrink-0 inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">ツール</span>
+          <div class="min-w-0">
+            <a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/" target="_blank" rel="noopener noreferrer"
+               class="font-medium text-sm text-blue-700 dark:text-blue-400 hover:underline line-clamp-2">
+              Googleの2026年主要発表60件を総括
+            </a>
+            
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">2026年のGoogle製品・AI発表の年間まとめ</p>
             
           </div>
         </li>
@@ -714,12 +734,6 @@
         <li>
           <a href="archive/2026-12-01.html" class="text-blue-600 dark:text-blue-400 hover:underline text-xs">
             2026-12-01
-          </a>
-        </li>
-        
-        <li>
-          <a href="archive/2026-11-30.html" class="text-blue-600 dark:text-blue-400 hover:underline text-xs">
-            2026-11-30
           </a>
         </li>
         
