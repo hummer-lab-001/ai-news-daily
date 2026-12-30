@@ -2,195 +2,195 @@
   "must_read": [
     {
       "rank": 1,
-      "title_ja": "Anthropic、Claudeデスクトップアプリの未公表な端末情報収集モジュールを削除",
-      "summary_ja": "Anthropicは、Claudeデスクトップアプリが事前説明なしに端末情報を収集する不正利用防止テストを終了した。外部開発者の指摘を受け、関連コードを削除したバージョン20.3155.2を配信した。対象は個人向けプラン利用者の10%未満で、同社はコードが必要範囲を超えていたと認めている。",
-      "consultant_insight": "顧客のAIアプリ導入審査では、端末情報収集の有無とアップデート時の挙動確認を必須項目に加えるべき。",
+      "title_ja": "Google「Gemini 4」2モデルのコードが流出、テスト環境への不正侵入が原因",
+      "summary_ja": "Googleは「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが外部に流出したと公表した。\n攻撃者は12月24〜25日に従業員の認証情報に関わる脆弱性を悪用し、独立したクラウドテスト環境へ侵入した。\nモデルの重みが含まれるかは不明。顧客データや一般サービスへの影響は確認されていないとされる。",
+      "consultant_insight": "ベンダー側の開発環境も攻撃対象になる。顧客にはAIベンダーのセキュリティ体制と事故時の通知条項を確認するよう促したい。",
       "importance": 5,
-      "category": "ツール",
-      "source_name": "ITmedia AI+ / The Verge AI",
-      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/"
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
     },
     {
       "rank": 2,
-      "title_ja": "Mistral AIのエージェント「Vibe」作業環境で不正アクセス、ソースコードや会話履歴流出の可能性",
-      "summary_ja": "Mistral AIのAIエージェント「Vibe」の一部の作業環境が不正アクセスを受け、ソースコードや会話履歴が流出した可能性がある。AIエージェントに与える権限の範囲と、開発企業の情報公開のあり方が問われている。",
-      "consultant_insight": "エージェント導入時は最小権限の原則と、ベンダーのインシデント開示体制の確認を契約要件にすることを提案できる。",
+      "title_ja": "Anthropic、Claudeデスクトップアプリの未公表の端末情報収集モジュールを削除",
+      "summary_ja": "AnthropicはClaudeデスクトップアプリで、事前説明なしに端末情報を収集していた不正利用防止テストを終了した。\n外部開発者の指摘を受け、関連コードを削除したバージョン20.3155.2を配信した。対象は個人向けプラン利用者の10%未満。\n同社はコードが必要範囲を超えていたと認めている。",
+      "consultant_insight": "法人利用では端末側の挙動や送信データの監査も必要になる。導入時のチェックリストにクライアントアプリの通信確認を加えたい。",
+      "importance": 5,
+      "category": "ツール",
+      "source_name": "ITmedia AI+ / The Verge",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/"
+    },
+    {
+      "rank": 3,
+      "title_ja": "Claudeに「Saved Logins」、ウェブサイトへのサインインを任せて作業継続",
+      "summary_ja": "Product HuntでClaudeの新機能「Saved Logins」が紹介された。Claudeがウェブサイトへログインして作業を続けられる。\nブラウザ操作型エージェントの実用性が上がり、ログイン後の業務自動化に対応しやすくなる。\n一方で、認証情報や権限をAIに預けるリスク管理が重要になる。",
+      "consultant_insight": "定型Web業務の自動化には有望。権限の範囲、ログ取得、専用アカウント運用をセットで設計して提案したい。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "Product Hunt AI",
+      "url": "https://www.producthunt.com/products/claude"
+    },
+    {
+      "rank": 4,
+      "title_ja": "Mistral AIのエージェント「Vibe」の作業環境に不正アクセス、ソースや会話履歴流出の恐れ",
+      "summary_ja": "Mistral AIのAIエージェント「Vibe」の一部の作業環境が不正アクセスを受けた。\nソースコードや会話履歴が流出した可能性がある。\nAIエージェントに権限を与えるリスクと、開発企業の情報公開のあり方が問われている。",
+      "consultant_insight": "Gemini 4の流出とあわせ、AIベンダーの事故が続いている。ベンダー分散と最小権限設計を顧客に勧めたい。",
       "importance": 4,
       "category": "業界",
       "source_name": "ASCII.jp AI",
       "url": "https://ascii.jp/elem/000/004/465/4465014/?rss"
     },
     {
-      "rank": 3,
-      "title_ja": "Alibabaら、AIに200万円でネットショップを1年運営させる「E-Commerce Bench」を発表",
-      "summary_ja": "AlibabaのQwenチームや香港科技大学らが、LLMエージェントに1年間のネットショップ運営を任せるシミュレーション論文を発表した。資産が14倍になった例もある。長期の自律的な事業運営能力を測る新しい評価の枠組みとして注目される。",
-      "consultant_insight": "長期自律運用の評価軸として、エージェントの業務適性を検証するPoC設計の参考になる。",
-      "importance": 4,
-      "category": "研究",
-      "source_name": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/"
-    },
-    {
-      "rank": 4,
-      "title_ja": "中国で初の包括的AI法草案が審議入り、安全確保義務と法的責任を明確化",
-      "summary_ja": "中国で初の包括的なAI法の草案が審議入りした。安全確保の義務を怠った場合の法的責任を明確にする内容となっている。AIが社会インフラ化する中、日本でも国主導で安全性を高める仕組みが必要ではないかと論じられている。",
-      "consultant_insight": "中国市場に関わる顧客には規制動向を共有し、自社のAIガバナンス整備を前倒しで促したい。",
-      "importance": 4,
-      "category": "業界",
-      "source_name": "ASCII.jp AI",
-      "url": "https://ascii.jp/elem/000/004/465/4465007/?rss"
-    },
-    {
       "rank": 5,
-      "title_ja": "2027年のAIは「使うのは安く、作るのは高く」:投資家・創業者の予測",
-      "summary_ja": "AI投資家や創業者は2027年について、知能の利用コストが下がる一方、インフラの統合が進み、フロンティアラボの価格決定力に圧力がかかると予測している。構築側のコストは上昇し、市場構造が変わるとみられる。",
-      "consultant_insight": "利用単価低下を前提に、特定ベンダーに縛られない設計と予算計画を顧客に提案できる。",
+      "title_ja": "DMM、115モデル対応の生成AIゲートウェイにガードレール追加、費用と情報を一元管理",
+      "summary_ja": "生成AIの利用が部署ごとに広がり、利用料の内訳やデータ送信先を把握しきれない企業が増えている。\nDMMは115モデルに対応する共通ゲートウェイにガードレール機能を追加した。\n費用管理と情報統制を一元化し、使い放題のリスクに対処する。",
+      "consultant_insight": "AIゲートウェイによるコスト可視化とガバナンスは、全社展開フェーズの顧客に提案しやすい具体策になる。",
       "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004447/"
+    },
+    {
+      "rank": 6,
+      "title_ja": "AIに任せた業務を誰が監視するのか、エージェント時代の企業セキュリティ",
+      "summary_ja": "AIエージェントが支払いや設定変更まで実行する時代になりつつある。\n企業はその判断や操作をどう管理・監査するかが新たな課題になっている。\n日経クロステックも、2030年に向けて人間の「采配力」が問われると指摘している。",
+      "consultant_insight": "エージェントの権限設計・承認フロー・監査ログの整備を、導入支援の標準メニューに組み込みたい。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+ / 日経クロステック",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/"
+    },
+    {
+      "rank": 7,
+      "title_ja": "「M365 Copilot」は元が取れるのか、2026年の大企業AI活用記事ランキング",
+      "summary_ja": "ITmedia エンタープライズで2026年に読まれた大企業のAI活用記事トップ10をまとめた。\n生成AIの費用対効果の説明方法や、AIエージェントに何を任せるかが主な関心事だった。\nAI前提で業務プロセスや組織を見直す企業の動きが振り返られている。",
+      "consultant_insight": "ROI説明が大企業の最大の関心事。効果測定の指標設計を先に提示すると、稟議が通りやすくなる。",
+      "importance": 4,
+      "category": "実務",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html"
+    },
+    {
+      "rank": 8,
+      "title_ja": "AIは今後、使うのは安く、作るのは高くなる:2027年の予測",
+      "summary_ja": "投資家や創業者は、2027年にAIの利用コストが下がると予測している。\n一方でインフラの集約が進み、モデル開発コストは上がる見通し。\nフロンティアラボの価格決定力にも圧力がかかるとみられる。",
+      "consultant_insight": "利用単価の低下を前提に、AI活用の採算計画や契約年数を見直す材料になる。",
+      "importance": 3,
       "category": "業界",
       "source_name": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
     },
     {
-      "rank": 6,
-      "title_ja": "中国製と米国製のオープンウェイトLLMを5モデルずつ比較、本番利用に耐えるか検証",
-      "summary_ja": "中国製と米国製のオープンウェイト言語モデルを5つずつ統制条件下で比較し、本番環境で信頼できるかを検証した論文。モデル選定時の安全性や信頼性の判断材料になる。",
-      "consultant_insight": "オープンモデル採用時の地政学・信頼性リスク評価の観点として顧客説明に使える。",
-      "importance": 3,
-      "category": "研究",
-      "source_name": "Hugging Face Daily Papers",
-      "url": "https://arxiv.org/abs/2612.45073"
-    },
-    {
-      "rank": 7,
-      "title_ja": "NVIDIA、セキュアなPC自動操作向けオープンソースエージェント「NOCA」を公開",
-      "summary_ja": "NVIDIAが、コンピュータ操作を安全に自動化するオープンソースのAIエージェント「NVIDIA Open Computer Agent(NOCA)」をProduct Huntで公開した。社内RPA的な業務自動化への応用が期待される。",
-      "consultant_insight": "機密性の高い顧客向けに、自社運用可能なエージェント基盤の選択肢として検討できる。",
-      "importance": 3,
-      "category": "ツール",
-      "source_name": "Product Hunt AI",
-      "url": "https://www.producthunt.com/products/nvidia"
-    },
-    {
-      "rank": 8,
-      "title_ja": "Claude Codeを夜間実行できる「Latte」、ノートPCを閉じても作業継続",
-      "summary_ja": "Claude Codeのタスクをキューに積み、ノートPCを閉じて就寝しても処理を続けられるツール「Latte」が登場した。長時間のコーディングエージェント運用を非同期化する用途に向く。",
-      "consultant_insight": "開発チームの生産性向上策として、非同期エージェント運用の試行を提案できる。",
-      "importance": 3,
-      "category": "ツール",
-      "source_name": "Product Hunt AI",
-      "url": "https://www.producthunt.com/products/latte"
-    },
-    {
       "rank": 9,
-      "title_ja": "Perplexity、1回の処理で脅威をスコア化する高速セキュリティモデル「Guardian 1 Decider」",
-      "summary_ja": "Perplexityが、一度の処理で脅威を判定してスコアを出す高速なセキュリティモデル「Guardian 1 Decider」を公開した。AIエージェントの入力検査やプロンプトインジェクション対策への活用が見込まれる。",
-      "consultant_insight": "エージェント運用のガードレール層として、導入候補に加えられる。",
+      "title_ja": "富士通が描く「空間を理解するフィジカルAI」、人に応じて振る舞うロボット",
+      "summary_ja": "フィジカルAIへの関心が急速に高まっている。\n富士通の時田社長は、人に応じて振る舞う技術をあらゆる産業に展開することが重要だと述べた。\nフィジカルAIが直面する本質的な課題と同社の展望が解説されている。",
+      "consultant_insight": "製造・物流の顧客には、フィジカルAIの検討をPoC段階から始める価値がある。",
       "importance": 3,
-      "category": "ツール",
-      "source_name": "Product Hunt AI",
-      "url": "https://www.producthunt.com/products/perplexity-ai"
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html"
     },
     {
       "rank": 10,
-      "title_ja": "PlayStation、数か月にわたり個人データをAI学習に利用していた可能性",
-      "summary_ja": "ソニーがPlayStationアカウントから自動収集した個人データを、通知前から数か月間AIシステムの学習に使っていた可能性があると報じられた。ポリシー更新と実運用のずれが問題視されている。",
-      "consultant_insight": "顧客サービスの利用規約更新とAI学習利用の整合性を点検する好例として共有できる。",
+      "title_ja": "AIに200万円を渡してネットショップを1年運営、Alibabaらが評価ベンチを発表",
+      "summary_ja": "AlibabaのQwenチームや香港科技大学らが論文「E-Commerce Bench」を発表した。\nLLMエージェントに1年間のネットショップ運営をシミュレーションさせ、長期の自律的な事業運営能力を評価する。\n資産が14倍になった例もある。",
+      "consultant_insight": "長期自律運用の評価軸として参考になる。エージェントに任せる範囲の線引きを議論する素材に使える。",
       "importance": 3,
-      "category": "業界",
-      "source_name": "The Verge AI",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      "category": "研究",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/"
     }
   ],
   "digest": [
     {
-      "title_ja": "ChatSense、パワポ内の図表再利用を強化",
-      "one_liner": "スライド生成AIが既存資料の図表を再利用しやすくなった",
-      "category": "ツール",
-      "url": "https://ascii.jp/elem/000/004/465/4465119/?rss"
-    },
-    {
-      "title_ja": "AI検索対策の海外事例100件の白書を無料公開",
-      "one_liner": "AI検索最適化の海外事例をまとめた白書",
-      "category": "実務",
-      "url": "https://ascii.jp/elem/000/004/465/4465121/?rss"
-    },
-    {
-      "title_ja": "Googleの2026年主要発表60件まとめ",
-      "one_liner": "Googleの年間発表を総覧できる振り返り記事",
+      "title_ja": "Meta AI責任者ワン氏の非公開発言が流出",
+      "one_liner": "Metaが語る楽観論と私的発言の落差を報じた",
       "category": "業界",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     },
     {
-      "title_ja": "Googleの2026年12月AI発表まとめ",
-      "one_liner": "Gemini Titanium、Nano Banana 3、Lyria 4などを紹介",
-      "category": "ツール",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
-    },
-    {
-      "title_ja": "XPeng CEO「ヒューマノイドは自動車より儲かる」",
-      "one_liner": "ロボット事業が車事業の利益を上回ると予測",
+      "title_ja": "PlayStationが個人データをAI学習に利用か",
+      "one_liner": "Sonyが自動収集データをAI学習に使っていた可能性",
       "category": "業界",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
     },
     {
-      "title_ja": "NVIDIAの主要スタートアップ投資を整理",
-      "one_liner": "2023年以降100社超に投資、主要案件を一覧化",
-      "category": "業界",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
-    },
-    {
-      "title_ja": "米議会、2027年のBig Tech・AI規制方針",
-      "one_liner": "民主党が1月から着手するAI・データセンター政策の解説",
-      "category": "業界",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
-    },
-    {
-      "title_ja": "Claudeのオフィススイートは「職場のAIスロップ化」への一歩か",
-      "one_liner": "Claudeの文書・スライド機能への批判的論評",
+      "title_ja": "Claudeのオフィススイート(Docs/Slides)への論評",
+      "one_liner": "職場でのAI生成物の氾濫を懸念する論考",
       "category": "ツール",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
     },
     {
-      "title_ja": "Roque、複数AIエージェントで共有メモリとワークスペース",
-      "one_liner": "エージェント間の文脈共有を一元化するツール",
+      "title_ja": "Latte:Claude Codeにタスクを積んで就寝",
+      "one_liner": "ノートPCを閉じても夜間にClaude Codeを実行",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/latte"
+    },
+    {
+      "title_ja": "ClipStyles:Claude向け動画編集",
+      "one_liner": "Claudeからリール動画を完成まで作る編集ツール",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/clipstyles"
+    },
+    {
+      "title_ja": "Roque:複数AIエージェントの共有メモリ",
+      "one_liner": "全エージェントが使う単一ワークスペースと共有メモリ",
       "category": "ツール",
       "url": "https://www.producthunt.com/products/roque"
     },
     {
-      "title_ja": "Invofox、抽出値の出所を追跡できる機能",
-      "one_liner": "帳票抽出の根拠を可視化し検証しやすくする",
+      "title_ja": "Neuralis:チーム向けセルフホストAI OS",
+      "one_liner": "チームとエージェント向けの自社運用型AI基盤",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/neuralis"
+    },
+    {
+      "title_ja": "StepFunのコーディングエージェント「Step Code」",
+      "one_liner": "長時間タスク向けのコーディングエージェント",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/step-3-5-flash"
+    },
+    {
+      "title_ja": "Invofox:抽出値の出典を可視化",
+      "one_liner": "文書抽出結果の根拠箇所を追跡できる機能",
       "category": "ツール",
       "url": "https://www.producthunt.com/products/invofox"
     },
     {
-      "title_ja": "Telegram、35MBのオフライン音声認識「TinyASR」",
-      "one_liner": "75言語対応の軽量モデルで端末内文字起こし",
-      "category": "ツール",
-      "url": "https://www.producthunt.com/products/telegram-messenger"
-    },
-    {
-      "title_ja": "オープンソースGUIコーディングエージェント「Juggler」",
-      "one_liner": "JUCE作者が公開したコーディングエージェント",
-      "category": "ツール",
-      "url": "https://github.com/juggler-ai/juggler"
-    },
-    {
-      "title_ja": "複雑タスク向けAIコーディングエンジン「Plandex」",
-      "one_liner": "大規模な変更を計画的に進めるOSSツール",
-      "category": "ツール",
-      "url": "https://github.com/plandex-ai/plandex"
-    },
-    {
-      "title_ja": "Expanse、余剰GPU容量を活用するYC発サービス",
-      "one_liner": "遊休GPUの有効活用を狙うスタートアップ",
-      "category": "業界",
-      "url": "https://news.ycombinator.com/item?id=48356312"
-    },
-    {
-      "title_ja": "LLMの敵対的挙動の隠蔽と持続性に関する研究",
-      "one_liner": "学習後も残る敵対的挙動の安全性リスクを分析",
+      "title_ja": "中国製と米国製オープンウェイトモデルの本番信頼性比較",
+      "one_liner": "中国5モデルと米国5モデルを統制条件で比較した論文",
       "category": "研究",
-      "url": "https://arxiv.org/abs/2612.21216"
+      "url": "https://arxiv.org/abs/2612.45073"
+    },
+    {
+      "title_ja": "中国で初の包括的AI法案が審議入り",
+      "one_liner": "安全義務違反の法的責任を明確化、日本の課題を考察",
+      "category": "業界",
+      "url": "https://ascii.jp/elem/000/004/465/4465007/?rss"
+    },
+    {
+      "title_ja": "半導体企業が語るAI特需の裏側",
+      "one_liner": "東京エレクトロン、富士通らが供給不足や投資減速論に言及",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html"
+    },
+    {
+      "title_ja": "2027年の技術トレンド10選",
+      "one_liner": "OpenAI出資の米投資家が半導体・防衛・宇宙を解説",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html"
+    },
+    {
+      "title_ja": "XPeng CEO、ヒューマノイドは自動車より儲かる可能性",
+      "one_liner": "ロボット事業の収益性に強気の見通し",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    },
+    {
+      "title_ja": "Googleの2026年主要発表60件を総括",
+      "one_liner": "2026年のGoogle製品・AI発表の年間まとめ",
+      "category": "ツール",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
     }
   ],
   "date": "20261230",
