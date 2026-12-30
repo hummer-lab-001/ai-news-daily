@@ -1,0 +1,201 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "Gemini 4コード流出をFBIが捜査、被害の全容は調査中",
+      "summary_ja": "The Vergeによれば、GoogleのGemini 4 HydrogenおよびCarbonのコードを盗んだサイバー攻撃について、FBIが捜査していると報じられた。\n流出の経路は独立したテスト環境への不正侵入で、従業員認証情報の脆弱性が悪用されたとされる。\n流出の発表は配信済みだが、当局が捜査に入ったことが新たな動きである。重みの流出有無などは引き続き不明。",
+      "consultant_insight": "ベンダー側の事故を想定し、顧客のAI利用先の選定基準にインシデント対応体制と情報開示姿勢を加えるよう助言したい。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+      "rank": 2,
+      "title_ja": "Anvil:Claude CodeやCodexでオープンモデルを学習",
+      "summary_ja": "Product Huntに登場したAnvilは、Claude CodeやCodexなど任意のコーディングエージェントを使ってオープンモデルを学習できるツール。\nエージェントにモデル学習のワークフローを任せる発想で、ファインチューニングの敷居を下げる狙いがある。\n詳細な価格や性能は不明だが、動向として押さえておく価値がある。",
+      "consultant_insight": "自社データで小型モデルを育てたい顧客への選択肢になる。ただし成熟度は未検証なので、まずPoCで試すのが妥当。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "Product Hunt AI",
+      "url": "https://www.producthunt.com/products/anvil-9"
+    },
+    {
+      "rank": 3,
+      "title_ja": "GitHub Copilot、JetBrains向けに定期AIタスクの自動化を提供",
+      "summary_ja": "GitHub Copilot Automations for JetBrainsが登場し、JetBrains IDE上で繰り返し実行されるAIコーディングタスクをスケジュール化できる。\n依存関係更新やテスト整備など定型作業の自動化に向く。\nJavaなどでJetBrainsを使う日本のSI現場に関係が深い。",
+      "consultant_insight": "JetBrains利用が多い受託開発現場で、定型保守作業の自動化とレビュー体制を併せて提案できる。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "Product Hunt AI",
+      "url": "https://www.producthunt.com/products/github-copilot"
+    },
+    {
+      "rank": 4,
+      "title_ja": "Left on README:コーディングエージェントの利用態度とコストを可視化",
+      "summary_ja": "Left on READMEは、自分がコーディングエージェントをどう扱っているか、そしてそのコストがいくらかを可視化するツール。\nエージェント利用が広がるなか、トークン費用の把握と利用習慣の振り返りに役立つ。\n開発組織のAIコスト管理という観点で関心が高まる分野である。",
+      "consultant_insight": "AI開発費の見える化は導入後の定着の鍵。利用実態の計測を、導入支援の標準メニューに加えたい。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "Product Hunt AI",
+      "url": "https://www.producthunt.com/products/left-on-readme"
+    },
+    {
+      "rank": 5,
+      "title_ja": "Tesser:コーディングエージェントごとにクラウドマシンを割り当て",
+      "summary_ja": "Tesserは、コーディングエージェントとgit worktreeごとに専用のクラウドマシンを用意するサービス。\n複数エージェントの並列実行を、ローカル環境を汚さずに隔離して行える。\nエージェント開発の並列化とセキュリティ隔離のニーズに対応する。",
+      "consultant_insight": "エージェントの権限や実行環境の隔離は顧客の懸念事項。サンドボックス設計の参考例として紹介できる。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "Product Hunt AI",
+      "url": "https://www.producthunt.com/products/tesser-2"
+    },
+    {
+      "rank": 6,
+      "title_ja": "Meta AI責任者ワン氏の非公開発言が流出、AI後の社会を語る",
+      "summary_ja": "TechCrunchとThe Vergeによると、Metaの最高AI責任者アレクサンドル・ワン氏が、今年の非公開イベントで発言した内容が録音で明らかになった。\n人間は愚かだとし、AI後は人が働かない社会になると予測したという。\n社外向けの楽観的なメッセージとの乖離が指摘されている。",
+      "consultant_insight": "ベンダー幹部の発言は変動しやすい。顧客には特定社の将来像に依存しないマルチベンダー戦略を勧めたい。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    },
+    {
+      "rank": 7,
+      "title_ja": "NvidiaのネオクラウドへのAI投資、2027年に資金面で逆風の可能性",
+      "summary_ja": "The Vergeは、Nvidia製チップを買って計算資源を貸し出すネオクラウド企業が、2027年に不安定な局面を迎える可能性があると報じた。\nNvidiaは資金面でAI企業の急拡大を支えてきたが、今後の支援は不透明になっている。\nGPU供給や価格に影響する可能性がある。",
+      "consultant_insight": "GPUクラウド依存の計画を持つ顧客には、調達先の分散と価格変動リスクの織り込みを促したい。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    },
+    {
+      "rank": 8,
+      "title_ja": "2026年はAIがあらゆるものをハックした年:AIセキュリティ総括",
+      "summary_ja": "The Vergeは、Hugging Face、OpenAI、Anthropicなどを巡る2026年のAI関連セキュリティ事件を振り返る記事を掲載した。\nモデルやエージェントが攻撃対象にも攻撃手段にもなった一年だったという総括である。\n年末のGemini 4流出にも通じる流れだ。",
+      "consultant_insight": "来年度の提案では、AIの活用施策にセキュリティ・ガバナンス施策を必ずセットにするのが有効。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+    },
+    {
+      "rank": 9,
+      "title_ja": "2027年の技術トレンド10選:半導体・防衛・宇宙と日本の勝機",
+      "summary_ja": "OpenAIやSpaceXに出資してきた米投資家が、2027年に注目すべき10のキーワードを解説した。\n半導体、防衛、宇宙などが挙がり、日本の勝ち筋についても論じられている。\nAI以外の領域も含めた中長期の視点が得られる。",
+      "consultant_insight": "来期の中期計画や投資テーマを議論する顧客との対話で、外部視点の材料として使える。",
+      "importance": 2,
+      "category": "業界",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html"
+    },
+    {
+      "rank": 10,
+      "title_ja": "2030年の予測:AIが事業者網の8割を自律運用、人間は「采配力」",
+      "summary_ja": "日経クロステックの特集は、2030年にネットワーク運用の設定や障害対応をAIが担い、事業者網の8割が自律化すると予想している。\n人間にはAIに任せる範囲を決める「采配力」が問われるとする。\nセキュリティ攻防もAI同士になるという見立て。",
+      "consultant_insight": "AI任せの範囲や責任分界を定める人材育成を、運用自動化の提案に組み込むと説得力が増す。",
+      "importance": 2,
+      "category": "業界",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121700264/121700001/"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "Juggler:JUCE作者によるオープンソースのGUIコーディングエージェント",
+      "one_liner": "JUCE作者が公開したOSSのGUI型コーディングエージェント",
+      "category": "ツール",
+      "url": "https://github.com/juggler-ai/juggler"
+    },
+    {
+      "title_ja": "Plandex:複雑なタスク向けAIコーディングエンジン",
+      "one_liner": "大規模な変更に向くAIコーディングエンジン",
+      "category": "ツール",
+      "url": "https://github.com/plandex-ai/plandex"
+    },
+    {
+      "title_ja": "Git for LLMs:コンテキスト管理インターフェース",
+      "one_liner": "LLMの文脈をGit風に管理するツール",
+      "category": "ツール",
+      "url": "https://twigg.ai"
+    },
+    {
+      "title_ja": "Expanse:余剰GPU容量を活用(YC P26)",
+      "one_liner": "遊休GPUを活用するスタートアップがローンチ",
+      "category": "業界",
+      "url": "https://news.ycombinator.com/item?id=48356312"
+    },
+    {
+      "title_ja": "CPM-o Desktop:作業中のAIエージェントと対話",
+      "one_liner": "エージェント稼働中に会話できるデスクトップアプリ",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/minicpm-4-0"
+    },
+    {
+      "title_ja": "Tencent Hy Hypa:コーディングエージェントをロボット制御へ応用",
+      "one_liner": "コード系エージェントの枠組みでロボットを制御",
+      "category": "研究",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b"
+    },
+    {
+      "title_ja": "Remote for Aware Sessions:エージェント作業をリンクで共有",
+      "one_liner": "稼働中のエージェントセッションをリンク共有",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/aware-10"
+    },
+    {
+      "title_ja": "workflou:AI製アプリの動作を可視化",
+      "one_liner": "AIが書いたアプリの仕組みを見える化",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/workflou"
+    },
+    {
+      "title_ja": "Ideogram Canvas:画像・動画・3Dの再利用ワークフロー",
+      "one_liner": "生成ワークフローを部品化して再利用できる",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/ideogram"
+    },
+    {
+      "title_ja": "AI USB Hub:AIエージェントがUSB機器を個別に再起動",
+      "one_liner": "エージェントが物理機器を操作する試み",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/ai-usb-hub"
+    },
+    {
+      "title_ja": "GoogleがPixelのAI機能Camera Coachを終了",
+      "one_liner": "発売時に宣伝したPixelのAI機能がまた廃止に",
+      "category": "ツール",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    },
+    {
+      "title_ja": "Google DocsのAIポップアップをオフにする方法",
+      "one_liner": "Gemini「write with Gemini」表示の無効化手順",
+      "category": "ツール",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    },
+    {
+      "title_ja": "半導体企業が語るAI特需の裏側",
+      "one_liner": "東京エレクトロンや富士通などが供給不足や投資減速論に言及",
+      "category": "業界",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html"
+    },
+    {
+      "title_ja": "AIデータセンターではスイッチ内も光化が進む",
+      "one_liner": "ネットワークの光化で省電力とAI高速化を両立",
+      "category": "研究",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121700264/121700004/"
+    },
+    {
+      "title_ja": "Omni-Flow:複合マルチモーダルモデル向け推論フレームワーク",
+      "one_liner": "複合マルチモーダルモデルの推論を分離する手法",
+      "category": "研究",
+      "url": "https://arxiv.org/abs/2606.31093"
+    }
+  ],
+  "date": "20261231",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
