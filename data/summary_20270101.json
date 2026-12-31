@@ -1,0 +1,201 @@
+{
+  "must_read": [
+    {
+      "rank": 1,
+      "title_ja": "生成AI有料版に毎月いくら払える？ 約8割が「0円」、有料利用は7.7%(ドコモ調査)",
+      "summary_ja": "NTTドコモ モバイル社会研究所の調査で、私用で生成AIの有料版を使う人は前年比2ポイント増の7.7%にとどまった。\n毎月の支払額を尋ねると約8割が「0円」と回答し、無料版で足りる層が大半を占める。\n低価格プランが登場するなか、有料版の価値をどう伝えるかが個人向け普及のカギになる。",
+      "consultant_insight": "個人の支払意欲は低い。顧客には法人一括契約と業務効果の可視化を軸にした導入提案が有効。",
+      "importance": 4,
+      "category": "業界",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/465/4465255/?rss"
+    },
+    {
+      "rank": 2,
+      "title_ja": "ChatGPTとGoogle検索、学習効果が高いのはどっち？ 8日間の実験研究",
+      "summary_ja": "米ジョージア工科大学やミシガン大学などの研究者が、AIチャットbotと従来の検索による情報探索と学習への影響を比較した論文を発表した。\n8日間の実験で、調べ方の違いが学習効果にどう表れるかを検証している。\n社員教育や情報リテラシー施策でAIをどう使わせるかの根拠になる。",
+      "consultant_insight": "研修設計の参考になる。AI利用は答えを得るだけでなく学習定着まで測る設計を提案したい。",
+      "importance": 4,
+      "category": "研究",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/"
+    },
+    {
+      "rank": 3,
+      "title_ja": "リーガルアクセス、個社専用の法務AIエージェント「AI法務部員」を提供開始",
+      "summary_ja": "リーガルアクセスは、既存の業務環境に「AI法務部員」を迎え入れる個社専用の法務AIエージェントの提供を開始した。\n汎用チャットではなく、企業ごとの業務環境に合わせて組み込む形態をとる。\n法務は文書量が多く、エージェント化の効果が出やすい領域である。",
+      "consultant_insight": "法務は有望なエージェント適用先。社内規程や契約書データの整備状況から確認したい。",
+      "importance": 4,
+      "category": "ツール",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/465/4465248/?rss"
+    },
+    {
+      "rank": 4,
+      "title_ja": "Gen AI Beans「AI置き換え戦略室」、事務の仕事ひとつからAI社員へ 送信前は必ず人が確認",
+      "summary_ja": "Gen AI Beansは、事務の仕事を1つずつAI社員に任せていく「AI置き換え戦略室」を正式提供開始した。\n顧客への送信や登録の前には必ず人が確認する設計で、リスクを抑える。\n小さな業務から始める段階的な導入モデルである。",
+      "consultant_insight": "業務単位の段階導入と人の承認を組み込む設計は、慎重な日本企業に通りやすい。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/465/4465250/?rss"
+    },
+    {
+      "rank": 5,
+      "title_ja": "URカルテ、「デジタル化・AI導入補助金2026」の対象ITツールに登録",
+      "summary_ja": "健康管理アプリ「URカルテ」が、国の「デジタル化・AI導入補助金2026」の対象ITツールに登録された。\nAIが24時間問診を行い、医師がLINEで個別に返信する健康相談を1月に開始する。\n補助金対象ツールの登録が広がっており、導入コスト面の追い風になる。",
+      "consultant_insight": "補助金対象ツールの活用は顧客の導入費を下げる。提案時に最新の対象リストを確認したい。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/465/4465247/?rss"
+    },
+    {
+      "rank": 6,
+      "title_ja": "中小企業の仕組み全体をAIとDXで見直すオーダーメイド開発、1月開始",
+      "summary_ja": "中小企業の業務の仕組み全体をAIとDXで見直すオーダーメイド開発サービスが1月に始まる。\n要件定義とデモは一定範囲まで無料で、決めた範囲の開発費は途中で上げない方針を示した。\n費用の不透明さという中小企業の不安に配慮した料金設計である。",
+      "consultant_insight": "範囲固定と無料デモは中小企業向け提案の競合基準になる。自社の料金設計の見直し材料に。",
+      "importance": 3,
+      "category": "実務",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/465/4465249/?rss"
+    },
+    {
+      "rank": 7,
+      "title_ja": "小説の新人賞に応募殺到、文藝賞は前年比33%増の2607作 「人間が書いた」が価値に",
+      "summary_ja": "第63回文藝賞の応募総数は前年より約33%多い過去最多の2607作となった。\n生成AIが執筆を支援する時代に、選ぶ側もAIを使うのかが問われている。\n「人間が書いた」ことが付加価値になるかを考える内容である。",
+      "consultant_insight": "コンテンツ領域では人間作品の来歴証明が論点になる。AI利用の開示方針づくりを促したい。",
+      "importance": 3,
+      "category": "業界",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/465/4465258/?rss"
+    },
+    {
+      "rank": 8,
+      "title_ja": "Notion Custom Blocks、説明するだけでNotion内に独自ツールを構築",
+      "summary_ja": "Notionが、やりたいことを文章で説明するだけでNotion内に独自ツールを作れる「Custom Blocks」を公開した。\n既存のドキュメントやデータベースの中に小さなアプリを組み込める。\n現場主導の業務ツール内製を後押しする機能である。",
+      "consultant_insight": "Notion導入済みの顧客では、現場部門による小規模ツール内製の候補になる。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "Product Hunt AI",
+      "url": "https://www.producthunt.com/products/notion"
+    },
+    {
+      "rank": 9,
+      "title_ja": "Firecrawl People Search、ChatGPTとClaudeから2.5億人超を直接検索",
+      "summary_ja": "Firecrawlが、ChatGPTやClaudeから2億5000万人超の人物情報を直接検索できる機能を公開した。\n営業やリサーチでの人物調査をAIチャット内で完結できる。\n一方で個人情報の扱いには注意が必要である。",
+      "consultant_insight": "営業支援に有効だが、個人情報保護法上の利用目的整理を先に顧客と確認したい。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "Product Hunt AI",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl"
+    },
+    {
+      "rank": 10,
+      "title_ja": "0security、脆弱性を見つけて修正するオープンソースのAIエージェント",
+      "summary_ja": "0securityは、セキュリティ上の穴を見つけて修正するオープンソースのAIエージェントである。\n攻撃側のAI活用が進むなか、防御側の自動化ツールも増えている。\nオープンソースのため、社内環境での検証から始めやすい。",
+      "consultant_insight": "防御の自動化は需要が高い。まず検証環境で、誤修正のリスクを評価する進め方を提案。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "Product Hunt AI",
+      "url": "https://www.producthunt.com/products/0security"
+    }
+  ],
+  "digest": [
+    {
+      "title_ja": "Gensparkの新デバイス「SecondBrain VoicePad」を試す",
+      "one_liner": "5ボタンとマイクでAI指示や翻訳、議事録を実行",
+      "category": "ツール",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/"
+    },
+    {
+      "title_ja": "生成AIはなぜ人間のように文章を書けるのか",
+      "one_liner": "AI時代の超基礎を解説する社内研修向け記事",
+      "category": "研究",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html"
+    },
+    {
+      "title_ja": "2027年、AI支配の「滑らかすぎる社会」に抗う",
+      "one_liner": "思考の空洞化など摩擦ゼロ社会の死角を指摘",
+      "category": "業界",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00139/123000112/"
+    },
+    {
+      "title_ja": "Unsloth Creative Studio",
+      "one_liner": "ローカルAIで画像・動画・音声を生成",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/unsloth"
+    },
+    {
+      "title_ja": "Meta「Stem Fission」",
+      "one_liner": "楽曲をボーカル・ドラム・ベース等に分離",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/meta"
+    },
+    {
+      "title_ja": "Tencent Hy Hypa",
+      "one_liner": "コーディングエージェントの仕組みをロボット制御に応用",
+      "category": "研究",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b"
+    },
+    {
+      "title_ja": "workflou",
+      "one_liner": "AIが作ったアプリの動作を可視化",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/workflou"
+    },
+    {
+      "title_ja": "Remote for Aware Sessions",
+      "one_liner": "稼働中のコーディングエージェントのセッションをリンクで共有",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/aware-10"
+    },
+    {
+      "title_ja": "AIは専門家も戸惑う奇妙な数学を生み出している",
+      "one_liner": "AIが独自の数学的アイデアを生み始めている",
+      "category": "研究",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+      "title_ja": "AIの墓場:失敗したプロジェクトとスタートアップ一覧",
+      "one_liner": "遅延したSiriのAIなど、頓挫した事例を整理",
+      "category": "業界",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
+    {
+      "title_ja": "2026年最大のパワープレイ:AIデータセンターと電力",
+      "one_liner": "巨大データセンターの電力消費が地域の電力網に影響",
+      "category": "業界",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+    },
+    {
+      "title_ja": "Juggler:オープンソースのGUIコーディングエージェント",
+      "one_liner": "JUCE作者によるOSSのコーディングエージェント",
+      "category": "ツール",
+      "url": "https://github.com/juggler-ai/juggler"
+    },
+    {
+      "title_ja": "Plandex:複雑なタスク向けAIコーディングエンジン",
+      "one_liner": "大規模タスクに対応するコーディング支援",
+      "category": "ツール",
+      "url": "https://github.com/plandex-ai/plandex"
+    },
+    {
+      "title_ja": "AI agentsの確認質問に人とシミュレーションはどう答えるか",
+      "one_liner": "エージェントの確認質問への回答傾向を調べた論文",
+      "category": "研究",
+      "url": "https://arxiv.org/abs/2612.49042"
+    },
+    {
+      "title_ja": "Rokid Color:55gのフルカラーAIグラス",
+      "one_liner": "地図や字幕を視界に表示、CES 2027に出展",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/465/4465267/?rss"
+    }
+  ],
+  "date": "20270101",
+  "failed_sources": [
+    "AI-Scholar: [Errno -3] Temporary failure in name resolution",
+    "VentureBeat AI: Client error '429 Too Many Requests' for url 'https://venturebeat.com/category/ai/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ]
+}
