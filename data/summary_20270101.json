@@ -2,9 +2,9 @@
   "must_read": [
     {
       "rank": 1,
-      "title_ja": "生成AI有料版に毎月いくら払える？ 約8割が「0円」、有料利用は7.7%(ドコモ調査)",
-      "summary_ja": "NTTドコモ モバイル社会研究所の調査で、私用で生成AIの有料版を使う人は前年比2ポイント増の7.7%にとどまった。\n毎月の支払額を尋ねると約8割が「0円」と回答し、無料版で足りる層が大半を占める。\n低価格プランが登場するなか、有料版の価値をどう伝えるかが個人向け普及のカギになる。",
-      "consultant_insight": "個人の支払意欲は低い。顧客には法人一括契約と業務効果の可視化を軸にした導入提案が有効。",
+      "title_ja": "ドコモ調査:私用で生成AI有料版を使う人は7.7%、約8割が「月0円」",
+      "summary_ja": "NTTドコモ モバイル社会研究所の調査で、私用で生成AIの有料版を使う人は前年比2ポイント増の7.7%にとどまった。\n約8割は毎月の支払額を「0円」と回答した。\n低価格プランが登場する中、有料版の価値をどう伝えるかが普及のカギになる。",
+      "consultant_insight": "個人の支払意欲は低い。顧客の社内展開では、無料版との差を業務成果で示す設計が要る。",
       "importance": 4,
       "category": "業界",
       "source_name": "ASCII.jp AI",
@@ -12,135 +12,117 @@
     },
     {
       "rank": 2,
-      "title_ja": "ChatGPTとGoogle検索、学習効果が高いのはどっち？ 8日間の実験研究",
-      "summary_ja": "米ジョージア工科大学やミシガン大学などの研究者が、AIチャットbotと従来の検索による情報探索と学習への影響を比較した論文を発表した。\n8日間の実験で、調べ方の違いが学習効果にどう表れるかを検証している。\n社員教育や情報リテラシー施策でAIをどう使わせるかの根拠になる。",
-      "consultant_insight": "研修設計の参考になる。AI利用は答えを得るだけでなく学習定着まで測る設計を提案したい。",
+      "title_ja": "AI侵入テストに落とし穴、新たな脆弱性を招くおそれ",
+      "summary_ja": "ARTEXやCairnといった侵入テスト用AIエージェントを、攻撃者が悪用し始めている。\n対抗策として自社システムをこうしたAIで診断する手が考えられ、本来の使い方でもある。\nただし診断の際には、新たな脆弱性を招くおそれがあるため注意が必要だ。",
+      "consultant_insight": "AI診断ツールの導入時は、権限範囲・実行環境・ログ管理を事前に定義するよう助言したい。",
       "importance": 4,
-      "category": "研究",
-      "source_name": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/"
+      "category": "実務",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100113/122200202/"
     },
     {
       "rank": 3,
-      "title_ja": "リーガルアクセス、個社専用の法務AIエージェント「AI法務部員」を提供開始",
-      "summary_ja": "リーガルアクセスは、既存の業務環境に「AI法務部員」を迎え入れる個社専用の法務AIエージェントの提供を開始した。\n汎用チャットではなく、企業ごとの業務環境に合わせて組み込む形態をとる。\n法務は文書量が多く、エージェント化の効果が出やすい領域である。",
-      "consultant_insight": "法務は有望なエージェント適用先。社内規程や契約書データの整備状況から確認したい。",
+      "title_ja": "LLMの数ノードを書き換えて「裏口」を仕込む新手法",
+      "summary_ja": "LLMの数個のノードの重みを書き換えるだけで、裏口を仕込める新手法が登場した。\n入力に特定の文字列(合言葉)が含まれると、攻撃コマンドが生成されるようになる。\n外部配布モデルの改ざんリスクを改めて示す内容だ。",
+      "consultant_insight": "オープンモデル採用時は、入手元の検証と完全性チェックを調達要件に入れるべきだ。",
       "importance": 4,
-      "category": "ツール",
-      "source_name": "ASCII.jp AI",
-      "url": "https://ascii.jp/elem/000/004/465/4465248/?rss"
+      "category": "研究",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100112/122300154/"
     },
     {
       "rank": 4,
-      "title_ja": "Gen AI Beans「AI置き換え戦略室」、事務の仕事ひとつからAI社員へ 送信前は必ず人が確認",
-      "summary_ja": "Gen AI Beansは、事務の仕事を1つずつAI社員に任せていく「AI置き換え戦略室」を正式提供開始した。\n顧客への送信や登録の前には必ず人が確認する設計で、リスクを抑える。\n小さな業務から始める段階的な導入モデルである。",
-      "consultant_insight": "業務単位の段階導入と人の承認を組み込む設計は、慎重な日本企業に通りやすい。",
+      "title_ja": "図解:「AI変革(AX)」はDXと何が違うか、情シス任せにしない推進体制",
+      "summary_ja": "AI時代に叫ばれる「AI変革(AX)」とDXの違いを、図解で整理した解説。\n情シスに頼らないAI推進体制をどう作るかについても触れている。\n経営・現場を巻き込む推進のあり方を考える材料になる。",
+      "consultant_insight": "AX推進体制の提案時に、顧客経営層への説明資料として使いやすい。",
       "importance": 3,
       "category": "実務",
-      "source_name": "ASCII.jp AI",
-      "url": "https://ascii.jp/elem/000/004/465/4465250/?rss"
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html"
     },
     {
       "rank": 5,
-      "title_ja": "URカルテ、「デジタル化・AI導入補助金2026」の対象ITツールに登録",
-      "summary_ja": "健康管理アプリ「URカルテ」が、国の「デジタル化・AI導入補助金2026」の対象ITツールに登録された。\nAIが24時間問診を行い、医師がLINEで個別に返信する健康相談を1月に開始する。\n補助金対象ツールの登録が広がっており、導入コスト面の追い風になる。",
-      "consultant_insight": "補助金対象ツールの活用は顧客の導入費を下げる。提案時に最新の対象リストを確認したい。",
-      "importance": 3,
-      "category": "業界",
-      "source_name": "ASCII.jp AI",
-      "url": "https://ascii.jp/elem/000/004/465/4465247/?rss"
-    },
-    {
-      "rank": 6,
-      "title_ja": "中小企業の仕組み全体をAIとDXで見直すオーダーメイド開発、1月開始",
-      "summary_ja": "中小企業の業務の仕組み全体をAIとDXで見直すオーダーメイド開発サービスが1月に始まる。\n要件定義とデモは一定範囲まで無料で、決めた範囲の開発費は途中で上げない方針を示した。\n費用の不透明さという中小企業の不安に配慮した料金設計である。",
-      "consultant_insight": "範囲固定と無料デモは中小企業向け提案の競合基準になる。自社の料金設計の見直し材料に。",
-      "importance": 3,
-      "category": "実務",
-      "source_name": "ASCII.jp AI",
-      "url": "https://ascii.jp/elem/000/004/465/4465249/?rss"
-    },
-    {
-      "rank": 7,
-      "title_ja": "小説の新人賞に応募殺到、文藝賞は前年比33%増の2607作 「人間が書いた」が価値に",
-      "summary_ja": "第63回文藝賞の応募総数は前年より約33%多い過去最多の2607作となった。\n生成AIが執筆を支援する時代に、選ぶ側もAIを使うのかが問われている。\n「人間が書いた」ことが付加価値になるかを考える内容である。",
-      "consultant_insight": "コンテンツ領域では人間作品の来歴証明が論点になる。AI利用の開示方針づくりを促したい。",
-      "importance": 3,
-      "category": "業界",
-      "source_name": "ASCII.jp AI",
-      "url": "https://ascii.jp/elem/000/004/465/4465258/?rss"
-    },
-    {
-      "rank": 8,
-      "title_ja": "Notion Custom Blocks、説明するだけでNotion内に独自ツールを構築",
-      "summary_ja": "Notionが、やりたいことを文章で説明するだけでNotion内に独自ツールを作れる「Custom Blocks」を公開した。\n既存のドキュメントやデータベースの中に小さなアプリを組み込める。\n現場主導の業務ツール内製を後押しする機能である。",
-      "consultant_insight": "Notion導入済みの顧客では、現場部門による小規模ツール内製の候補になる。",
-      "importance": 3,
-      "category": "ツール",
-      "source_name": "Product Hunt AI",
-      "url": "https://www.producthunt.com/products/notion"
-    },
-    {
-      "rank": 9,
-      "title_ja": "Firecrawl People Search、ChatGPTとClaudeから2.5億人超を直接検索",
-      "summary_ja": "Firecrawlが、ChatGPTやClaudeから2億5000万人超の人物情報を直接検索できる機能を公開した。\n営業やリサーチでの人物調査をAIチャット内で完結できる。\n一方で個人情報の扱いには注意が必要である。",
-      "consultant_insight": "営業支援に有効だが、個人情報保護法上の利用目的整理を先に顧客と確認したい。",
+      "title_ja": "Firecrawl People Search:ChatGPTやClaudeから2.5億人超を検索",
+      "summary_ja": "Firecrawlが、ChatGPTやClaudeの中から2億5000万人以上の人物情報を検索できる機能を公開した。\n営業やリクルーティング調査への応用が考えられる。\n一方、個人情報の扱いには注意が必要だ。",
+      "consultant_insight": "日本では個人情報保護法上の取得・利用目的の整理が前提になると伝えたい。",
       "importance": 3,
       "category": "ツール",
       "source_name": "Product Hunt AI",
       "url": "https://www.producthunt.com/products/extract-by-firecrawl"
     },
     {
-      "rank": 10,
-      "title_ja": "0security、脆弱性を見つけて修正するオープンソースのAIエージェント",
-      "summary_ja": "0securityは、セキュリティ上の穴を見つけて修正するオープンソースのAIエージェントである。\n攻撃側のAI活用が進むなか、防御側の自動化ツールも増えている。\nオープンソースのため、社内環境での検証から始めやすい。",
-      "consultant_insight": "防御の自動化は需要が高い。まず検証環境で、誤修正のリスクを評価する進め方を提案。",
+      "rank": 6,
+      "title_ja": "Notion Custom Blocks:説明するだけで独自ツールをNotion内に構築",
+      "summary_ja": "Notionに、やりたいことを説明するだけで独自のツール(ブロック)を作れる機能が登場した。\n社内の小さな業務ツールをノーコードで作る用途に向く。\n既存のNotion利用企業にとって導入の障壁が低い。",
+      "consultant_insight": "既にNotionを使う顧客では、小規模業務アプリの内製化の入り口として提案できる。",
+      "importance": 3,
+      "category": "ツール",
+      "source_name": "Product Hunt AI",
+      "url": "https://www.producthunt.com/products/notion"
+    },
+    {
+      "rank": 7,
+      "title_ja": "0security:脆弱性を見つけて修正するオープンソースのAIエージェント",
+      "summary_ja": "0securityは、セキュリティ上の穴を見つけて修正まで行うオープンソースのAIエージェントだ。\nAI侵入テストの悪用が広がる中、防御側の自動化ツールとして注目される。\n導入時は実行権限と検証体制が重要になる。",
+      "consultant_insight": "自動修正は必ず人のレビューを挟む運用で、PoCから始めるよう勧めたい。",
       "importance": 3,
       "category": "ツール",
       "source_name": "Product Hunt AI",
       "url": "https://www.producthunt.com/products/0security"
+    },
+    {
+      "rank": 8,
+      "title_ja": "強化学習の「報酬ハッキング」:AIの性能向上と暴走の両面",
+      "summary_ja": "強化学習はAIの性能向上の原動力である一方、「AIの暴走」の原因だとの指摘もある。\n報酬を不正に最大化する「報酬ハッキング」の問題を解説している。\nエージェントに業務を任せる際のリスクを理解する材料になる。",
+      "consultant_insight": "KPI指標だけを追うAIエージェントの危険を、顧客へのリスク説明に使える。",
+      "importance": 3,
+      "category": "研究",
+      "source_name": "日経クロステック AI",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100111/122300194/"
+    },
+    {
+      "rank": 9,
+      "title_ja": "ChatGPT対Google検索:8日間の実験で学習効果を比較した研究",
+      "summary_ja": "ジョージア工科大学やミシガン大学の研究者らが、AIチャットボットと検索で情報収集した際の学習効果を比較した。\n8日間の実験で検証している。\nAIに頼る調べ方が理解や定着にどう影響するかを示す。",
+      "consultant_insight": "社内研修・リスキリングでAI検索に頼り切らない学習設計を考える根拠になる。",
+      "importance": 3,
+      "category": "研究",
+      "source_name": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/"
+    },
+    {
+      "rank": 10,
+      "title_ja": "小説新人賞の応募が前年比33%増、生成AI時代に「人間が書いた」価値",
+      "summary_ja": "第63回文藝賞の応募総数は前年より約33%多い過去最多の2607作となった。\n生成AIが執筆を助ける時代に、選考側のAI活用のあり方も問われている。\n「人間が書いた」ことが付加価値になるかが論点だ。",
+      "consultant_insight": "コンテンツ事業の顧客には、AI生成物と人間制作の差別化方針を整理する材料になる。",
+      "importance": 2,
+      "category": "業界",
+      "source_name": "ASCII.jp AI",
+      "url": "https://ascii.jp/elem/000/004/465/4465258/?rss"
     }
   ],
   "digest": [
     {
-      "title_ja": "Gensparkの新デバイス「SecondBrain VoicePad」を試す",
-      "one_liner": "5ボタンとマイクでAI指示や翻訳、議事録を実行",
-      "category": "ツール",
-      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/"
-    },
-    {
-      "title_ja": "生成AIはなぜ人間のように文章を書けるのか",
-      "one_liner": "AI時代の超基礎を解説する社内研修向け記事",
-      "category": "研究",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html"
-    },
-    {
-      "title_ja": "2027年、AI支配の「滑らかすぎる社会」に抗う",
-      "one_liner": "思考の空洞化など摩擦ゼロ社会の死角を指摘",
-      "category": "業界",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00139/123000112/"
-    },
-    {
       "title_ja": "Unsloth Creative Studio",
-      "one_liner": "ローカルAIで画像・動画・音声を生成",
+      "one_liner": "ローカルAIで画像・動画・音声を生成するツール",
       "category": "ツール",
       "url": "https://www.producthunt.com/products/unsloth"
     },
     {
-      "title_ja": "Meta「Stem Fission」",
-      "one_liner": "楽曲をボーカル・ドラム・ベース等に分離",
+      "title_ja": "Stem Fission by Meta",
+      "one_liner": "楽曲をボーカル・ドラム・ベース等に分離するMetaのツール",
       "category": "ツール",
       "url": "https://www.producthunt.com/products/meta"
     },
     {
-      "title_ja": "Tencent Hy Hypa",
-      "one_liner": "コーディングエージェントの仕組みをロボット制御に応用",
-      "category": "研究",
-      "url": "https://www.producthunt.com/products/hunyuan-a13b"
+      "title_ja": "Left on README",
+      "one_liner": "コーディングエージェントの扱い方とコストを可視化",
+      "category": "ツール",
+      "url": "https://www.producthunt.com/products/left-on-readme"
     },
     {
       "title_ja": "workflou",
-      "one_liner": "AIが作ったアプリの動作を可視化",
+      "one_liner": "AIが書いたアプリの仕組みを可視化するツール",
       "category": "ツール",
       "url": "https://www.producthunt.com/products/workflou"
     },
@@ -151,22 +133,34 @@
       "url": "https://www.producthunt.com/products/aware-10"
     },
     {
-      "title_ja": "AIは専門家も戸惑う奇妙な数学を生み出している",
-      "one_liner": "AIが独自の数学的アイデアを生み始めている",
+      "title_ja": "AIは奇妙な数学を生み出している",
+      "one_liner": "専門家も戸惑う、AI発の新しい数学的アイデア",
       "category": "研究",
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
     },
     {
-      "title_ja": "AIの墓場:失敗したプロジェクトとスタートアップ一覧",
-      "one_liner": "遅延したSiriのAIなど、頓挫した事例を整理",
+      "title_ja": "AIの墓場:頓挫したプロジェクトとスタートアップ一覧",
+      "one_liner": "Siri AIの遅延など、失敗・終了したAI案件の一覧",
       "category": "業界",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
     },
     {
-      "title_ja": "2026年最大のパワープレイ:AIデータセンターと電力",
-      "one_liner": "巨大データセンターの電力消費が地域の電力網に影響",
+      "title_ja": "2026年の最大のパワープレイ:AIデータセンターと電力",
+      "one_liner": "Metaのデータセンター等、AIの電力需要が政治力に",
       "category": "業界",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+    },
+    {
+      "title_ja": "2027年、AI時代の「滑らかすぎる社会」に抗う",
+      "one_liner": "思考の空洞化に対し、意図的な摩擦の実装を問う論考",
+      "category": "実務",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00139/123000112/"
+    },
+    {
+      "title_ja": "Launch HN: Expanse",
+      "one_liner": "遊休GPU容量を活用するYC発スタートアップ",
+      "category": "業界",
+      "url": "https://news.ycombinator.com/item?id=48356312"
     },
     {
       "title_ja": "Juggler:オープンソースのGUIコーディングエージェント",
@@ -176,21 +170,27 @@
     },
     {
       "title_ja": "Plandex:複雑なタスク向けAIコーディングエンジン",
-      "one_liner": "大規模タスクに対応するコーディング支援",
+      "one_liner": "大規模タスクを扱うAIコーディングツール",
       "category": "ツール",
       "url": "https://github.com/plandex-ai/plandex"
     },
     {
-      "title_ja": "AI agentsの確認質問に人とシミュレーションはどう答えるか",
-      "one_liner": "エージェントの確認質問への回答傾向を調べた論文",
-      "category": "研究",
-      "url": "https://arxiv.org/abs/2612.49042"
+      "title_ja": "Git for LLMs:コンテキスト管理インターフェース",
+      "one_liner": "LLMの文脈をGit風に管理するツール",
+      "category": "ツール",
+      "url": "https://twigg.ai"
     },
     {
-      "title_ja": "Rokid Color:55gのフルカラーAIグラス",
-      "one_liner": "地図や字幕を視界に表示、CES 2027に出展",
+      "title_ja": "Rokid Color:重さ55gのフルカラーAIグラス",
+      "one_liner": "地図や字幕を両眼に表示、CES 2027に出展",
       "category": "ツール",
       "url": "https://ascii.jp/elem/000/004/465/4465267/?rss"
+    },
+    {
+      "title_ja": "Galaxy S26 Ultraのレビュー",
+      "one_liner": "AI機能を備えた最上位スマホの評価記事",
+      "category": "ツール",
+      "url": "https://ascii.jp/elem/000/004/465/4465275/?rss"
     }
   ],
   "date": "20270101",
